@@ -1,0 +1,22 @@
+[stage] method=staged stage=3 threads=12 n_free=7 full_grid=1204x601
+[stage] FINAL grid=1204x601 budget=100
+/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/.mars_env/lib/python3.11/site-packages/optuna/integration/botorch.py:14: FutureWarning: `optuna.integration.botorch` has been deprecated in v4.9.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v4.9.0. Use `optuna_integration.botorch` instead.
+  optuna_warn(f"{msg} Use `optuna_integration.botorch` instead.", FutureWarning)
+/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/.mars_env/lib/python3.11/site-packages/scipy/_lib/pyprima/common/preproc.py:202: UserWarning: COBYLA: Invalid RHOEND; it should be a positive number and RHOEND <= RHOBEG; it is set to 1e-06
+  warn(f'{solver}: Invalid RHOEND; it should be a positive number and RHOEND <= RHOBEG; it is set to {rhoend}')
+/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/.mars_env/lib/python3.11/site-packages/nevergrad/optimization/base.py:149: LossTooLargeWarning: Clipping very high value 1e+30 in tell (rescale the cost function?).
+  warnings.warn(msg, e)
+[progress] calls=25 best=0.000177795 last=0.000177795 elapsed=168s per_call=6.71s
+[progress] calls=50 best=0.000171063 last=0.000171344 elapsed=300s per_call=6.01s
+[progress] calls=75 best=0.000170615 last=0.000170615 elapsed=431s per_call=5.74s
+Step 10: Loss = 0.000461
+Step 20: Loss = 0.000194
+Step 30: Loss = 0.000177
+Step 40: Loss = 0.000173
+Step 50: Loss = 0.000171
+Step 60: Loss = 0.000171
+Step 70: Loss = 0.000171
+Step 80: Loss = 0.000171
+Step 90: Loss = 0.000171
+Step 100: Loss = 0.000170
+{"status": "optimized_unchecked", "loss_mse_scaled": 0.00017046734125249042, "n_free_model": 7, "grid": [1204, 601], "threads": 12, "artifacts": {"parameters": "/mnt/c/Users/kurga/OneDrive/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/YSDA/AI4Science/my_project/results/fits/2d/PBIAn2_2d_v1_params.json", "fit_config": "/mnt/c/Users/kurga/OneDrive/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/YSDA/AI4Science/my_project/results/fits/2d/PBIAn2_2d_v1_fit_config.json", "spectrum": "/mnt/c/Users/kurga/OneDrive/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/YSDA/AI4Science/my_project/results/fits/2d/PBIAn2_2d_v1_spectrum.npz", "report": "/mnt/c/Users/kurga/OneDrive/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/YSDA/AI4Science/my_project/results/fits/2d/PBIAn2_2d_v1_report.json"}}

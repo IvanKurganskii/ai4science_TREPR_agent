@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "dimension": "1d",
+  "objective": "noise_k",
+  "backend": "mars.optimization / nevergrad Cobyla",
+  "mars_version": "0.0.5.post5",
+  "budget": 500,
+  "objective_calls": 500,
+  "time_limit_seconds": 300.0,
+  "model_simulations": 492,
+  "invalid_candidates": 0,
+  "distinct_feasible_points": 325,
+  "saved_k": 311.4875252365163,
+  "initial_k": 311.4875252365163,
+  "best_k": 311.48216466387794,
+  "normalization": "maxabs",
+  "normalization_reference": 0.013214517003393345,
+  "initial_scale": 4.806600181177476e-07,
+  "best_scale": 4.806826505995233e-07,
+  "spectrum_relative_error": 0.0,
+  "comparison": {
+    "improvement": 0.005360572638380745,
+    "tolerance": 0.31148752523651635,
+    "relative_improvement": 1.7209590125031158e-05,
+    "stable": true
+  },
+  "initial_parameters": {
+    "simulation.populations.p_x": 0.18539398486404665,
+    "simulation.populations.p_y": 0.3384663723312011,
+    "simulation.populations.p_z": 0.4761396428047523
+  },
+  "best_parameters": {
+    "simulation.populations.p_x": 0.18529514251696694,
+    "simulation.populations.p_y": 0.33866837760367535,
+    "simulation.populations.p_z": 0.4760364798793577
+  },
+  "inputs_sha256": {
+    "results/spectra/slices/PBIAn2_300719s1_exp1_slice_late.csv": "fe3dfb4f829d2e919b972f70d0e15f60d0e2dd40915cfce797c3bb6faf630ebb",
+    "results/spectra/processed/cleaned_14b966aa14d04746a7cf00589b5249d4.csv": "e50b49282538e8f6d65123d888135534032727e7dbea4af69e95beb528a8e74d",
+    "results/fits/1d/PBIAn2_300719s1_exp1_slice_late_v1/cobyla/cobyla_best_spectrum.npz": "63f4719e1283d145b66503739a82c736656b629df5fc58e18115678f1188bbda",
+    "src/fit_utils/normalization.py": "463b5839ea3e4d599204347d6529bda212ce7d92a4a05e2845f96fcafa3854c2",
+    "results/fits/1d/PBIAn2_300719s1_exp1_slice_late_v1/checks/parameters_snapshot.json": "5e4b74648895f163f26a83151c88430fe9bec88932bae381af855a895b8a0b78"
+  },
+  "warnings": [
+    "This is a bounded local check, not a proof of a global minimum",
+    "Shared free parameters require a joint check; this checker handles one dataset"
+  ],
+  "elapsed_seconds": 45.71781628200006
+}

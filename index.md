@@ -1,8 +1,8 @@
 # index.md — карта проекта
 
-Версия карты: 2026-11-09.1.
+Версия карты: 2026-11-20.1.
 
-<!-- instructions:index:begin version=2026-11-09.1 -->
+<!-- instructions:index:begin version=2026-11-20.1 -->
 
 Корень проекта — каталог с этим файлом и [AGENTS.md](AGENTS.md). Пути ниже
 отсчитываются от него. Карта помогает выбрать нужные файлы; правила работы,
@@ -59,9 +59,10 @@
 | [src/mars_simulation/](src/mars_simulation/) | Шесть операций MaRS: high-J и moderate-J, 1D/2D/2D-full при заданных параметрах; CLI `python -m src.mars_simulation` |
 | [mars_simulation/schemas.py](src/mars_simulation/schemas.py) и [examples/](src/mars_simulation/examples/) | Гамильтонианы, оси, населённости, кинетика и перенос `spin_model` из 1D в 2D; порядок запуска — в spectra-modeling |
 | [src/fit_utils/](src/fit_utils/) | Подбор 1D-среза и 2D-контекста триплета; 2D использует `mars_simulation` с фиксированным спиновым гамильтонианом из 1D |
-| [fit_utils/README.md](src/fit_utils/README.md) и [fit_parameters.py](src/fit_utils/fit_parameters.py) | Общие JSON/CLI-границы и свободные/фиксированные параметры всех трёх фитеров; D по умолчанию 500–3000 МГц; сохранение и наследование контракта |
-| [tpe_search.py](src/fit_utils/tpe_search.py) | Глобальный Optuna TPE: g_iso, D/E, strain, Gaussian FWHM, населённости и базис; выходы `tpe_best_params.csv`, `tpe_best_spectrum.npz` |
-| [cobyla_fit.py](src/fit_utils/cobyla_fit.py) | Локальная COBYLA от CSV TPE или ручного старта; SciPy или MaRS, выбранные границы/маска, перебор разрешённых базисов; сохраняет лучший допустимый результат и контракт |
+| [fit_utils/normalization.py](src/fit_utils/normalization.py) | Общие функции maxabs, неотрицательного МНК (NNLS) и размаха max−min; выбор `--normalization` в фитерах и такой же режим в контрольной доводке |
+| [fit_utils/README.md](src/fit_utils/README.md) и [fit_parameters.py](../AI4Science/src/fit_parameters.py) | Общие JSON/CLI-границы и свободные/фиксированные параметры всех трёх фитеров; D по умолчанию 500–3000 МГц; сохранение и наследование контракта |
+| [tpe_search.py](../AI4Science/src/tpe_search.py) · `tpe-search-mcp__tpe_search` | Глобальный Optuna TPE: g_iso, D/E, strain, Gaussian FWHM, населённости и базис; выходы `tpe_best_params.csv`, `tpe_best_spectrum.npz` |
+| [cobyla_fit.py](../AI4Science/src/cobyla_fit.py) · `cobyla-fit-mcp__cobyla_fit` | Локальная COBYLA от CSV TPE или ручного старта; SciPy или MaRS, выбранные границы/маска, перебор разрешённых базисов; сохраняет лучший допустимый результат и контракт |
 | [fit_1d_slice.py](src/agent_utils/fit_1d_slice.py) | Обе стадии через MaRS TPE → Cobyla; общий контракт параметров, без Dashboard и автоматического сужения границ |
 | [README_2D.md](src/fit_utils/README_2D.md) и [context_parameters.py](src/fit_utils/context_parameters.py) | 2D high-J: границы/vary; выбранный базис населённостей, T1=eigen, потери=xyz; базис и фиксированный ham_strain наследуются из среза |
 | [tpe_search_2d.py](src/fit_utils/tpe_search_2d.py), [cobyla_fit_2d.py](src/fit_utils/cobyla_fit_2d.py), [fit_2d_context.py](src/fit_utils/fit_2d_context.py) | Optuna TPE, MaRS Spectrum2DFitter Cobyla или обе стадии; явное время начала, сохранение контракта и снимка для независимого контроля |
@@ -72,18 +73,16 @@
 | [draw_fit_1d.py](src/utils/draw_fit_1d.py), [draw_fit_2d.py](src/utils/draw_fit_2d.py), [FIT_DRAWING.md](src/utils/FIT_DRAWING.md) | Наложение сохранённых фитов и эксперимента в `fitdraw_<spectrum_id>.svg`; для 2D — 12 панелей на одном рисунке |
 | [canonical_orientations.py](src/utils/canonical_orientations.py), [sample_kinetics.py](src/utils/sample_kinetics.py) | Резонансные поля X/Y/Z из параметров high-J S=1 либо заданные поля; сэмплирование обеих карт без отдельной нормировки |
 | [draw_fit_2d_kinetics.py](src/utils/draw_fit_2d_kinetics.py), [draw_fit_2d_slices.py](src/utils/draw_fit_2d_slices.py), [fit_draw_io.py](src/utils/fit_draw_io.py) | Функции панелей кинетик/срезов и общий загрузчик; вызываются из draw_fit_2d |
-| [check_fit_1d.py](C:/Users/kurga/OneDrive/Документы/YSDA/checks/check_fit_1d.py) | Проверка 1D-фита по предлазерному шуму родительского 2D-измерения |
-| [check_fit_2d.py](C:/Users/kurga/OneDrive/Документы/YSDA/checks/check_fit_2d.py) | Проверка 2D-фита по предлазерному шуму измерения |
-| [check_fit_table.py](C:/Users/kurga/OneDrive/Документы/YSDA/checks/check_fit_table.py) | Проверка строки текущего 1D/2D-фита в таблице, полноты и числовых границ параметров; без запуска MaRS |
-| [check_fit_draw_1d.py](C:/Users/kurga/OneDrive/Документы/YSDA/checks/check_fit_draw_1d.py), [check_fit_draw_2d.py](C:/Users/kurga/OneDrive/Документы/YSDA/checks/check_fit_draw_2d.py) | Наличие/имя SVG, непустые экспериментальные и модельные кривые, 1 либо 12 панелей, IDs и SHA256 текущего фита |
-| [FIT_CHECKS.md](src/utils/FIT_CHECKS.md) | Форматы входов, перенос шума, метрика K, допуск и статусы проверок фита |
-| [check_refit_1d.py](C:/Users/kurga/OneDrive/Документы/YSDA/checks/check_refit_1d.py) | Независимая проверка доводкой среза через MaRS Cobyla |
-| [check_refit_2d.py](C:/Users/kurga/OneDrive/Документы/YSDA/checks/check_refit_2d.py) | Независимая проверка доводкой 2D-фита через MaRS Cobyla |
-| [check_fit_perturbation_1d.py](C:/Users/kurga/OneDrive/Документы/YSDA/checks/check_fit_perturbation_1d.py), [check_fit_perturbation_2d.py](C:/Users/kurga/OneDrive/Документы/YSDA/checks/check_fit_perturbation_2d.py) | Пирсон >= 0.32; сравнение Q исходного фита и контроля D'=-2D, E'=-E при остальных фиксированных параметрах |
-| [PERTURBATION_CHECKS.md](src/utils/PERTURBATION_CHECKS.md) | Снимок, фиксированная калибровка/нормировка, окна и результаты проверки Пирсона и Q |
+| [check_fit_1d.py](src/utils/check_fit_1d.py), [check_fit_2d.py](src/utils/check_fit_2d.py), [fit_noise.py](src/utils/fit_noise.py) | Диагностика K по запросу. Сравнивает остатки с предлазерным шумом, для среза берёт шум из родительского 2D-измерения |
+| `check_fit_table.py` | Строка текущего фита, полнота и числовые границы параметров. Команды для 1D/2D в [fit-acceptance](instructions/fit-acceptance.md) |
+| `check_fit_draw_1d.py`, `check_fit_draw_2d.py` | SVG и непустые кривые, 1 либо 12 панелей, IDs и SHA256 текущего фита. Команды в [AGENTS.md](AGENTS.md), §1.3 |
+| [FIT_CHECKS.md](src/utils/FIT_CHECKS.md) | Входы, перенос шума и команды запуска диагностики K |
+| `check_refit_1d.py`, `check_refit_2d.py` | Доводка через MaRS Cobyla. Команды для 1D/2D в [spectra-modeling](instructions/spectra-modeling.md) |
+| `check_fit_perturbation_1d.py`, `check_fit_perturbation_2d.py` | `r >= 0.32`, `R² > 0.2`, сравнение Q с контролем `D'=-2D, E'=-E`. Команды в [AGENTS.md](AGENTS.md), §1.3 |
+| [PERTURBATION_CHECKS.md](src/utils/PERTURBATION_CHECKS.md) | Снимок, калибровка, окно и результаты проверки Пирсона, R² и Q |
 | [REFIT_CHECKS.md](src/utils/REFIT_CHECKS.md) | Снимок модели, допуски улучшения, бюджет и ограничение времени контрольного подбора |
-| [check_project_workflow.py](C:/Users/kurga/OneDrive/Документы/YSDA/checks/check_project_workflow.py) | Структурная проверка задачи, связей заметок и записи в дневнике |
-| [gen_ontology_notes.py](C:/Users/kurga/OneDrive/Документы/YSDA/checks/gen_ontology_notes.py) | Генерация карточек классов из ontology.yaml; режим `--check` проверяет без записи |
+| `check_project_workflow.py` | Проверка задачи, связей заметок и записи в дневнике. Команда в [workflow](instructions/workflow.md) |
+| `gen_ontology_notes.py --check` | Проверка карточек классов по ontology.yaml. Команды в [knowledge-graph](instructions/knowledge-graph.md) |
 
 Команды выше запускай из корня проекта через `../.mars_env/bin/python`;
 точные вызовы `--request` и формы JSON приведены в профильных инструкциях.
@@ -94,13 +93,14 @@
 TPE/COBYLA принимают двухстрочный CSV (поле по умолчанию G), числовой NPY
 `(N,2)` или NPZ `field/intensity` (поле по умолчанию T); единицы можно задать
 через `--field-unit`. Для каждого запуска задавай новый `--output-dir`.
-В их NPZ ключ `intensity` содержит масштабированный расчёт, `simulated` — сырой;
-для шумовой проверки нужен `--fit-key intensity`. Ограничения переноса в
+В их NPZ ключ `intensity` содержит масштабированный расчёт, `simulated` — сырой.
+Для контроля сохранённого фита указывай `--fit-key intensity`. Ограничения переноса в
 `mars_simulation` и независимого контроля описаны в spectra-modeling.
 
-Обязательные внешние проверки `spectra_cleaned.py` и `spectra_sliced.py`, их
-пути и команды приведены в spectra-cleaning. Исходники `checks/` не читай и не
-меняй по запретам AGENTS.md. Локальные вспомогательные проверки их не заменяют.
+Приёмка очистки 2D требует `spectra_cleaned.py`, приёмка срезов — `spectra_sliced.py`.
+Команды и поля метаданных описаны в [spectra-cleaning](instructions/spectra-cleaning.md).
+Диагностика отдельного CSV по запросу — `../.mars_env/bin/python src/utils/check_spectrum.py "$SPECTRUM_CSV"`.
+Внешние проверки запускай готовыми командами из инструкций. Папку `checks/` не открывай.
 
 ## Литература и память о статьях
 
@@ -142,6 +142,7 @@ TPE/COBYLA принимают двухстрочный CSV (поле по умо
 На момент составления карты следующие пути из инструкций отсутствуют:
 
 - `src/ai4science_cleaning/` — предусмотренное место для создаваемых скриптов очистки;
+- `results/spectra/processed/` и `results/spectra/slices/` — каталоги рабочих результатов очистки и срезов;
 - `results/fits/1d/` — результаты подбора отдельных спектров по модулю моделирования;
 - `results/tables/1d-fit_results.csv` и `results/tables/2d-fit_results.csv` — ожидаемые сводные таблицы из раздела 0 AGENTS.md;
 - `data/mars_examples/` — ранее указанный каталог примеров mars-epr; доступность примеров уточняй по документации в library.
@@ -156,4 +157,4 @@ TPE/COBYLA принимают двухстрочный CSV (поле по умо
 проекта: `source ../.mars_env/bin/activate` или `../.mars_env/bin/python`.
 Границы файловой системы, сети и установки пакетов заданы AGENTS.md.
 
-<!-- instructions:index:end version=2026-11-09.1 -->
+<!-- instructions:index:end version=2026-11-20.1 -->

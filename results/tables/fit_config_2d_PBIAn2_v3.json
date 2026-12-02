@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "population_basis": "xyz",
+  "normalization": "maxabs",
+  "parameters": {
+    "p_x": {
+      "value": 0.46898110817670957,
+      "bounds": [
+        0.0,
+        1.0
+      ],
+      "vary": true,
+      "scale": "linear"
+    },
+    "p_y": {
+      "value": 0.3916060426916975,
+      "bounds": [
+        0.0,
+        1.0
+      ],
+      "vary": true,
+      "scale": "linear"
+    },
+    "p_z": {
+      "value": 0.0,
+      "bounds": [
+        0.0,
+        1.0
+      ],
+      "vary": false,
+      "scale": "linear"
+    },
+    "tau_out_x": {
+      "value": 573.4828671961251,
+      "bounds": [
+        1.2,
+        10000.0
+      ],
+      "vary": true,
+      "scale": "log"
+    },
+    "tau_out_y": {
+      "value": 658.5748835698859,
+      "bounds": [
+        1.2,
+        10000.0
+      ],
+      "vary": true,
+      "scale": "log"
+    },
+    "tau_out_z": {
+      "value": 1.2,
+      "bounds": [
+        1.2,
+        10000.0
+      ],
+      "vary": true,
+      "scale": "log"
+    },
+    "tau_intra": {
+      "value": 1.2,
+      "bounds": [
+        1.2,
+        10000.0
+      ],
+      "vary": true,
+      "scale": "log"
+    },
+    "rise_time_us": {
+      "value": 0.5,
+      "bounds": [
+        0.01,
+        1.0
+      ],
+      "vary": false,
+      "scale": "log"
+    }
+  }
+}

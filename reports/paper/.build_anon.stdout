@@ -1,0 +1,528 @@
+Rc files read:
+  /etc/LatexMk
+Latexmk: This is Latexmk, John Collins, 15 June 2025. Version 4.87.
+Force everything to be remade.
+Latexmk: applying rule 'bibtex .build/paper'...
+Rule 'bibtex .build/paper':  Reasons for rerun
+Category 'other':
+  Rerun of 'bibtex .build/paper' forced or previously required:
+    Reason or flag: 'go_mode'
+
+------------
+Run number 1 of rule 'bibtex .build/paper'
+------------
+====== ENV{BIBINPUTS} changed to '/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper:.build:/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper/.build:'
+Latexmk: Change directory to '.build/'.
+To assist finding of files in document directory, I set
+  BIBINPUTS='/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper:.build:/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper/.build:'
+  BSTINPUTS='/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper:'.
+------------
+Running 'bibtex  "paper.aux"'
+------------
+This is BibTeX, Version 0.99d (TeX Live 2025/Debian)
+The top-level auxiliary file: paper.aux
+The style file: ai4science_ysda2026.bst
+Database file #1: paper_anon.bib
+Latexmk: Change directory back to '/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper'
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Category 'other':
+  Rerun of 'pdflatex' forced or previously required:
+    Reason or flag: 'go_mode'
+
+------------
+Run number 1 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -recorder --jobname="paper" -output-directory=".build"  "paper.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./paper.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+(./ai4science_ysda2026.sty
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2aenc.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/t2aenc.dfu)))
+(/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+(/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/ru/babel-russian.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-russian/russianb.ldf)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-english/english.ldf))
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/times.sty) (./fancyhdr.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(./algorithm.sty
+Document Style `algorithm' - floating environment
+(/usr/share/texlive/texmf-dist/tex/latex/float/float.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty)) (./algorithmic.sty
+Document Style `algorithmic' - environment
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/eso-pic/eso-pic.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/forloop/forloop.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/svg/svg.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrbase.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlfile.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlfile-hook.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlogo.sty))))
+(/usr/share/texlive/texmf-dist/tex/latex/trimspaces/trimspaces.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/shellesc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/transparent/transparent.sty
+(/usr/share/texlive/texmf-dist/tex/latex/transparent/transparent-nometadata.sty
+(/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/pgf.revision.tex)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered
+.code.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.de
+f)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.
+tex)) (/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1ptm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(.build/paper.aux) (/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmr.fd)
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(.build/paper.out) (.build/paper.out)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-ptm.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+
+Package hyperref Warning: Ignoring empty anchor on input line 45.
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [1{/var/li
+b/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts
+/enc/dvips/base/8r.enc}] [2{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-
+t1.enc} <./figures/structures.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 246--253
+[]\T1/ptm/m/n/10 (+20) All three slice fits passed the manda-tory
+
+Underfull \hbox (badness 10000) in paragraph at lines 246--253
+\T1/ptm/m/n/10 (+20) checks with exit code 0 and sta-tus \T1/cmtt/m/n/10 passed
+\T1/ptm/m/n/10 (+20) :
+
+Underfull \hbox (badness 10000) in paragraph at lines 246--253
+\T1/cmtt/m/n/10 check_fit_perturbation_1d.py \T1/ptm/m/n/10 (+20) (con-trol
+
+Underfull \hbox (badness 10000) in paragraph at lines 246--253
+\T1/ptm/m/n/10 (+20) COBYLA, 500 calls), \T1/cmtt/m/n/10 check_fit_table.py \T1
+/ptm/m/n/10 (+20) and
+
+Underfull \hbox (badness 4048) in paragraph at lines 246--253
+\T1/cmtt/m/n/10 check_fit_draw_1d.py\T1/ptm/m/n/10 (+20) . The re-fine-ment cha
+nged
+[3 <./svg-inkscape/fitdraw_PBIAn1_300719_s1_exp_slice_max_svg-raw.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 417--425
+[]\T1/ptm/m/n/10 (+20) The com-par-i-son cov-ers four stud-ies of re-lated
+
+Underfull \hbox (badness 7963) in paragraph at lines 417--425
+\T1/ptm/m/n/10 (+20) perylenebisimide donor--acceptor sys-tems: PBI--Cz
+[4 <./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_slice_max_svg-raw.pdf> <./svg-i
+nkscape/fitdraw_PBIAn2_300719s1_exp2_slice_late_svg-raw.pdf
+
+pdfTeX warning: pdflatex (file ./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_slic
+e_late_svg-raw.pdf): PDF inclusion: multiple pdfs with page group included in a
+ single page
+> <./svg-inkscape/fitdraw_PBIAn1_300719_s1_exp_2d_svg-raw.pdf
+
+pdfTeX warning: pdflatex (file ./svg-inkscape/fitdraw_PBIAn1_300719_s1_exp_2d_s
+vg-raw.pdf): PDF inclusion: multiple pdfs with page group included in a single 
+page
+>]
+Underfull \hbox (badness 2626) in paragraph at lines 510--517
+ \T1/ptm/b/n/10 (+20) Scope of the com-par-i-son. \T1/ptm/m/n/10 (+20) Lit-er-a
+-ture spec-tra were
+[5 <./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_svg-raw.pdf>]
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1ptm.fd)
+Underfull \hbox (badness 2158) in paragraph at lines 607--609
+[]\T1/ptm/m/n/10 (+20) Tables: \T1/cmtt/m/n/10 results/tables/1d-fit_results.cs
+v\T1/ptm/m/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 611--615
+[]\T1/ptm/m/n/10 (+20) Two-dimensional fits: \T1/cmtt/m/n/10 results/fits/2d/
+
+Underfull \hbox (badness 10000) in paragraph at lines 611--615
+\T1/cmtt/m/n/10 PBIAn{1,2}_2d_v1_report.json\T1/ptm/m/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 615--618
+[]\T1/ptm/m/n/10 (+20) Checks: \T1/cmtt/m/n/10 *_perturbation_report.json\T1/pt
+m/m/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 615--618
+\T1/cmtt/m/n/10 *_refit_report.json\T1/ptm/m/n/10 (+20) , \T1/cmtt/m/n/10 *_dra
+w_report.json\T1/ptm/m/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 618--619
+[]\T1/ptm/m/n/10 (+20) Grid-quality re-cal-cu-la-tion:
+[6]
+Overfull \hbox (13.2725pt too wide) in paragraph at lines 670--673
+\T1/cmtt/m/n/9 perturbation_*.py\T1/ptm/m/n/9 (-20) , 
+
+Overfull \hbox (8.54866pt too wide) in paragraph at lines 670--673
+\T1/cmtt/m/n/9 check_refit_*.py\T1/ptm/m/n/9 (-20) , 
+(.build/paper.bbl
+Underfull \vbox (badness 10000) has occurred while \output is active [7])
+[8] (.build/paper.aux) )
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/public/amsfonts/cmextra/cmex9.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmmi5.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfo
+nts/cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
+cmmi7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.p
+fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></us
+r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/share/
+texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/
+texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-di
+st/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/share/texlive/texmf-dist/fonts
+/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmsy7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfon
+ts/cm/cmsy9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symb
+ols/msam10.pfb></usr/share/texmf/fonts/type1/public/cm-super/sftt0900.pfb></usr
+/share/texmf/fonts/type1/public/cm-super/sftt1000.pfb></usr/share/texlive/texmf
+-dist/fonts/type1/urw/times/utmb8a.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/ut
+mri8a.pfb>
+Output written on .build/paper.pdf (8 pages, 928267 bytes).
+Transcript written on .build/paper.log.
+Latexmk: Getting log file '.build/paper.log'
+Latexmk: Examining '.build/paper.fls'
+Latexmk: Examining '.build/paper.log'
+Latexmk: Found input bbl file '.build/paper.bbl'
+Latexmk: Log file says output to '.build/paper.pdf'
+Latexmk: Using bibtex to make bibliography file(s).
+  ===Source file '.build/paper.bbl' for 'pdflatex'
+Latexmk: Found bibliography file(s):
+  ./paper_anon.bib
+Latexmk: applying rule 'bibtex .build/paper'...
+Rule 'bibtex .build/paper':  Reasons for rerun
+Changed files or newly in use/created:
+  .build/paper.aux
+
+------------
+Run number 2 of rule 'bibtex .build/paper'
+------------
+====== ENV{BIBINPUTS} changed to '/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper:.build:/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper/.build:'
+Latexmk: Change directory to '.build/'.
+To assist finding of files in document directory, I set
+  BIBINPUTS='/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper:.build:/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper/.build:'
+  BSTINPUTS='/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper:'.
+------------
+Running 'bibtex  "paper.aux"'
+------------
+This is BibTeX, Version 0.99d (TeX Live 2025/Debian)
+The top-level auxiliary file: paper.aux
+The style file: ai4science_ysda2026.bst
+Database file #1: paper_anon.bib
+Latexmk: Change directory back to '/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper'
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  .build/paper.aux
+
+------------
+Run number 2 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -recorder --jobname="paper" -output-directory=".build"  "paper.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./paper.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+(./ai4science_ysda2026.sty
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2aenc.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/t2aenc.dfu)))
+(/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+(/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/ru/babel-russian.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-russian/russianb.ldf)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-english/english.ldf))
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/times.sty) (./fancyhdr.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(./algorithm.sty
+Document Style `algorithm' - floating environment
+(/usr/share/texlive/texmf-dist/tex/latex/float/float.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty)) (./algorithmic.sty
+Document Style `algorithmic' - environment
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/eso-pic/eso-pic.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/forloop/forloop.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/svg/svg.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrbase.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlfile.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlfile-hook.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlogo.sty))))
+(/usr/share/texlive/texmf-dist/tex/latex/trimspaces/trimspaces.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/shellesc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/transparent/transparent.sty
+(/usr/share/texlive/texmf-dist/tex/latex/transparent/transparent-nometadata.sty
+(/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/pgf.revision.tex)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered
+.code.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.de
+f)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.
+tex)) (/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1ptm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(.build/paper.aux) (/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmr.fd)
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(.build/paper.out) (.build/paper.out)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-ptm.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+
+Package hyperref Warning: Ignoring empty anchor on input line 45.
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [1{/var/li
+b/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts
+/enc/dvips/base/8r.enc}] [2{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-
+t1.enc} <./figures/structures.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 246--253
+[]\T1/ptm/m/n/10 (+20) All three slice fits passed the manda-tory
+
+Underfull \hbox (badness 10000) in paragraph at lines 246--253
+\T1/ptm/m/n/10 (+20) checks with exit code 0 and sta-tus \T1/cmtt/m/n/10 passed
+\T1/ptm/m/n/10 (+20) :
+
+Underfull \hbox (badness 10000) in paragraph at lines 246--253
+\T1/cmtt/m/n/10 check_fit_perturbation_1d.py \T1/ptm/m/n/10 (+20) (con-trol
+
+Underfull \hbox (badness 10000) in paragraph at lines 246--253
+\T1/ptm/m/n/10 (+20) COBYLA, 500 calls), \T1/cmtt/m/n/10 check_fit_table.py \T1
+/ptm/m/n/10 (+20) and
+
+Underfull \hbox (badness 4048) in paragraph at lines 246--253
+\T1/cmtt/m/n/10 check_fit_draw_1d.py\T1/ptm/m/n/10 (+20) . The re-fine-ment cha
+nged
+[3 <./svg-inkscape/fitdraw_PBIAn1_300719_s1_exp_slice_max_svg-raw.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 417--425
+[]\T1/ptm/m/n/10 (+20) The com-par-i-son cov-ers four stud-ies of re-lated
+
+Underfull \hbox (badness 7963) in paragraph at lines 417--425
+\T1/ptm/m/n/10 (+20) perylenebisimide donor--acceptor sys-tems: PBI--Cz
+[4 <./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_slice_max_svg-raw.pdf> <./svg-i
+nkscape/fitdraw_PBIAn2_300719s1_exp2_slice_late_svg-raw.pdf
+
+pdfTeX warning: pdflatex (file ./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_slic
+e_late_svg-raw.pdf): PDF inclusion: multiple pdfs with page group included in a
+ single page
+> <./svg-inkscape/fitdraw_PBIAn1_300719_s1_exp_2d_svg-raw.pdf
+
+pdfTeX warning: pdflatex (file ./svg-inkscape/fitdraw_PBIAn1_300719_s1_exp_2d_s
+vg-raw.pdf): PDF inclusion: multiple pdfs with page group included in a single 
+page
+>]
+Underfull \hbox (badness 2626) in paragraph at lines 510--517
+ \T1/ptm/b/n/10 (+20) Scope of the com-par-i-son. \T1/ptm/m/n/10 (+20) Lit-er-a
+-ture spec-tra were
+[5 <./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_svg-raw.pdf>]
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1ptm.fd)
+Underfull \hbox (badness 2158) in paragraph at lines 607--609
+[]\T1/ptm/m/n/10 (+20) Tables: \T1/cmtt/m/n/10 results/tables/1d-fit_results.cs
+v\T1/ptm/m/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 611--615
+[]\T1/ptm/m/n/10 (+20) Two-dimensional fits: \T1/cmtt/m/n/10 results/fits/2d/
+
+Underfull \hbox (badness 10000) in paragraph at lines 611--615
+\T1/cmtt/m/n/10 PBIAn{1,2}_2d_v1_report.json\T1/ptm/m/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 615--618
+[]\T1/ptm/m/n/10 (+20) Checks: \T1/cmtt/m/n/10 *_perturbation_report.json\T1/pt
+m/m/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 615--618
+\T1/cmtt/m/n/10 *_refit_report.json\T1/ptm/m/n/10 (+20) , \T1/cmtt/m/n/10 *_dra
+w_report.json\T1/ptm/m/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 618--619
+[]\T1/ptm/m/n/10 (+20) Grid-quality re-cal-cu-la-tion:
+[6]
+Overfull \hbox (13.2725pt too wide) in paragraph at lines 670--673
+\T1/cmtt/m/n/9 perturbation_*.py\T1/ptm/m/n/9 (-20) , 
+
+Overfull \hbox (8.54866pt too wide) in paragraph at lines 670--673
+\T1/cmtt/m/n/9 check_refit_*.py\T1/ptm/m/n/9 (-20) , 
+(.build/paper.bbl
+Underfull \vbox (badness 10000) has occurred while \output is active [7])
+[8] (.build/paper.aux) )
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/public/amsfonts/cmextra/cmex9.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmmi5.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfo
+nts/cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
+cmmi7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.p
+fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></us
+r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/share/
+texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/
+texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-di
+st/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/share/texlive/texmf-dist/fonts
+/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmsy7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfon
+ts/cm/cmsy9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symb
+ols/msam10.pfb></usr/share/texmf/fonts/type1/public/cm-super/sftt0900.pfb></usr
+/share/texmf/fonts/type1/public/cm-super/sftt1000.pfb></usr/share/texlive/texmf
+-dist/fonts/type1/urw/times/utmb8a.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/ut
+mri8a.pfb>
+Output written on .build/paper.pdf (8 pages, 928267 bytes).
+Transcript written on .build/paper.log.
+Latexmk: Getting log file '.build/paper.log'
+Latexmk: Examining '.build/paper.fls'
+Latexmk: Examining '.build/paper.log'
+Latexmk: Found input bbl file '.build/paper.bbl'
+Latexmk: Log file says output to '.build/paper.pdf'
+Latexmk: Using bibtex to make bibliography file(s).
+  ===Source file '.build/paper.bbl' for 'pdflatex'
+Latexmk: Found bibliography file(s):
+  ./paper_anon.bib
+Latexmk: All targets (.build/paper.pdf) are up-to-date
+

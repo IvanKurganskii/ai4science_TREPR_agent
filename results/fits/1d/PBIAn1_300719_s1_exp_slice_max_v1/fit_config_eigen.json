@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "D": {"value": 1500000000, "bounds": [300000000, 3000000000], "vary": true},
+    "E": {"value": 20000000, "bounds": [0, 400000000], "vary": true},
+    "g_iso": {"value": 2.016, "bounds": [2.0, 2.12], "vary": true},
+    "gauss": {"value": 0.0001, "bounds": [0.000001, 0.0005], "vary": true},
+    "ham_strain": {"value": 0, "bounds": [0, 100000000], "vary": false},
+    "lorentz": {"value": 0, "bounds": [0, 0.0005], "vary": false},
+    "pop_x": {"value": 0.2, "bounds": [0, 1], "vary": true},
+    "pop_y": {"value": 0.5, "bounds": [0, 1], "vary": true},
+    "pop_z": {"value": 0.3, "bounds": [0, 1], "vary": true},
+    "basis": {"value": "eigen", "choices": ["eigen"], "vary": false},
+    "freq": {"value": 9707944540, "vary": false},
+    "temperature": {"value": 80.031, "vary": false}
+  },
+  "settings": {"harmonic": 0, "mesh": 25}
+}

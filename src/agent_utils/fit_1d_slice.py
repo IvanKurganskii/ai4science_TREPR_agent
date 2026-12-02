@@ -5,6 +5,7 @@ All parameter bounds, values and fixed/free flags use the shared FitConfig:
 --fit-config JSON, --bounds NAME LOW HIGH, --initial NAME VALUE,
 --fix NAME VALUE and --vary NAME. D defaults to 500--3000 MHz (values in Hz).
 Both stages retain the selected bounds; there is no implicit bounds reduction.
+--normalization maxabs|nnls|range applies to both stages and saved predictions.
 Fixed/dependent parameters are restored in the full model. Optuna Dashboard is
 always disabled. See src/fit_utils/README.md for configuration and output fields.
 """
@@ -91,12 +92,15 @@ def main(argv=None):
     parameters = {k: v for k, v in params.items() if k != "pop"}
     parameters.update({alias: params[canonical] for alias, canonical in (("p_x", "pop_x"), ("p_y", "pop_y"), ("p_z", "pop_z"))})
     parameters["loss_mse"] = result["loss"]
+    parameters["normalization"] = result["config"].normalization
     (out / f"{name}_params.json").write_text(json.dumps(parameters, indent=2, allow_nan=False)+"\n", encoding="utf-8")
     report = {"status": "optimized_unchecked", "name": name, "slice": str(args.slice),
               "backend": "MaRS SpectrumFitter: Optuna TPE / Nevergrad Cobyla",
               "loss_mse": result["loss"], "tpe_loss_mse": result["tpe_loss"],
+              "normalization": result["config"].normalization,
               "n_evaluations_tpe": result["tpe_evaluations"], "n_evaluations_cobyla": result["n_evaluations"],
               "n_free_model": result["config"].n_free_model,
+              "n_parameters": result["config"].n_free_model + int(result["config"].normalization == "nnls"),
               "free_coordinates": list(result["config"].free_names),
               "dependent_population": result["config"].population_pivot,
               "fit_config": str(out / names[2]), "parameters": parameters,

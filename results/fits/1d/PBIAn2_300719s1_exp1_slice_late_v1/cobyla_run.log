@@ -1,0 +1,3 @@
+Initial loss: 0.018709408; best feasible loss: 0.018698137
+Parameters saved to results/fits/1d/PBIAn2_300719s1_exp1_slice_late_v1/cobyla/cobyla_fit_results.csv
+Best spectrum saved to results/fits/1d/PBIAn2_300719s1_exp1_slice_late_v1/cobyla/cobyla_best_spectrum.npz

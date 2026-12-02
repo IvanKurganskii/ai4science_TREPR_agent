@@ -1,0 +1,95 @@
+{
+  "status": "optimized_unchecked",
+  "name": "PBIAn2_2d_v2",
+  "method": "staged",
+  "backend_cobyla": "MaRS Spectrum2DFitter / Nevergrad Cobyla",
+  "loss_mse_scaled": 0.001333470770773932,
+  "initial_loss_mse_scaled": 0.001348224511565428,
+  "n_evaluations": 99,
+  "n_invalid": 0,
+  "n_free_model": 5,
+  "n_parameters": 5,
+  "free_coordinates": [
+    "p_x",
+    "tau_intra",
+    "tau_out_x",
+    "tau_out_y",
+    "tau_out_z"
+  ],
+  "dependent_population": "p_y",
+  "best_parameters": {
+    "p_x": 0.06274374353413134,
+    "p_y": 0.9372562564658686,
+    "p_z": 0.0,
+    "tau_intra": 333.3966731491776,
+    "tau_out_x": 9.852832324927226,
+    "tau_out_y": 0.7163427448529135,
+    "tau_out_z": 0.10001924503762538,
+    "rise_time_us": 0.5
+  },
+  "fixed_spin_model": {
+    "model": "high_j",
+    "hamiltonian": {
+      "g": 2.011943616357732,
+      "D": 1093395128.230916,
+      "E": 117536251.76661108,
+      "gauss": 0.0012018756152549104,
+      "lorentz": 0.0,
+      "ham_strain": 0.0
+    },
+    "settings": {
+      "freq": 9738438740.0,
+      "temperature": 79.963,
+      "mesh": 40,
+      "frame": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "device": "auto",
+      "dtype": "float64",
+      "harmonic": 0
+    }
+  },
+  "source": {
+    "path": "/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/results/spectra/processed/PBIAn2_300719s1_exp2_win20us.npz",
+    "sha256": "bfa14dc897e64367db33373df5f3c189c4dbdb3990b32015a7ffa193f622f058",
+    "loader": {
+      "path": "/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/results/spectra/processed/PBIAn2_300719s1_exp2_win20us.npz",
+      "field_unit": "T",
+      "time_unit": "s"
+    }
+  },
+  "fixed_model_sources": [
+    {
+      "path": "/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/results/fits/1d/PBIAn2_300719s1_exp2_slice_max_v2/cobyla_xyz_v4/cobyla_fit_results.csv",
+      "sha256": "9c74d2b480ed26f6032d228d03be8a374a8768b4638ceae45a772a0fb7834015"
+    },
+    {
+      "path": "/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/results/fits/1d/PBIAn2_300719s1_exp2_slice_max_v2/cobyla_xyz_v4/cobyla_fit_config.json",
+      "sha256": "74224786ce740309c0d458a66741cf2ddc4e25a72199767c48f73843613cfd18"
+    }
+  ],
+  "axis_order": [
+    "time",
+    "field"
+  ],
+  "field_unit": "T",
+  "time_unit": "s",
+  "time_zero_s": 4.9625e-06,
+  "fit_window_s": [
+    4.9625e-06,
+    2e-05
+  ],
+  "normalization": "maxabs",
+  "normalization_reference": 0.24372726511233828,
+  "scale": 0.24372726511233828,
+  "population_mode": "raw",
+  "population_basis": "xyz",
+  "relaxation_basis": "eigen",
+  "decay_basis": "xyz",
+  "parameters": "PBIAn2_2d_v2_params.json",
+  "fit_config": "PBIAn2_2d_v2_fit_config.json",
+  "spectrum": "PBIAn2_2d_v2_spectrum.npz",
+  "report": "PBIAn2_2d_v2_report.json"
+}

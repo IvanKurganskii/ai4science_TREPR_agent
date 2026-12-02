@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "dimension": "1d",
+  "table": "/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/results/tables/1d-fit_results.csv",
+  "spectrum_id": "PBIAn2_300719s1_exp2_slice_late",
+  "fit_id": "PBIAn2_300719s1_exp2_slice_late_v1",
+  "errors": [],
+  "population_atol": 1e-06,
+  "table_sha256": "d20549296740fe222438ad69f34cd55d99dfde521a813f2796abd6ca89dee893",
+  "matching_rows": 1,
+  "row_line": 4,
+  "parameters": {
+    "population_basis": "xyz",
+    "D_MHz": 1093.395128230916,
+    "E_MHz": 117.53625176661107,
+    "px": 0.21531847905835547,
+    "py": 0.32914834950473476,
+    "pz": 0.45553317143690975,
+    "lw_Gs": 12.018756152549104,
+    "g": 2.011943616357732,
+    "E_over_D": 0.10749659362099187,
+    "population_sum": 1.0
+  }
+}

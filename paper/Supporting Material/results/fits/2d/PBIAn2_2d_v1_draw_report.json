@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "dimension": "2d",
+  "figure": "results/fits/2d/fitdraw_PBIAn2_300719s1_exp2.svg",
+  "spectrum_id": "PBIAn2_300719s1_exp2",
+  "fit_id": "PBIAn2_2d_v1",
+  "errors": [],
+  "size_bytes": 644745,
+  "fit_sha256": "f84f23a41e15298980f598a7e0d9df5f4fe9a78ae6894b0657059ec78cb65704",
+  "figure_sha256": "116b55e699d06403422cd534e519767474fe494fa26c29582d00ea9e4c4cf41c",
+  "n_panels": 12,
+  "original_figure_sha256": "19f3e58cba8e1a921a62e121773ca9af5b73600c77cccda59c1754002b13c4c2",
+  "original_fit_sha256": "23b87e0efd8904bab886a53e98f4b83429dea5f63b635024a2e8a353266d5b58"
+}

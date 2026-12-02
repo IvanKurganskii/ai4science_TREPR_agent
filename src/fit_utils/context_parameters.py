@@ -10,6 +10,7 @@ import math
 from pathlib import Path
 
 from .fit_parameters import add_fit_arguments
+from .normalization import validate_normalization
 from ..mars_simulation.validation import POPULATION_BASES, population_basis as validate_population_basis
 
 
@@ -57,7 +58,7 @@ def _domain(name, value):
 
 
 def _entries(value):
-    if (not isinstance(value, dict) or set(value)-{"schema_version", "parameters", "population_basis"}
+    if (not isinstance(value, dict) or set(value)-{"schema_version", "parameters", "population_basis", "normalization"}
             or type(value.get("schema_version", 1)) is not int or value.get("schema_version", 1) != 1):
         raise ValueError("2D context config accepts schema_version=1, parameters and population_basis")
     if "population_basis" in value:
@@ -81,7 +82,8 @@ class ContextFitConfig:
     never move. Null disables a time term and is allowed only with vary=false.
     """
 
-    def __init__(self, parameters=None, population_basis="xyz"):
+    def __init__(self, parameters=None, population_basis="xyz", *, normalization="maxabs"):
+        self.normalization = validate_normalization(normalization)
         self.population_basis = validate_population_basis(population_basis)
         self.parameters = copy.deepcopy(DEFAULT_PARAMETERS)
         for name, spec in _entries({"parameters": {} if parameters is None else parameters}).items():
@@ -120,7 +122,8 @@ class ContextFitConfig:
 
     @classmethod
     def from_dict(cls, value):
-        return cls(_entries(value), value.get("population_basis", "xyz"))
+        return cls(_entries(value), value.get("population_basis", "xyz"),
+                   normalization=value.get("normalization", "maxabs"))
 
     def _initial_populations(self):
         varying = self.population_variables
@@ -230,16 +233,19 @@ class ContextFitConfig:
             self.check_point(values)
             for name in result:
                 result[name]["value"] = values[name]
-        return {"schema_version": 1, "parameters": result, "population_basis": self.population_basis}
+        return {"schema_version": 1, "parameters": result, "population_basis": self.population_basis,
+                "normalization": self.normalization}
 
 
 def config_from_args(args, *, inherited=None, initial=None):
     definitions = copy.deepcopy(DEFAULT_PARAMETERS)
     basis = "xyz"
+    normalization = "maxabs"
     if inherited is not None:
         for name, spec in _entries(inherited).items():
             definitions[name].update(spec)
         basis = inherited.get("population_basis", basis)
+        normalization = inherited.get("normalization", normalization)
     for supplied, value in (initial or {}).items():
         if supplied == "population_basis":
             basis = validate_population_basis(value)
@@ -250,6 +256,7 @@ def config_from_args(args, *, inherited=None, initial=None):
         for name, spec in _entries(value).items():
             definitions[name].update(spec)
         basis = value.get("population_basis", basis)
+        normalization = value.get("normalization", normalization)
     def cli_value(raw):
         return None if raw.lower() in ("null", "none") else float(raw)
     for supplied, raw in args.initial:
@@ -266,4 +273,5 @@ def config_from_args(args, *, inherited=None, initial=None):
         definitions[name]["vary"] = True
     if getattr(args, "basis", None) is not None:
         basis = validate_population_basis(args.basis)
-    return ContextFitConfig(definitions, basis)
+    normalization = getattr(args, "normalization", None) or normalization
+    return ContextFitConfig(definitions, basis, normalization=normalization)

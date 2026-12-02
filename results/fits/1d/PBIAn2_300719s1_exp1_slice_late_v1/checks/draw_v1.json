@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "dimension": "1d",
+  "figure": "/mnt/c/Users/kurga/OneDrive/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/YSDA/AI4Science/my_project/results/fits/1d/PBIAn2_300719s1_exp1_slice_late_v1/fitdraw_PBIAn2_300719s1_exp1_slice_late.svg",
+  "spectrum_id": "PBIAn2_300719s1_exp1_slice_late",
+  "fit_id": "PBIAn2_300719s1_exp1_slice_late_v1",
+  "errors": [],
+  "size_bytes": 24772,
+  "fit_sha256": "63f4719e1283d145b66503739a82c736656b629df5fc58e18115678f1188bbda",
+  "figure_sha256": "04d7135981b8539bae4015083795649c1fa3e8f9a08fc90f1b7e97acb21aae78",
+  "n_panels": 1
+}

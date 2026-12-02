@@ -1,0 +1,23 @@
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1}Данные и метод}{1}{section.1}%
+\contentsline {part}{Часть I. Фиты срезов и спиновые гамильтонианы}{2}{part*.2}%
+\contentsline {section}{\numberline {2}Условия фитов срезов}{2}{section.2}%
+\contentsline {section}{\numberline {3}Спиновые гамильтонианы}{2}{section.3}%
+\contentsline {paragraph}{Характеристика.}{2}{section*.5}%
+\contentsline {paragraph}{Проверки части I.}{5}{section*.9}%
+\contentsline {part}{Часть II. Кинетические параметры и населённости}{5}{part*.10}%
+\contentsline {section}{\numberline {4}Контракт двумерных фитов}{5}{section.4}%
+\contentsline {section}{\numberline {5}Кинетические параметры}{5}{section.5}%
+\contentsline {paragraph}{Характеристика.}{5}{section*.13}%
+\contentsline {section}{\numberline {6}Проверки части II}{6}{section.6}%
+\contentsline {paragraph}{Интерпретация проверок.}{6}{section*.15}%
+\contentsline {section}{\numberline {7}Сравнение с литературой по диадам}{6}{section.7}%
+\contentsline {paragraph}{Расщепление в нулевом поле.}{9}{section*.19}%
+\contentsline {paragraph}{$g$-фактор.}{9}{section*.20}%
+\contentsline {paragraph}{Населённости подуровней.}{9}{section*.21}%
+\contentsline {paragraph}{Времена.}{9}{section*.22}%
+\contentsline {paragraph}{Ширина линии.}{9}{section*.23}%
+\contentsline {paragraph}{Границы сравнения.}{9}{section*.24}%
+\contentsline {paragraph}{Работы для дальнейшего чтения.}{9}{section*.25}%
+\contentsline {section}{\numberline {8}Ограничения и оговорки}{10}{section.8}%
+\contentsline {section}{\numberline {9}Воспроизведение}{10}{section.9}%

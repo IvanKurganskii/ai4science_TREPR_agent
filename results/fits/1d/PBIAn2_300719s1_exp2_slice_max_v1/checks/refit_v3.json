@@ -1,0 +1,52 @@
+{
+  "status": "failed",
+  "dimension": "1d",
+  "objective": "noise_k",
+  "backend": "mars.optimization / nevergrad Cobyla",
+  "mars_version": "0.0.5.post5",
+  "budget": 500,
+  "objective_calls": 500,
+  "time_limit_seconds": 300.0,
+  "model_simulations": 340,
+  "invalid_candidates": 154,
+  "distinct_feasible_points": 340,
+  "saved_k": 9084.791142246759,
+  "initial_k": 9084.791142246759,
+  "best_k": 8917.80293838,
+  "spectrum_relative_error": 0.0,
+  "comparison": {
+    "improvement": 166.98820386675834,
+    "tolerance": 9.084792142246759,
+    "relative_improvement": 0.018381072415657153,
+    "stable": false
+  },
+  "initial_parameters": {
+    "simulation.hamiltonian.g": 2.0121735056960586,
+    "simulation.hamiltonian.D": 1095537304.9377313,
+    "simulation.hamiltonian.E": 120558672.86468418,
+    "simulation.hamiltonian.gauss": 0.000499916629064626,
+    "simulation.populations.p_x": 0.5368246302340763,
+    "simulation.populations.p_y": 0.46317536976592366,
+    "simulation.populations.p_z": 0.0
+  },
+  "best_parameters": {
+    "simulation.hamiltonian.g": 2.012007026492624,
+    "simulation.hamiltonian.D": 1093526585.3778958,
+    "simulation.hamiltonian.E": 120424252.22758439,
+    "simulation.hamiltonian.gauss": 0.0004999123707057664,
+    "simulation.populations.p_x": 0.5413126825525584,
+    "simulation.populations.p_y": 0.45868727908473855,
+    "simulation.populations.p_z": 3.8362703014271915e-08
+  },
+  "inputs_sha256": {
+    "results/spectra/slices/PBIAn2_300719s1_exp2_slice_max.csv": "bdabe0cda8f8dc9bbaaa43e5b367d94cfe3e65b5d45361b7bd7952c1feccec2b",
+    "results/spectra/processed/cleaned_0c6023cd9276480a997662bb9679031f.csv": "0351151acef6d09babaabf222910eb2c32059828befe932c7c0b3257d80122d9",
+    "results/fits/1d/PBIAn2_300719s1_exp2_slice_max_v1/cobyla_xyz_v4/cobyla_best_spectrum.npz": "9ab454051d91f4d8bf0b00f81be0927dcef3a254447873a8e2d6d32678a2c716",
+    "results/fits/1d/PBIAn2_300719s1_exp2_slice_max_v1/problem_1d_v4.json": "fad3e3a8e43456c5844f0aa779461f2a74c72af272a2ddeafe2c66d020ced0e4"
+  },
+  "warnings": [
+    "This is a bounded local check, not a proof of a global minimum",
+    "Shared free parameters require a joint check; this checker handles one dataset"
+  ],
+  "elapsed_seconds": 50.29544721300772
+}

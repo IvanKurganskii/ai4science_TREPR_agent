@@ -1,0 +1,134 @@
+{
+  "status": "passed",
+  "dimension": "2d",
+  "min_pearson": 0.32,
+  "pearson_passed": true,
+  "min_r_squared": 0.2,
+  "r_squared_passed": true,
+  "original": {
+    "pearson_r": 0.9887299193640708,
+    "r_squared": 0.9762468882503262,
+    "Q": 21.251473455013357,
+    "K": 451.6251240091373,
+    "rmse": 0.0031821797595384367,
+    "rss": 7.32740804580294,
+    "residual_mean": 0.0007537768399349871,
+    "n_points": 723604,
+    "n_parameters": 7,
+    "noise_sigma": 0.00014973997724303042
+  },
+  "perturbations": [
+    {
+      "D": -2.0,
+      "E": -1.0
+    }
+  ],
+  "controls": [
+    {
+      "factors": {
+        "D": -2.0,
+        "E": -1.0
+      },
+      "D_Hz": -2186790256.461832,
+      "E_Hz": -117536251.76661108,
+      "metrics": {
+        "pearson_r": -0.5660014123669733,
+        "r_squared": -1.445458633988629,
+        "Q": 215.62988506399105,
+        "K": 46496.247332709994,
+        "rmse": 0.03228825790619987,
+        "rss": 754.3800348858574,
+        "residual_mean": -0.003833411178774849,
+        "n_points": 723604,
+        "n_parameters": 7,
+        "noise_sigma": 0.00014973997724303042
+      },
+      "Q_original_minus_control": -194.3784116089777,
+      "rounding_tolerance": 3.0642849689000834e-12,
+      "original_not_worse": true
+    }
+  ],
+  "comparison_passed": true,
+  "inputs_sha256": {
+    "results/spectra/processed/PBIAn2_300719s1_exp2_win20us.npz": "bfa14dc897e64367db33373df5f3c189c4dbdb3990b32015a7ffa193f622f058",
+    "results/fits/2d/PBIAn2_2d_v1_spectrum.npz": "23b87e0efd8904bab886a53e98f4b83429dea5f63b635024a2e8a353266d5b58",
+    "results/fits/2d/PBIAn2_2d_v1_params.json": "83e927fbe47e97d064fc8bd8bfc15037f4f81f4b9a31205e2e552019c64deb56"
+  },
+  "noise_window_ns": [
+    0.0,
+    500.0
+  ],
+  "projection": {
+    "operation": "2d",
+    "shape": [
+      1204,
+      601
+    ],
+    "fit_window_ns": [
+      4962.5,
+      20000.0
+    ],
+    "fit_time_offset_ns": 4962.5
+  },
+  "warnings": [
+    "One fixed control does not establish a global optimum or parameter uniqueness",
+    "The same signed population numbers and basis are retained for every control",
+    "Control D/E may lie outside the original search bounds; no clipping or skipping is allowed"
+  ],
+  "D_Hz": 1093395128.230916,
+  "E_Hz": 117536251.76661108,
+  "spectrum_relative_error": 5.693982493677075e-17,
+  "normalization": {
+    "snapshot_mode": "none",
+    "frozen_divisor": 1.0,
+    "calibration": {
+      "scale": 1.8073150886925422e-05,
+      "offset": 0.0
+    }
+  },
+  "backend_metadata": {
+    "dimension": "2d",
+    "shape": [
+      1204,
+      601
+    ],
+    "axis_order": [
+      "time",
+      "field"
+    ],
+    "mars_epr_version": "0.0.5.post5",
+    "numpy_version": "2.4.6",
+    "torch_version": "2.14.1+cu130",
+    "python_version": "3.11.16",
+    "population_mode": "raw",
+    "input_populations": {
+      "p_x": 0.46898110817670957,
+      "p_y": 0.3916060426916975,
+      "p_z": 0.1394128491315929
+    },
+    "effective_populations": [
+      0.46898110817670957,
+      0.3916060426916975,
+      0.1394128491315929
+    ],
+    "context": {
+      "p_x": 0.46898110817670957,
+      "p_y": 0.3916060426916975,
+      "p_z": 0.1394128491315929,
+      "tau_intra": 1.1010757875212747,
+      "tau_out_x": 573.4828671961251,
+      "tau_out_y": 658.5748835698859,
+      "tau_out_z": 0.8181355066693095
+    },
+    "rise_time_us": 0.046026491917330555,
+    "normalization": "none",
+    "normalization_divisor": 1.0,
+    "threads": 2,
+    "relaxation_basis": "eigen",
+    "decay_basis": "xyz",
+    "population_basis": "xyz",
+    "backend": "MaRS CoupledTimeSpectra"
+  },
+  "reason": "all_controls_not_better",
+  "elapsed_seconds": 47.78742855500013
+}

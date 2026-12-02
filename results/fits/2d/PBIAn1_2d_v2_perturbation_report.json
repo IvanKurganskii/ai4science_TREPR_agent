@@ -1,0 +1,134 @@
+{
+  "status": "passed",
+  "dimension": "2d",
+  "min_pearson": 0.32,
+  "pearson_passed": true,
+  "min_r_squared": 0.2,
+  "r_squared_passed": true,
+  "original": {
+    "pearson_r": 0.7360095570077457,
+    "r_squared": 0.4820865048759243,
+    "Q": 1.3415497264533984,
+    "K": 1.7997556685471883,
+    "rmse": 0.006267033453747165,
+    "rss": 33.7916411590069,
+    "residual_mean": -0.0018148716503139563,
+    "n_points": 860370,
+    "n_parameters": 5,
+    "noise_sigma": 0.004671501578014807
+  },
+  "perturbations": [
+    {
+      "D": -2.0,
+      "E": -1.0
+    }
+  ],
+  "controls": [
+    {
+      "factors": {
+        "D": -2.0,
+        "E": -1.0
+      },
+      "D_Hz": -2468053808.546422,
+      "E_Hz": -124403225.18953268,
+      "metrics": {
+        "pearson_r": -0.24950589472069945,
+        "r_squared": -0.9056465647868317,
+        "Q": 2.573352850642372,
+        "K": 6.622144893909223,
+        "rmse": 0.012021386971548528,
+        "rss": 124.33529054450266,
+        "residual_mean": -0.002032436344120718,
+        "n_points": 860370,
+        "n_parameters": 5,
+        "noise_sigma": 0.004671501578014807
+      },
+      "Q_original_minus_control": -1.2318031241889735,
+      "rounding_tolerance": 3.656954349142967e-14,
+      "original_not_worse": true
+    }
+  ],
+  "comparison_passed": true,
+  "inputs_sha256": {
+    "results/spectra/processed/cleaned_bb0b395ba3b74a2f96e8f84892d8d28c.csv": "46f085ef7e2c33a158c9ad0a8077973b9970ecc8b388d50420ff0a3763aaaff2",
+    "results/fits/2d/PBIAn1_2d_v2_spectrum.npz": "e9c91c0d61741da6149920e721ef3a01bd7b124f5d0bc284a1a273dc911882e0",
+    "results/fits/2d/PBIAn1_2d_v2_params.json": "886a17829766289c83a81ac844691b7c70a0e15aea9bf5701db5b9b753e4bb59"
+  },
+  "noise_window_ns": [
+    0.0,
+    500.0
+  ],
+  "projection": {
+    "operation": "2d",
+    "shape": [
+      3570,
+      241
+    ],
+    "fit_window_ns": [
+      2150.0,
+      19995.0
+    ],
+    "fit_time_offset_ns": 2150.0
+  },
+  "warnings": [
+    "One fixed control does not establish a global optimum or parameter uniqueness",
+    "The same signed population numbers and basis are retained for every control",
+    "Control D/E may lie outside the original search bounds; no clipping or skipping is allowed"
+  ],
+  "D_Hz": 1234026904.273211,
+  "E_Hz": 124403225.18953268,
+  "spectrum_relative_error": 7.400795987076482e-17,
+  "normalization": {
+    "snapshot_mode": "none",
+    "frozen_divisor": 1.0,
+    "calibration": {
+      "scale": 2.068473628265939e-06,
+      "offset": 0.0
+    }
+  },
+  "backend_metadata": {
+    "dimension": "2d",
+    "shape": [
+      3570,
+      241
+    ],
+    "axis_order": [
+      "time",
+      "field"
+    ],
+    "mars_epr_version": "0.0.5.post5",
+    "numpy_version": "2.4.6",
+    "torch_version": "2.14.1+cu130",
+    "python_version": "3.11.16",
+    "population_mode": "raw",
+    "input_populations": {
+      "p_x": 0.11525112695022827,
+      "p_y": 0.8847488730497717,
+      "p_z": 0.0
+    },
+    "effective_populations": [
+      0.11525112695022827,
+      0.8847488730497717,
+      0.0
+    ],
+    "context": {
+      "p_x": 0.11525112695022827,
+      "p_y": 0.8847488730497717,
+      "p_z": 0.0,
+      "tau_intra": 6501.713840095411,
+      "tau_out_x": 2588.4415139820185,
+      "tau_out_y": 0.37523955414526283,
+      "tau_out_z": 0.18557699812597392
+    },
+    "rise_time_us": 0.5,
+    "normalization": "none",
+    "normalization_divisor": 1.0,
+    "threads": 2,
+    "relaxation_basis": "eigen",
+    "decay_basis": "xyz",
+    "population_basis": "xyz",
+    "backend": "MaRS CoupledTimeSpectra"
+  },
+  "reason": "all_controls_not_better",
+  "elapsed_seconds": 250.7797249360001
+}

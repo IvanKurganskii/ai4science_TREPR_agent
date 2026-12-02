@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "dimension": "1d",
+  "figure": "results/fits/1d/PBIAn2_300719s1_exp2_slice_max_v2/cobyla_xyz_v4/fitdraw_PBIAn2_300719s1_exp2_slice_max.svg",
+  "spectrum_id": "PBIAn2_300719s1_exp2_slice_max",
+  "fit_id": "PBIAn2_300719s1_exp2_slice_max_v2",
+  "errors": [],
+  "size_bytes": 34941,
+  "fit_sha256": "80130274329dae6ea7f6c61934ea59aeef47f7ac3c65752f8b1294d24eafd54f",
+  "figure_sha256": "f4fc2b305cf313635e616bca8db29f825080a21a0e0de552df3c5099df95212f",
+  "n_panels": 1,
+  "original_figure_sha256": "0d3708b19de563fe7e34476dde70a6f8d980c4949c30824a6c32ce5e861a6009"
+}

@@ -4,22 +4,57 @@
 используй [README_2D.md](README_2D.md): TPE, MaRS Cobyla и обе стадии вместе.
 Ниже — контракт трёх **1D**-фитеров.
 
-Общий контракт реализован в `fit_parameters.py`. Он используется всеми тремя
+Общий контракт реализован в [fit_parameters.py](../../../AI4Science/src/fit_parameters.py). Он используется всеми тремя
 точками входа из корня проекта в существующей среде `../.mars_env`:
 
 | Фитер | Назначение |
 |---|---|
-| `src/fit_utils/tpe_search.py` | Глобальный поиск Optuna TPE |
-| `src/fit_utils/cobyla_fit.py` | Локальный COBYLA: SciPy по умолчанию, `--backend mars` для MaRS/Nevergrad |
+| `../AI4Science/src/tpe_search.py` | Глобальный поиск Optuna TPE |
+| `../AI4Science/src/cobyla_fit.py` | Локальный COBYLA: SciPy по умолчанию, `--backend mars` для MaRS/Nevergrad |
 | `src/agent_utils/fit_1d_slice.py` | Обе стадии через MaRS SpectrumFitter: Optuna TPE → Nevergrad Cobyla; Dashboard отключён |
 
+Для вызова через Goose передавай `input_file`, `output_dir` и при наличии `fit_config`.
+У `tpe-search-mcp__tpe_search` число испытаний задаёт `n_trials`. У `cobyla-fit-mcp__cobyla_fit`
+задай `budget`, при необходимости `backend="mars"` и `tpe_results` с путём к CSV от TPE.
+Ключи вроде `--mesh`, `--field-unit`, `--normalization`, `--bounds`, `--fix` и `--vary`
+передавай отдельными элементами `options`. Например, `options=["--mesh", "25"]`.
+Лаунчеры MCP запускаются в среде агента. Фиты считаются в `../.mars_env` относительно папки агента.
+
 Эти инструменты описывают один стационарный триплетный срез, не подбирают 2D-кинетику.
-Все используют один симулятор MaRS и MSE после независимой нормировки обоих
-спектров на max(abs), сохраняя знак. Число `loss` само по себе не означает
+Все используют один симулятор MaRS и MSE с выбранным масштабированием спектров.
+Режим по умолчанию — maxabs. Число `loss` само по себе не означает
 прохождения проверок проекта. Для готовности нужны обязательные проверки
 по инструкции моделирования; знаки эмиссии/абсорбции не отбрасываются.
 
 ## Параметры по умолчанию
+
+Нормировку агент выбирает самостоятельно до запуска через
+`--normalization maxabs|nnls|range` или верхнее поле `"normalization"` в JSON-конфиге.
+Общий модуль [normalization.py](normalization.py) возвращает пару `(scaled_model, scale)`.
+
+| Режим | Масштабирование каждой пробной модели `f` под эксперимент `y` |
+|---|---|
+| `maxabs` | `a = max(abs(y)) / max(abs(f))`, по умолчанию |
+| `nnls` | `a = max(0, dot(f, y) / dot(f, f))`, точное неотрицательное МНК для одного множителя |
+| `range` | `a = (max(y)-min(y)) / (max(f)-min(f))` |
+
+Во всех режимах сравнивается `a*f` с экспериментом. Нулевой уровень сохраняется,
+сдвиг фона не подбирается, интенсивности не обрезаются. `range` делит на размах
+без вычитания минимума. NNLS ограничивает коэффициент `a`, сохраняя отрицательные
+интенсивности эмиссии. Для постоянного спектра `range` не определён.
+Нулевая NNLS-амплитуда допустима при поиске, но полностью нулевой итоговый фит не сохраняется.
+Безразмерный `loss` — MSE остатков, делённая на квадрат maxabs эксперимента
+для maxabs/nnls либо его размаха для range. Это постоянный множитель относительно K.
+
+Режим наследуется TPE → COBYLA и сохраняется в конфиге, CSV, NPZ и отчёте.
+В NPZ `intensity` уже масштабирован выбранным способом, `simulated` содержит сырой
+расчёт, `normalization_reference` — делитель эксперимента. В снимок проверки
+добавь `"fit_normalization": "<режим>"`, сохрани `simulation.normalization="none"`
+и итоговый `scale` из NPZ в `calibration.scale`, `offset=0`.
+В `check_refit_1d.py` обязательно передай `--normalization` с тем же режимом и
+`--alignment none`. Множитель пересчитывается для каждой пробной модели.
+Для `--n-parameters` используй `n_parameters` из CSV, включая одну дополнительную
+амплитуду при NNLS. Проверка Пирсона/R²/Q сохраняет масштаб исходной модели.
 
 Границы ниже — **границы поиска**, а не условия приёмки. Агент может самостоятельно
 выбрать другие границы, стартовые значения и свободные/фиксированные параметры
@@ -56,6 +91,7 @@
 | Опция | Действие |
 |---|---|
 | `--fit-config PATH` | Прочитать JSON с параметрами и настройками |
+| `--normalization maxabs\|nnls\|range` | Масштабирование для каждой пробной модели и сохранения результата |
 | `--bounds PARAM LOW HIGH` | Задать числовые границы; можно повторять для разных параметров |
 | `--initial PARAM VALUE` | Задать начальное значение, сохранив текущий флаг vary |
 | `--fix PARAM VALUE` | **Выключить вариацию**, зафиксировав значение |
@@ -67,7 +103,7 @@
 `gauss/lorentz/ham_strain` должен оставаться положительным. Например:
 
 ```bash
-../.mars_env/bin/python src/fit_utils/tpe_search.py --print-fit-config \
+../.mars_env/bin/python ../AI4Science/src/tpe_search.py --print-fit-config \
   --bounds D 5e8 3e9 --bounds E 0 3e8 \
   --fix ham_strain 0 --fix basis xyz --vary gauss
 ```
@@ -152,11 +188,11 @@ JSON true/false; None, NaN и Inf недопустимы. Для фиксаци�
 внутри одного каталога могут быть перезаписаны повторным вызовом.
 
 ```bash
-../.mars_env/bin/python src/fit_utils/tpe_search.py \
+../.mars_env/bin/python ../AI4Science/src/tpe_search.py \
   --input "$SLICE_CSV" --field-unit G --fit-config "$CONFIG_JSON" \
   --n-trials 500 --seed 42 --output-dir "results/fits/1d/$RUN_ID/tpe"
 
-../.mars_env/bin/python src/fit_utils/cobyla_fit.py \
+../.mars_env/bin/python ../AI4Science/src/cobyla_fit.py \
   --input "$SLICE_CSV" --field-unit G \
   --tpe-results "results/fits/1d/$RUN_ID/tpe/tpe_best_params.csv" \
   --budget 300 --output-dir "results/fits/1d/$RUN_ID/cobyla"
@@ -198,12 +234,12 @@ vary-флаги и настройки. Лучшие значения CSV ста�
 масштаб, `n_free_model`, число оценок и ссылку `fit_config`.
 
 NPZ содержит поле в T, `simulated` (сырой расчёт), `intensity` (масштабированный
-к max(abs) эксперимента), `experimental`, нормированные массивы и метрики.
-Для шумовой проверки выбирай `--fit-key intensity`. MaRS-обёртка отмечает
+выбранным способом), `experimental`, нормированные массивы, режим и метрики.
+Для контроля фита выбирай `--fit-key intensity`. MaRS-обёртка отмечает
 результат `optimized_unchecked`: проверки приёмки выполняются отдельно.
 Для итогового рисунка передай NPZ в `src/utils/draw_fit_1d.py` по
 [fit-drawing](../../instructions/fit-drawing.md); нужен SVG наложения и успешный
-`check_fit_draw_1d.py` вместе с шумом, доводкой и таблицей.
+`check_fit_draw_1d.py` вместе с проверкой Пирсона/R²/Q, доводкой и проверкой таблицы.
 Лучший допустимый результат, включая старт локального подбора, сохраняется даже
 при остановке COBYLA по бюджету; последнее предложение оптимизатора не заменяет
 лучший проверенный кандидат.

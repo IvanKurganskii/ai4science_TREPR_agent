@@ -1,0 +1,22 @@
+{
+  "report": "reports/fits/fits_report.tex",
+  "environments": {
+    "begin": 24,
+    "end": 24
+  },
+  "brace_depth": 0,
+  "svg": {
+    "count": 5,
+    "missing": []
+  },
+  "numbers_checked": 20,
+  "literature_notes": [
+    "Chen 2023",
+    "Chen 2025",
+    "Dance 2008",
+    "Rehmat 2020",
+    "Rehmat 2021"
+  ],
+  "problems": [],
+  "status": "passed"
+}

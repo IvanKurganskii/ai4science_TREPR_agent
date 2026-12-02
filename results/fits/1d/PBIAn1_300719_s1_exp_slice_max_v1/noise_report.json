@@ -1,0 +1,52 @@
+{
+  "status": "failed",
+  "dimension": "1d",
+  "max_k": 5.0,
+  "noise_window_ns": [
+    0.0,
+    500.0
+  ],
+  "source_2d": "results/spectra/processed/cleaned_bb0b395ba3b74a2f96e8f84892d8d28c.csv",
+  "projection": {
+    "operation": "mean",
+    "samples_per_slice": 5,
+    "noise_blocks_used": 20,
+    "window_ns": [
+      2380.0,
+      2400.0000000000005
+    ],
+    "slice_scale": 1.0,
+    "slice_offset": 0.0
+  },
+  "metrics": {
+    "n_points": 241,
+    "n_parameters": 6,
+    "residual_df_nominal": 235,
+    "rss": 908648529252.0369,
+    "rmse": 61402.97914204835,
+    "residual_mean": 2544.1789687519904,
+    "noise_sigma": 0.0035198811689551345,
+    "k_variance_ratio": 312084401019565.7,
+    "rms_noise_ratio": 17665910.704505604,
+    "alignment": {
+      "mode": "none",
+      "scale": 1.0,
+      "offset": 0.0,
+      "added_parameters": 0
+    },
+    "residual_lag1_field": 0.9893672673035846,
+    "noise_rows": 20,
+    "noise_fields": 241,
+    "noise_df_nominal": 4338,
+    "noise_lag1_time": 0.3353266672535772,
+    "noise_lag1_field": 0.9995619828672572
+  },
+  "sha256": {
+    "results/spectra/slices/PBIAn1_300719_s1_exp_slice_max.csv": "2b4b07964bd94dbe542b1aab8b63686d60e00f18d68ff4931bd4eae95bf985f8",
+    "results/spectra/processed/cleaned_bb0b395ba3b74a2f96e8f84892d8d28c.csv": "46f085ef7e2c33a158c9ad0a8077973b9970ecc8b388d50420ff0a3763aaaff2",
+    "results/fits/1d/PBIAn1_300719_s1_exp_slice_max_v1/cobyla_xyz/cobyla_best_spectrum.npz": "9ad0882911d844ea0ba7e8ffcf312a7f3b11fff8b29e27218d0276c660200b83"
+  },
+  "warnings": [
+    "K is descriptive; no automatic F-test or proof of noise independence is claimed"
+  ]
+}

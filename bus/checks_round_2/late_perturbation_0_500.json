@@ -1,0 +1,5 @@
+{
+  "status": "invalid",
+  "error": "Need at least three complete pretrigger blocks for this slice window",
+  "elapsed_seconds": 1.9357614969999304
+}

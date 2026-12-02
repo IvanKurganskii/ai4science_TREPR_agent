@@ -1,0 +1,573 @@
+\documentclass{article}
+
+\usepackage[english]{ai4science_ysda2026}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage{svg}
+\usepackage{etoolbox}
+\AtBeginEnvironment{equation}{\small}
+\svgpath{{figures/}}
+
+\icmltitlerunning{Spin Hamiltonian and kinetics of PBI dyads from TREPR}
+
+\begin{document}
+\renewcommand{\figurename}{Figure}
+\renewcommand{\tablename}{Table}
+
+\twocolumn[
+  \icmltitle{Spin Hamiltonian and Triplet Kinetics of Perylenebisimide
+  Donor--Acceptor Dyads from Time-Resolved EPR}
+
+  \begin{icmlauthorlist}
+    \icmlauthor{I.~V.~Kurganskii}{org1}
+  \end{icmlauthorlist}
+
+  \icmlaffiliation{org1}{Institute of Chemical Kinetics and Combustion,
+  SB RAS, Novosibirsk, Russia}
+
+  \icmlcorrespondingauthor{I.~V.~Kurganskii}{author@example.org}
+
+  \icmlkeywords{time-resolved EPR, perylenebisimide, triplet state,
+  zero-field splitting, spin relaxation}
+
+  \vskip 0.3in
+]
+
+\printAffiliationsAndNotice{}
+
+\section{Introduction}
+\label{sec:intro}
+
+A triplet is a molecular battery. Its key role in modern technologies is
+to store photoexcitation energy, as the lifetime of a photoexcited triplet
+state is typically several orders of magnitude longer than that of an
+excited singlet state. This property has enabled the use of triplet states
+in applications such as photocatalysis, photodynamic therapy, and photon
+upconversion. Two factors are essential for these applications: a high
+triplet quantum yield upon photoexcitation and a long triplet lifetime.
+However, designing new molecules with long-lived triplet states requires
+not only knowledge of their quantum yields and lifetimes, but also an
+understanding of the mechanisms governing their formation and decay.
+
+An important mechanism for generating long-lived triplet states in
+donor--acceptor (D--A) molecules is spin--orbit charge-transfer intersystem
+crossing (SOCT-ISC). Its key feature is that strong spin--orbit coupling
+between the singlet charge-transfer state and the resulting triplet state
+does not necessarily imply equally strong coupling between this triplet and
+the singlet ground state. Thus, efficient triplet formation can be achieved
+without a corresponding enhancement of its decay. This distinguishes
+SOCT-ISC from conventional spin--orbit-induced intersystem crossing
+(SO-ISC), which does not involve charge transfer. In the latter case,
+spin--orbit coupling may mix the triplet state with both its excited
+singlet precursor and the singlet ground state, thereby facilitating both
+its formation and decay when the corresponding couplings are sufficiently
+strong~\cite{Tait2023}.
+
+As its name suggests, SOCT-ISC involves a transition from a charge-transfer
+(CT) state to a triplet state localized on either the donor or the acceptor.
+For this process to be efficient, the electronic orbitals of the donor and
+acceptor should have sufficient overlap, while a near-orthogonal
+arrangement of their molecular planes often favors strong spin--orbit
+coupling between the states. Such a configuration can substantially enhance
+the efficiency of SOCT-ISC~\cite{Tait2023}.
+
+Another ISC mechanism operating in D--A molecules is the so-called
+radical-pair intersystem crossing (RP-ISC). In this case, triplet formation
+is induced not by spin--orbit coupling, but by mixing between the closely
+spaced $|S\rangle$ and $|T_0\rangle$ sublevels of the charge-transfer state.
+This mechanism requires the exchange interaction ($J$) and hyperfine
+interactions to be of comparable magnitude. To satisfy this condition, the
+donor and acceptor must be separated by a relatively large
+distance~\cite{Forbes2013}.
+
+An important tool for studying these processes is time-resolved electron
+paramagnetic resonance (TREPR) spectroscopy. This technique can detect
+transient paramagnetic states of molecules on timescales ranging from
+100~ns to 10~ms~\cite{Forbes2013}. It relies on detecting the absorption or
+emission of microwave radiation by a sample placed in the static magnetic
+field of a spectrometer. The magnetic field lifts the degeneracy of states
+with different spin projections along the field direction through the
+Zeeman interaction. Microwave radiation at resonance, when its photon
+energy matches the energy separation between the spin levels, induces
+transitions between them, with intensities proportional to the initial
+population differences. As a result, TREPR provides information on the
+parameters of the spin Hamiltonian (through the magnetic fields at which
+transitions are observed), the populations of spin sublevels, and their
+evolution over time. Importantly, non-equilibrium (non-Boltzmann) sublevel
+populations carry information about the selection rules and, indirectly,
+about the processes preceding the formation of the paramagnetic species.
+
+For triplet states, SO-ISC and SOCT-ISC share an important feature: the
+triplet sublevel populations they produce depend on molecular geometry and,
+consequently, on the orientation of the molecule and its associated spin
+interactions relative to the magnetic field. One such interaction is
+zero-field splitting (ZFS), which, in organic molecules, arises from the
+magnetic dipolar interaction between the two unpaired electrons of the
+triplet. Since these mechanisms are not experimentally distinguishable in
+this respect, the sublevel populations are conventionally specified in the
+eigenbasis of the ZFS Hamiltonian~\cite{Forbes2013,Tait2023}.
+
+In contrast, the selection rules governing RP-ISC are always associated
+with the $|T_0\rangle$ state defined by the spin Hamiltonian in the
+spectrometer's magnetic field. Consequently, the resulting triplet
+polarization pattern is always described as either AEEAAE (for $D>0$) or
+EAAEEA (for $D<0$)~\cite{Forbes2013,Tait2023}. Here, $D$ is a parameter of
+the traceless zero-field-splitting tensor, with the corresponding
+Hamiltonian given by
+\begin{equation}
+H_{\mathrm{ZFS}}=D\left(S_Z^2-\tfrac{2}{3}\right)
+              +E\left(S_X^2-S_Y^2\right).
+\end{equation}
+
+Beyond the mechanisms of triplet formation, triplet decay is also governed
+by its own selection rules. Both radiative and nonradiative transitions
+from the triplet state to the singlet ground state are spin-forbidden and
+can be enabled by spin--orbit coupling. However, in molecules composed
+mainly of light atoms, spin--orbit coupling is generally weak, and
+molecular vibrations can play an important role in facilitating these
+transitions through spin--vibronic coupling. Such coupling involves the
+modulation of electronic interactions by nuclear motion and can
+substantially enhance otherwise weak triplet decay pathways. Accordingly,
+identifying the molecular vibrational modes that contribute most strongly
+to triplet decay may provide a route towards selectively suppressing these
+pathways and extending the triplet lifetime~\cite{Strzelczyk2024}.
+
+\section{Problem statement}
+\label{sec:problem}
+
+We analyse time-resolved EPR (TREPR) spectra of two perylenebisimide
+donor--acceptor dyads, PBI-2-An and PBI-Bis-2-An, measured at
+80~K in a glassy solvent. The goal is to extract, from the same data set,
+(i) the triplet spin Hamiltonian~\cite{Forbes2013,Tait2023} parameters --- the zero-field splitting
+$D$, $E$, the isotropic $g$ factor and the inhomogeneous linewidth --- and
+(ii) the populations of the triplet sublevels together with their decay
+and spin--lattice relaxation times. The two stages are coupled: the
+Hamiltonian and the broadening obtained from one-dimensional field slices
+are fixed in the two-dimensional kinetic fit, so that only populations and
+times are varied.
+
+\section{Related work}
+\label{sec:related}
+
+% Intentionally left empty: no access to a complete literature survey.
+
+\section{Method}
+\label{sec:method}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/structures.png}
+\caption{Molecular structures of the two perylenebisimide donor--acceptor
+dyads studied: PBI-2-An and PBI-Bis-2-An.}
+\label{fig:structures}
+\end{figure}
+
+The TREPR data for two D--A dyads were processed: PBI-2-An and
+PBI-Bis-2-An (structures in Fig.~\ref{fig:structures}). In what follows the
+samples are labelled \texttt{PBIAn1} and \texttt{PBIAn2} after their data
+files. The two-dimensional maps were cleaned and
+validated (\texttt{spectra\_cleaned.py}), and field slices were obtained at
+selected delay times (\texttt{spectra\_sliced.py}). Simulations were
+performed in MaRS~\cite{Samsonenko2026} (\texttt{high\_j} model, triplet $S=1$) with the
+rhombic Hamiltonian
+\begin{equation}
+\hat H = \mu_B\,\mathbf{B}\cdot\mathbf{g}\cdot\hat{\mathbf{S}}
+        + D\left(\hat S_z^2-\tfrac{1}{3}S(S+1)\right)
+        + E\left(\hat S_x^2-\hat S_y^2\right),
+\end{equation}
+with $D$ and $E$ in MHz, isotropic $\mathbf{g}=g\,\mathbf{1}$, Gaussian
+inhomogeneous broadening \texttt{gauss} (G) and Lorentzian width
+\texttt{lorentz}$=0$ in all fits. Working convention: $D\neq0$,
+$0\le E/D<1/3$, and $D$ and $E$ have the same sign when $E\neq0$; tables
+list moduli.
+
+Fitting proceeds from TPE (global stage) to COBYLA (local refinement). The
+objective is normalised by \texttt{maxabs} (divisor equal to the maximum
+modulus of the experimental signal) and the loss is the MSE in normalised
+units. The population basis is \texttt{xyz} (molecular axes), sublevel
+losses are described by $\tau_{\text{out},x,y,z}$, and intra-triplet
+relaxation by $\tau_{\text{intra}}$, which plays the role of $T_1$ in the
+two-dimensional fit (\texttt{eigen} basis).
+
+Slices were obtained by integrating the cleaned maps over a time window:
+PBIAn1 --- 2380--2400~ns (slice at 2390~ns); PBIAn2 --- 5075--5125~ns
+(slice at 5100~ns, ``max'') and 30000--30487.5~ns (``late''). For PBIAn2
+both slices were fitted with the same Hamiltonian: in the ``late'' fit only
+populations varied ($n_{\text{free}}=2$), in the ``max'' fit $g$, $D$, $E$,
+the width and the populations varied ($n_{\text{free}}=5$). For PBIAn1
+$g$, $D$, $E$, the width, $p_x$ and $p_y$ varied ($n_{\text{free}}=6$).
+The fit conditions and quality metrics of all slices and of both
+two-dimensional fits are collected in Tables~S2 and~S3 (Supplementary
+Information).
+
+The two-dimensional fit uses the Hamiltonian and broadening fixed in the
+first stage; only populations and times vary ($n_{\text{free}}=7$). The
+signal model is
+\begin{equation}
+\begin{split}
+S(B,t)=S_0(B)\,&\Big[p_x e^{-t/\tau_{\mathrm{out},x}}
++p_y e^{-t/\tau_{\mathrm{out},y}}\\
+&+p_z e^{-t/\tau_{\mathrm{out},z}}\Big]\,
+e^{-t/\tau_{\mathrm{intra}}}\Big(1-e^{-t/t_{\mathrm{rise}}}\Big),
+\end{split}
+\end{equation}
+where $S_0(B)$ is the triplet spectrum and $t$ is counted from
+\texttt{time\_zero}.
+
+\section{Verification}
+\label{sec:verification}
+
+All three slice fits passed the mandatory checks with exit code~0 and
+status \texttt{passed}: \texttt{check\_fit\_perturbation\_1d.py} (control
+$D'=-2D$, $E'=-E$), \texttt{check\_refit\_1d.py} (MaRS COBYLA, 500 calls),
+\texttt{check\_fit\_table.py} and \texttt{check\_fit\_draw\_1d.py}. The
+refinement changed the objective from $K:6.0084$ to $5.9843$ for PBIAn1,
+from $9335.1057$ to $9335.1057$ for PBIAn2 max (already stationary) and
+from $7833.0729$ to $7833.0728$ for the late slice.
+
+For the two-dimensional fits the control model with $D'=-2D$, $E'=-E$
+loses to the original in both cases ($Q<Q_{\text{ctrl}}$), so the sign and
+magnitude of the zero-field splitting are determined by the data rather
+than by the fit. The description quality is markedly higher for PBIAn2
+($R^2=0.976$ versus $0.597$), consistent with its larger linewidth: a
+smoother spectrum is easier to describe with an isotropic $g$ and Gaussian
+broadening.
+
+Numerical values of all checks are collected in Table~\ref{tab:checks2d} (Section~\ref{sec:repro}).
+
+\section{Experiment}
+\label{sec:experiment}
+
+\subsection{Spin Hamiltonians}
+
+\begin{table}[htbp]
+\centering
+\caption{Spin Hamiltonian parameters from the slice fits. $D$, $E$ in MHz;
+$g$ dimensionless; width Gaussian, in G.}
+\label{tab:ham}
+\small
+\resizebox{\columnwidth}{!}{\begin{tabular}{@{}lrrr@{}}
+\toprule
+Parameter & PBIAn1 (max) & PBIAn2 (max) & PBIAn2 (late) \\
+\midrule
+$D$, MHz & 1234 & 1093 & 1093 \\
+$E$, MHz & 124 & 118 & 118 \\
+$E/D$ & 0.10 & 0.11 & 0.11 \\
+$g$ & 2.0116 & 2.0119 & 2.0119 \\
+width (Gauss), G & 1.00 & 12.02 & 12.02 \\
+\texttt{lorentz}, G & 0 & 0 & 0 \\
+\texttt{ham\_strain} & 0 & 0 & 0 \\
+\texttt{mesh} & 25 & 40 & 40 \\
+\midrule
+$p_x$ & 0.96 & 0.55 & 0.22 \\
+$p_y$ & 0.04 & 0.45 & 0.33 \\
+$p_z$ & $0.00$ & 0 & 0.46 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Both samples give practically the same isotropic $g\approx2.0116$--$2.0119$,
+as expected for one class of dyads, which confirms the consistency of the
+field calibration. The zero-field splitting differs by $\approx11\,\%$:
+$D=1234$~MHz (PBIAn1) versus $1093$~MHz (PBIAn2), at similar
+rhombicity $E/D=0.10$ and $0.107$. Both values lie in the physically
+reasonable range for triplet states of perylenebisimide dyads,
+$|D|\sim10^{3}$~MHz and $0\le E/D<1/3$.
+
+The most pronounced difference is the linewidth: $1.00$~G for PBIAn1
+versus $12.02$~G for PBIAn2, that is, an order of magnitude. This points
+to a substantially larger inhomogeneity of the environment (or unresolved
+hyperfine and conformational spread) in the second sample and explains why
+the PBIAn2 slice is broader and less structured. The width is stable: it
+reproduces in the ``late'' slice, where it was not varied.
+
+The populations at the slice time reflect the triplet sublevel occupancy
+right after excitation: in PBIAn1 almost all population is in the
+$x$ state ($p_x=0.96$), whereas in PBIAn2 the distribution is much more
+uniform ($p_x=0.55$, $p_y=0.45$, $p_z=0$). By 30~$\mu$s (the ``late''
+slice) the PBIAn2 population is redistributed into $z$ ($p_z=0.46$),
+which sets the initial condition for the kinetic model.
+
+\begin{figure}[htbp]
+\centering
+\includesvg[width=\linewidth,inkscapelatex=false]{fitdraw_PBIAn1_300719_s1_exp_slice_max}
+\caption{PBIAn1, maximum slice (2390~ns): experiment and model
+(\texttt{PBIAn1\_300719\_s1\_exp\_slice\_max\_v5}).}
+\label{fig:1d-pbian1}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includesvg[width=\linewidth,inkscapelatex=false]{fitdraw_PBIAn2_300719s1_exp2_slice_max}
+\caption{PBIAn2, maximum slice (5100~ns): experiment and model
+(\texttt{PBIAn2\_300719s1\_exp2\_slice\_max\_v2}).}
+\label{fig:1d-pbian2max}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includesvg[width=\linewidth,inkscapelatex=false]{fitdraw_PBIAn2_300719s1_exp2_slice_late}
+\caption{PBIAn2, late slice (30.2~$\mu$s): experiment and model at fixed
+Hamiltonian (\texttt{PBIAn2\_300719s1\_exp2\_slice\_late\_v1}).}
+\label{fig:1d-pbian2late}
+\end{figure}
+
+\subsection{Triplet kinetics}
+
+The populations relax as a sum of exponentials with a common rise term, following the standard TREPR description of spin-polarized kinetics~\cite{Hors1979}.
+
+\begin{table}[htbp]
+\centering
+\caption{Kinetic parameters and populations from the two-dimensional fits.
+Times in $\mu$s; $T_1\equiv\tau_{\text{intra}}$.}
+\label{tab:kinetics}
+\small
+\resizebox{\columnwidth}{!}{\begin{tabular}{@{}lrr@{}}
+\toprule
+Parameter & PBIAn1\_2d\_v1 & PBIAn2\_2d\_v1 \\
+\midrule
+$p_x$ & 0.42 & 0.47 \\
+$p_y$ & 0.30 & 0.39 \\
+$p_z$ & 0.28 & 0.14 \\
+$\sum p_i$ & 1.00000 & 1.00000 \\
+\midrule
+$\tau_{\text{out},x}$ & 584.9 & 573.5 \\
+$\tau_{\text{out},y}$ & 3.2 & 658.6 \\
+$\tau_{\text{out},z}$ & 2.9 & 0.8 \\
+$T_1=\tau_{\text{intra}}$ & 1.9 & 1.1 \\
+$t_{\text{rise}}$ & --- & 0.05 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+The populations at the start of the fit window are close to uniform in both
+samples, with different emphasis: PBIAn1 --- $p_x=0.42$, $p_y=0.30$,
+$p_z=0.28$; PBIAn2 --- $p_x=0.47$, $p_y=0.39$, $p_z=0.14$. The sum is
+normalised to unity within $10^{-6}$.
+
+The loss times are strongly anisotropic. In PBIAn1 one time is very long
+($\tau_{\text{out},x}=584.9$~$\mu$s, so that the $x$ sublevel practically
+does not lose population within the 20~$\mu$s window), while the other two
+are a few microseconds ($3.2$ and $2.9$~$\mu$s). In PBIAn2 the picture
+is different: $\tau_{\text{out},x}=573.5$~$\mu$s and
+$\tau_{\text{out},y}=658.6$~$\mu$s, whereas $\tau_{\text{out},z}=0.8$~$\mu$s.
+Thus in PBIAn2 the fast loss is concentrated in the $z$ channel, while $x$
+and $y$ outlive the observation window; in PBIAn1 the fast channels are
+$y$ and $z$.
+
+Intra-triplet relaxation $T_1$ is $1.9$~$\mu$s (PBIAn1) and
+$1.1$~$\mu$s (PBIAn2); it is the fastest of the resolved times and sets
+the overall signal decay. The rise time in PBIAn2 is
+$t_{\text{rise}}=0.05$~$\mu$s (46~ns), comparable to the time step (12.5~ns) and to the
+instrumental response; in PBIAn1 the rise was not separated in the
+contract.
+
+\begin{figure}[htbp]
+\centering
+\includesvg[width=\linewidth,inkscapelatex=false]{fitdraw_PBIAn1_300719_s1_exp_2d}
+\caption{PBIAn1: six kinetics (top) and six time slices (bottom);
+experiment and model \texttt{PBIAn1\_2d\_v1}.}
+\label{fig:2d-pbian1}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includesvg[width=\linewidth,inkscapelatex=false]{fitdraw_PBIAn2_300719s1_exp2}
+\caption{PBIAn2: six kinetics and six time slices; experiment and model
+\texttt{PBIAn2\_2d\_v1}.}
+\label{fig:2d-pbian2}
+\end{figure}
+
+\subsection{Comparison with related dyads}
+
+The comparison covers four studies of related perylenebisimide
+donor--acceptor systems: PBI--Cz \cite{rehmat2020}, BDP--PBI
+\cite{chen2023}, thionated S--PBI \cite{chen2025} and the
+julolidine--anthracene dyad DMJ--An \cite{dance2008}. The dyad PBI--AN of
+\cite{rehmat2021} is the same molecule as our PBI-2-An, so it is used as a
+direct reference rather than as an independent system. Literature values were taken from the source notes;
+frequencies were converted from mT at $g=2.0023$
+($1$~mT $=28.0247$~MHz).
+
+\begin{table*}[t]
+\centering
+\caption{Triplet parameters: our fits and literature. For literature,
+$p_x:p_y:p_z$ are relative sublevel population rates and $\tau$ is the
+triplet lifetime; for our fits $\tau$ is the intra-triplet relaxation
+$T_1$.}
+\label{tab:lit}
+\footnotesize
+\resizebox{\textwidth}{!}{\begin{tabular}{@{}lrrrll@{}}
+\toprule
+System & $D$, MHz & $E$, MHz & $E/D$ & $p_x:p_y:p_z$ & $\tau$, $\mu$s \\
+\midrule
+PBIAn1, 2390 ns & 1234 & 124 & 0.10 & $0.96:0.04:<10^{-7}$ & $T_1=1.9$ \\
+PBIAn2, 5100 ns & 1093 & 118 & 0.11 & $0.55:0.45:0$ & $T_1=1.1$ \\
+PBIAn2, 30.2 $\mu$s & 1093 & 118 & 0.11 & $0.22:0.33:0.46$ & --- \\
+\midrule
+PBI, neat \cite{chen2025} & 1166 & --- & --- & --- & $\sim130$ \\
+PBI--Cz, 530 nm \cite{rehmat2020} & 1303--1312 & 118--123 & 0.090--0.094 & $1:1:0$ & --- \\
+BDP--PBI \cite{chen2023} & --- & --- & --- & --- & 179.8 \\
+S--PBI \cite{chen2025} & 1625--1992 & --- & --- & --- & 0.12--0.78 \\
+DMJ--An \cite{dance2008} & 2101 & 224.5 & 0.107 & $0.26:1.00:0.21$ & --- \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\paragraph{Zero-field splitting.}
+Our $D$ values lie between those of neat PBI ($1166$~MHz \cite{chen2025})
+and PBI--Cz ($1303$--$1320$~MHz \cite{rehmat2020}): PBIAn1 is $5.8\,\%$
+above neat PBI and $5.3\,\%$ below PBI--Cz; PBIAn2 is $6.3\,\%$ below neat
+PBI and $16.1\,\%$ below PBI--Cz. The parameter $E$ agrees with literature
+almost exactly ($117$--$124$ versus $118$--$123$~MHz, a difference of
+$0.1$--$5.7\,\%$). The rhombicity $E/D=0.10$ and $0.11$ falls into the
+range reported for SOCT-ISC dyads ($0.090$--$0.094$ for PBI--Cz,
+$0.104$--$0.113$ for DMJ--An) and is far from the reference value of
+ordinary PBI-ISC, $E/D=0.193$ \cite{rehmat2020}. The rhombicity therefore
+lies in the range typical of SOCT-ISC dyads and differs markedly from the
+value reported for ordinary PBI-ISC.
+
+\paragraph{Sublevel populations.}
+At early slices $p_z\approx0$ (PBIAn1: $7\cdot10^{-8}$; PBIAn2: exactly
+0), which coincides with $P_Z=0$ for the PBI-localised triplet in PBI--Cz
+\cite{rehmat2020}. At the late PBIAn2 slice $p_z=0.46$: the population is
+redistributed on a time scale of tens of microseconds. This agrees with
+the observation of an inverted ESP pattern at long delays
+\cite{chen2025} and means that the static TREPR fit and our kinetic fit
+describe different stages of one process. Comparing $p_x$ and $p_y$
+separately is not meaningful: in TREPR the principal axes of the ZFS
+tensor and the molecular axes cannot be distinguished, since at isotropic
+$g$ the spectra are insensitive to their relative orientation. Only the
+$z$ component is comparable: by convention it is the axis of largest
+$|D|$, perpendicular to the chromophore plane. The vanishing $p_z$ at
+early delays and its growth to $0.46$ on a tens-of-microseconds scale
+indicate that the triplet is initially formed with no population along
+the out-of-plane axis and then relaxes towards a Boltzmann-like
+distribution. Such an initial condition is compatible with SOCT-ISC,
+where the CT state lies in the molecular plane, and is difficult to
+reconcile with RP-ISC, which populates $T_0$ and hence $z$ from the
+start.
+
+\paragraph{Times.}
+Our $\tau_{\text{out}}$ ($0.82$--$659$~$\mu$s) and $T_1$
+($1.1$--$1.9$~$\mu$s) are sublevel loss and intra-triplet relaxation
+times, not the triplet lifetime. Literature $\tau_T$ values are
+$130$--$180$~$\mu$s for PBI \cite{chen2025,chen2023} and $139$~$\mu$s for
+PBI--AN \cite{rehmat2021}, which is the same molecule as our PBI-2-An, and
+$0.12$--$0.78$~$\mu$s for thionated derivatives \cite{chen2025}. These
+lifetimes were obtained at $80$--$130$~K in glassy matrices, that is
+under conditions close to ours, so the comparison is meaningful. That
+$T_1$ is two orders of magnitude shorter than $\tau_T$ is physically
+expected: spin--lattice relaxation is faster than triplet decay. Direct
+literature values for sublevel relaxation of PBI under our conditions are
+not available, so this comparison remains qualitative.
+
+\paragraph{Scope of the comparison.}
+Literature spectra were recorded at $80$--$130$~K in glassy matrices, as
+is unavoidable for TREPR; our measurements were made at 80~K in a glassy
+solvent, so the conditions are close. Finally, literature $p_i$ are
+population rates from a static fit, whereas ours are populations at the
+slice time from a kinetic fit; these are different quantities, and the
+coincidence $p_z\approx0$ reflects a common initial condition rather than
+equal parameters.
+
+\section{Limitations}
+\label{sec:limits}
+
+\begin{enumerate}
+\item The model is isotropic in $g$; the anisotropy of the $g$ tensor was
+not varied.
+\item The linewidth is fixed as Gaussian, with a zero Lorentzian
+component.
+\item The two-dimensional fit is limited to a 20~$\mu$s window; beyond
+20~$\mu$s only a drifting baseline remainder without kinetic information
+is left.
+\item The times $\tau_{\text{out},x}$ and $\tau_{\text{out},y}$ of PBIAn2
+($\sim6\cdot10^{2}$~$\mu$s) greatly exceed the observation window and are
+therefore poorly determined: the data constrain only their lower bounds.
+\item The control refinement does not confirm stationarity of the point on
+the thinned grid; this is a limitation of the verification procedure, not
+an established defect of the fit.
+\item The rise time is not resolved: for PBIAn2 it is fitted as
+$0.05$~$\mu$s, below the $12.5$~ns time step and below the
+$\gtrsim0.2$~$\mu$s typical of the experiment, and for PBIAn1 it was not
+separated at all. A refit with a lower bound of $0.2$~$\mu$s is required
+before the rise can be interpreted.
+\item The comparison with literature is limited to four studies and does
+not replace an independent measurement of $D$, $E$ and $g$ on the same
+samples; part of the literature values were taken from abstracts because
+the TR-EPR sections in the local copies were removed.
+\end{enumerate}
+
+\section{Reproducibility}
+\label{sec:repro}
+
+Table~\ref{tab:checks2d} lists the numerical outcome of the mandatory checks for both two-dimensional fits.
+
+\begin{table}[htbp]
+\centering
+\caption{Mandatory checks of the two-dimensional fits. $r$ is the Pearson
+coefficient, $Q$ the normalised residual, $Q_{\text{ctrl}}$ the control
+$D'=-2D$, $E'=-E$.}
+\label{tab:checks2d}
+\footnotesize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Check & PBIAn1\_2d\_v1 & PBIAn2\_2d\_v1 \\
+\midrule
+\texttt{perturbation}: $r$ & 0.80 & 0.99 \\
+\texttt{perturbation}: $R^2$ & 0.60 & 0.98 \\
+\texttt{perturbation}: $Q$ & 1.18 & 21.25 \\
+\texttt{perturbation}: $Q_{\text{ctrl}}$ & 2.66 & 215.63 \\
+\texttt{perturbation}: status & passed & passed \\
+\midrule
+\texttt{refit}: $K$ initial & 1.59 & 542.98 \\
+\texttt{refit}: $K$ best & 1.53 & 459.18 \\
+\texttt{refit}: status & inconclusive & failed \\
+\midrule
+\texttt{table}: status & passed & passed \\
+\texttt{draw}: panels & 12 & 12 \\
+\texttt{draw}: status & passed & passed \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The control refinement does not reach \texttt{passed} for either fit. For
+PBIAn2 the reason is quantified: the checker evaluates the surface on a
+thinned grid (time/5, field/2, \texttt{mesh}=15), whereas the fit converged
+on the full grid (\texttt{mesh}=40). Recalculation with
+\texttt{mesh\_quality\_2d.py} gives $K=9545.65$ for the stored fit on the
+check grid and $7602.66$ on the full grid; the refinement point gives
+$7948.24$ and $8828.98$. The ranking inverts: the refinement gain on the
+check grid (16.7\,\%) is smaller than the surface distortion caused by the
+grid change (25.6\,\%) and changes sign on the full grid ($-16.1\,\%$).
+The full-grid fit is therefore retained, and the \texttt{failed} status is
+recorded as a grid artefact rather than as evidence of poor fit quality.
+For PBIAn1 the refinement report is \texttt{inconclusive}.
+
+\begin{itemize}\sloppy
+\item Tables: \texttt{results/tables/1d-fit\_results.csv},
+      \texttt{results/tables/2d-fit\_results.csv}.
+\item Hamiltonian parameters: \texttt{cobyla\_fit\_results.csv} in
+      \texttt{results/fits/1d/<fit\_id>/}.
+\item Two-dimensional fits:
+      \texttt{results/fits/2d/}\allowbreak
+      \texttt{PBIAn\{1,2\}\_2d\_v1\_report.json},
+      \texttt{\_params.json}, \texttt{\_spectrum.npz}.
+\item Checks: \texttt{*\_perturbation\_report.json},
+      \texttt{*\_refit\_report.json}, \texttt{*\_draw\_report.json},
+      reports of \texttt{check\_fit\_table.py}.
+\item Grid-quality recalculation: \texttt{src/agent\_utils/mesh\_quality\_2d.py}.
+\item Figures: \texttt{results/fits/1d/.../fitdraw\_*.svg},
+      \texttt{results/fits/2d/fitdraw\_*.svg}.
+\item Literature parameters and their provenance: source notes in
+      \texttt{notes/}.
+\end{itemize}
+
+\bibliography{paper}
+\bibliographystyle{ai4science_ysda2026}
+
+\end{document}

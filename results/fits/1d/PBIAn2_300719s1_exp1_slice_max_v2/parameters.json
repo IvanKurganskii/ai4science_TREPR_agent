@@ -1,0 +1,113 @@
+{
+  "spectrum_id": "PBIAn2_300719s1_exp1_slice_max",
+  "fit_id": "PBIAn2_300719s1_exp1_slice_max_v2",
+  "model": "high_j",
+  "dimension": "1d",
+  "objective": "noise_k",
+  "fit_normalization": "maxabs",
+  "units": {
+    "D": "Hz",
+    "E": "Hz",
+    "gauss": "T",
+    "lorentz": "T",
+    "ham_strain": "Hz",
+    "freq": "Hz",
+    "temperature": "K",
+    "calibration.scale": "dimensionless"
+  },
+  "simulation": {
+    "hamiltonian": {
+      "g": 2.0126784949448946,
+      "D": 1092034299.443386,
+      "E": 111910144.03702895,
+      "gauss": 0.0007143428784733729,
+      "lorentz": 0.0,
+      "ham_strain": 0.0
+    },
+    "settings": {
+      "freq": 9738038600.0,
+      "temperature": 79.985,
+      "mesh": 40,
+      "harmonic": 0,
+      "dtype": "float64",
+      "device": "cpu"
+    },
+    "populations": {
+      "p_x": 0.5909891270073419,
+      "p_y": 0.4090108219627577,
+      "p_z": 5.102990052741063e-08
+    },
+    "population_basis": "xyz",
+    "population_mode": "raw",
+    "normalization": "none"
+  },
+  "calibration": {
+    "scale": 8.947233770356846e-06,
+    "offset": 0.0
+  },
+  "variables": [
+    {
+      "path": "simulation.hamiltonian.g",
+      "bounds": [
+        2.0,
+        2.12
+      ]
+    },
+    {
+      "path": "simulation.hamiltonian.D",
+      "bounds": [
+        500000000.0,
+        3000000000.0
+      ]
+    },
+    {
+      "path": "simulation.hamiltonian.E",
+      "bounds": [
+        0.0,
+        400000000.0
+      ]
+    },
+    {
+      "path": "simulation.hamiltonian.gauss",
+      "bounds": [
+        1e-05,
+        0.01
+      ]
+    },
+    {
+      "path": "simulation.populations.p_x",
+      "bounds": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "path": "simulation.populations.p_y",
+      "bounds": [
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "target": "simulation.populations.p_z",
+      "constant": 1.0,
+      "terms": {
+        "simulation.populations.p_x": -1.0,
+        "simulation.populations.p_y": -1.0
+      }
+    }
+  ],
+  "n_parameters": 6,
+  "slice": {
+    "source_2d": "results/spectra/processed/cleaned_14b966aa14d04746a7cf00589b5249d4.csv",
+    "slice_csv": "results/spectra/slices/PBIAn2_300719s1_exp1_slice_max.csv",
+    "window_ns": [
+      5075.0,
+      5125.0
+    ],
+    "operation": "mean",
+    "slice_time_ns": 5100.0
+  }
+}

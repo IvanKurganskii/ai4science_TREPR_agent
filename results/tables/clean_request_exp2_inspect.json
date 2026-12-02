@@ -1,0 +1,6 @@
+{
+  "name": "inspect_epr_2d",
+  "arguments": {
+    "source": {"path": "data/raw_spectra/PBIAn2_300719s1_exp2_smallStep.csv", "time_unit": "ns"}
+  }
+}

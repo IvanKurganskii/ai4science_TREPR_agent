@@ -1,0 +1,37 @@
+\begin{thebibliography}{5}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Chen et~al.(2023)]{chen2023}
+Chen, K. et~al.
+\newblock Bodipy--perylenebisimide dyads: charge transfer and triplet
+  sensitisation.
+\newblock \emph{Journal of Physical Chemistry}, 2023.
+
+\bibitem[Chen et~al.(2025)]{chen2025}
+Chen, K. et~al.
+\newblock S-pbi as heavy-atom-free triplet photosensitisers.
+\newblock \emph{Chemical Science}, 2025.
+
+\bibitem[Dance et~al.(2008)]{dance2008}
+Dance, Z. E.~X. et~al.
+\newblock Intersystem crossing mediated by photoinduced intramolecular charge
+  transfer: julolidine--anthracene.
+\newblock \emph{Journal of the American Chemical Society}, 2008.
+
+\bibitem[Rehmat et~al.(2020)]{rehmat2020}
+Rehmat, N. et~al.
+\newblock Carbazole--perylenebisimide electron donor/acceptor dyads showing
+  efficient spin--orbit charge transfer intersystem crossing.
+\newblock \emph{Journal of Materials Chemistry C}, 2020.
+
+\bibitem[Rehmat et~al.(2021)]{rehmat2021}
+Rehmat, N. et~al.
+\newblock Perylenebisimide--anthracene dyads: triplet state formation and trepr
+  study.
+\newblock \emph{Physical Chemistry Chemical Physics}, 2021.
+
+\end{thebibliography}

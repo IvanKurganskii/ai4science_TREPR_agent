@@ -1,0 +1,27 @@
+/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/.mars_env/lib/python3.11/site-packages/optuna/integration/botorch.py:14: FutureWarning: `optuna.integration.botorch` has been deprecated in v4.9.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v4.9.0. Use `optuna_integration.botorch` instead.
+  optuna_warn(f"{msg} Use `optuna_integration.botorch` instead.", FutureWarning)
+/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/.mars_env/lib/python3.11/site-packages/scipy/_lib/pyprima/common/preproc.py:202: UserWarning: COBYLA: Invalid RHOEND; it should be a positive number and RHOEND <= RHOBEG; it is set to 1e-06
+  warn(f'{solver}: Invalid RHOEND; it should be a positive number and RHOEND <= RHOBEG; it is set to {rhoend}')
+Step 10: Loss = 0.014248
+Step 20: Loss = 0.013905
+Step 30: Loss = 0.013904
+Step 40: Loss = 0.013904
+Step 50: Loss = 0.014113
+Step 60: Loss = 0.013904
+Step 70: Loss = 0.013904
+Step 80: Loss = 0.036974
+Step 90: Loss = 0.013906
+Step 100: Loss = 0.013904
+Step 110: Loss = 0.013904
+Step 120: Loss = 0.013940
+Step 130: Loss = 0.013904
+Step 140: Loss = 0.013904
+Step 150: Loss = 0.018508
+Step 160: Loss = 0.013906
+Step 170: Loss = 0.013904
+Step 180: Loss = 0.341079
+Step 190: Loss = 0.013906
+Step 200: Loss = 0.013904
+Initial loss: 0.013945386; best feasible loss: 0.013904013
+Parameters saved to results/fits/1d/PBIAn2_300719s1_exp2_slice_late_v1/cobyla_xyz/cobyla_fit_results.csv
+Best spectrum saved to results/fits/1d/PBIAn2_300719s1_exp2_slice_late_v1/cobyla_xyz/cobyla_best_spectrum.npz

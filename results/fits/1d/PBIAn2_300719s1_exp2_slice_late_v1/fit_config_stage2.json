@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "normalization": "maxabs",
+  "parameters": {
+    "g_iso": {
+      "value": 2.011943616357732,
+      "bounds": [
+        2.0,
+        2.12
+      ],
+      "vary": false
+    },
+    "D": {
+      "value": 1093395128.230916,
+      "bounds": [
+        500000000.0,
+        3000000000.0
+      ],
+      "vary": false
+    },
+    "E": {
+      "value": 117536251.76661108,
+      "bounds": [
+        0.0,
+        400000000.0
+      ],
+      "vary": false
+    },
+    "ham_strain": {
+      "value": 0.0,
+      "bounds": [
+        0.0,
+        100000000.0
+      ],
+      "vary": false
+    },
+    "gauss": {
+      "value": 0.0012018756152549104,
+      "bounds": [
+        1e-05,
+        0.01
+      ],
+      "vary": false
+    },
+    "lorentz": {
+      "value": 0.0,
+      "bounds": [
+        0.0,
+        0.0005
+      ],
+      "vary": false
+    },
+    "pop_x": {
+      "value": 0.21507069892664468,
+      "bounds": [
+        0.0,
+        1.0
+      ],
+      "vary": true
+    },
+    "pop_y": {
+      "value": 0.3322367933141456,
+      "bounds": [
+        0.0,
+        1.0
+      ],
+      "vary": true
+    },
+    "pop_z": {
+      "value": 0.4526925077592098,
+      "bounds": [
+        0.0,
+        1.0
+      ],
+      "vary": true
+    },
+    "freq": {
+      "value": 9738438740.0,
+      "bounds": null,
+      "vary": false
+    },
+    "temperature": {
+      "value": 79.963,
+      "bounds": null,
+      "vary": false
+    },
+    "basis": {
+      "value": "xyz",
+      "choices": [
+        "xyz",
+        "product"
+      ],
+      "vary": false
+    }
+  },
+  "settings": {
+    "harmonic": 0,
+    "mesh": 40
+  }
+}

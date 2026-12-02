@@ -55,7 +55,7 @@ class SimulationEngine:
     dependency on earlier calls, widgets, saved pickles or process-local IDs.
     """
 
-    def __init__(self, cache_size=4, max_points=1_000_000, threads=2):
+    def __init__(self, cache_size=4, max_points=1_000_000, threads=12):
         self.cache_size = v.integer(cache_size, "cache_size", 1)
         self.max_points = v.integer(max_points, "max_points", 2)
         self.threads = v.integer(threads, "threads", 1)

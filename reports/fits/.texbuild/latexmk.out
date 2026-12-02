@@ -1,0 +1,1237 @@
+Rc files read:
+  /etc/LatexMk
+Latexmk: This is Latexmk, John Collins, 15 June 2025. Version 4.87.
+Latexmk: Getting log file '.texbuild/fits_report.log'
+Latexmk: First line of .log file '.texbuild/fits_report.log' is not in standard format.
+Latexmk: Examining '.texbuild/fits_report.log'
+Latexmk: Error on first line of '.texbuild/fits_report.log'.
+  This is apparently not a TeX log file.    The first line is:
+**
+Latexmk: Using bibtex to make bibliography file(s).
+No existing .aux file, so I'll make a simple one, and require run of *latex.
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Category 'other':
+  Rerun of 'pdflatex' forced or previously required:
+    Reason or flag: 'Initial setup'
+
+------------
+Run number 1 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -shell-escape -interaction=nonstopmode -halt-on-error -recorder -output-directory=".texbuild"  "fits_report.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex)
+ \write18 enabled.
+entering extended mode
+(./fits_report.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size11.clo))
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2aenc.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/t2aenc.dfu))
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmr.fd))
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+(/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/ru/babel-russian.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-russian/russianb.ldf))
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(/usr/share/texlive/texmf-dist/tex/latex/svg/svg.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrbase.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlfile.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlfile-hook.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlogo.sty))))
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/trimspaces/trimspaces.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/shellesc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/ifplatform/ifplatform.sty
+(/usr/share/texlive/texmf-dist/tex/generic/catchfile/catchfile.sty
+(/usr/share/texlive/texmf-dist/tex/generic/etexcmds/etexcmds.sty))
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifluatex.sty)
+(./fits_report.w18)))
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/transparent/transparent.sty
+(/usr/share/texlive/texmf-dist/tex/latex/transparent/transparent-nometadata.sty
+(/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/pgf.revision.tex)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered
+.code.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.de
+f)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.
+tex)) (/usr/share/texlive/texmf-dist/tex/latex/tools/longtable.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/caption/ltcaption.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(.texbuild/fits_report.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(|'inkscape' -V 
+** (process:12): WARNING **: 16:37:52.559: Unable to create profile directory (Read-only file system) (30)
+)
+kpathsea: Running mktextfm larm1728
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input larm1728
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf larm1728
+mf: /tmp/texfonts/source/lh/lh-t2a/larm1728.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/larm1728.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 17.28
+>> "input ecrm" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+(some charht values had to be adjusted by as much as 0.08588pt)
+Font metrics written on larm1728.tfm.
+Output written on larm1728.600gf (256 characters, 83248 bytes).
+Transcript written on larm1728.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm1728.tfm: successfully generated.
+
+kpathsea: Running mktextfm larm1200
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input larm1200
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf larm1200
+mf: /tmp/texfonts/source/lh/lh-t2a/larm1200.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/larm1200.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 12
+>> "input ecrm" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+(some charht values had to be adjusted by as much as 0.07143pt)
+Font metrics written on larm1200.tfm.
+Output written on larm1200.600gf (256 characters, 59068 bytes).
+Transcript written on larm1200.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm1200.tfm: successfully generated.
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmtt.fd)
+kpathsea: Running mktextfm latt1200
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input latt1200
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf latt1200
+mf: /tmp/texfonts/source/lh/lh-t2a/latt1200.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/latt1200.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 12
+>> "input ectt" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ectt.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llmligtb.mf) ) ) )
+Font metrics written on latt1200.tfm.
+Output written on latt1200.600gf (256 characters, 50576 bytes).
+Transcript written on latt1200.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/latt1200.tfm: successfully generated.
+
+kpathsea: Running mktextfm larm1000
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input larm1000
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf larm1000
+mf: /tmp/texfonts/source/lh/lh-t2a/larm1000.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/larm1000.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 10
+>> "input ecrm" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+Font metrics written on larm1000.tfm.
+Output written on larm1000.600gf (256 characters, 50012 bytes).
+Transcript written on larm1000.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm1000.tfm: successfully generated.
+
+kpathsea: Running mktextfm labx1000
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input labx1000
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf labx1000
+mf: /tmp/texfonts/source/lh/lh-t2a/labx1000.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/labx1000.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 10
+>> "input ecbx" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecbx.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+Font metrics written on labx1000.tfm.
+Output written on labx1000.600gf (256 characters, 49116 bytes).
+Transcript written on labx1000.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/labx1000.tfm: successfully generated.
+
+kpathsea: Running mktextfm larm1440
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input larm1440
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf larm1440
+mf: /tmp/texfonts/source/lh/lh-t2a/larm1440.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/larm1440.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 14.4
+>> "input ecrm" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+(some charht values had to be adjusted by as much as 0.07544pt)
+Font metrics written on larm1440.tfm.
+Output written on larm1440.600gf (256 characters, 69804 bytes).
+Transcript written on larm1440.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm1440.tfm: successfully generated.
+
+kpathsea: Running mktextfm labx1440
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input labx1440
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf labx1440
+mf: /tmp/texfonts/source/lh/lh-t2a/labx1440.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/labx1440.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 14.4
+>> "input ecbx" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecbx.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+Font metrics written on labx1440.tfm.
+Output written on labx1440.600gf (256 characters, 69436 bytes).
+Transcript written on labx1440.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/labx1440.tfm: successfully generated.
+
+kpathsea: Running mktextfm latt1095
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input latt1095
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf latt1095
+mf: /tmp/texfonts/source/lh/lh-t2a/latt1095.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/latt1095.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 10.95
+>> "input ectt" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ectt.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llmligtb.mf) ) ) )
+Font metrics written on latt1095.tfm.
+Output written on latt1095.600gf (256 characters, 46652 bytes).
+Transcript written on latt1095.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/latt1095.tfm: successfully generated.
+
+kpathsea: Running mktextfm larm0800
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input larm0800
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf larm0800
+mf: /tmp/texfonts/source/lh/lh-t2a/larm0800.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/larm0800.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 8
+>> "input ecrm" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+Font metrics written on larm0800.tfm.
+Output written on larm0800.600gf (256 characters, 40716 bytes).
+Transcript written on larm0800.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm0800.tfm: successfully generated.
+
+kpathsea: Running mktextfm larm0600
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input larm0600
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf larm0600
+mf: /tmp/texfonts/source/lh/lh-t2a/larm0600.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/larm0600.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 6
+>> "input ecrm" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+Font metrics written on larm0600.tfm.
+Output written on larm0600.600gf (256 characters, 31556 bytes).
+Transcript written on larm0600.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm0600.tfm: successfully generated.
+
+kpathsea: Running mktextfm larm2074
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input larm2074
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf larm2074
+mf: /tmp/texfonts/source/lh/lh-t2a/larm2074.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/larm2074.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 20.74
+>> "input ecrm" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+(some charht values had to be adjusted by as much as 0.08806pt)
+Font metrics written on larm2074.tfm.
+Output written on larm2074.600gf (256 characters, 99904 bytes).
+Transcript written on larm2074.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm2074.tfm: successfully generated.
+
+kpathsea: Running mktextfm labx2074
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input labx2074
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf labx2074
+mf: /tmp/texfonts/source/lh/lh-t2a/labx2074.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/labx2074.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 20.74
+>> "input ecbx" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecbx.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+Font metrics written on labx2074.tfm.
+Output written on labx2074.600gf (256 characters, 100256 bytes).
+Transcript written on labx2074.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/labx2074.tfm: successfully generated.
+
+
+LaTeX Warning: Reference `sec:repro' on page 1 undefined on input line 45.
+
+
+LaTeX Warning: Reference `sec:lit' on page 1 undefined on input line 45.
+
+No file fits_report.toc.
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/en
+c/dvips/cm-super/cm-super-t2a.enc}]
+kpathsea: Running mktextfm larm0700
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input larm0700
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf larm0700
+mf: /tmp/texfonts/source/lh/lh-t2a/larm0700.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/larm0700.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 7
+>> "input ecrm" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+Font metrics written on larm0700.tfm.
+Output written on larm0700.600gf (256 characters, 36228 bytes).
+Transcript written on larm0700.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm0700.tfm: successfully generated.
+
+kpathsea: Running mktextfm larm0500
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input larm0500
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf larm0500
+mf: /tmp/texfonts/source/lh/lh-t2a/larm0500.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/larm0500.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 5
+>> "input ecrm" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+Font metrics written on larm0500.tfm.
+Output written on larm0500.600gf (256 characters, 26580 bytes).
+Transcript written on larm0500.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm0500.tfm: successfully generated.
+
+kpathsea: Running mktextfm latt1000
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input latt1000
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf latt1000
+mf: /tmp/texfonts/source/lh/lh-t2a/latt1000.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/latt1000.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 10
+>> "input ectt" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ectt.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llmligtb.mf) ) ) )
+Font metrics written on latt1000.tfm.
+Output written on latt1000.600gf (256 characters, 42972 bytes).
+Transcript written on latt1000.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/latt1000.tfm: successfully generated.
+
+kpathsea: Running mktextfm labx1095
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input labx1095
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf labx1095
+mf: /tmp/texfonts/source/lh/lh-t2a/labx1095.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/labx1095.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 10.95
+>> "input ecbx" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecbx.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+Font metrics written on labx1095.tfm.
+Output written on labx1095.600gf (256 characters, 53760 bytes).
+Transcript written on labx1095.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/labx1095.tfm: successfully generated.
+
+** (process:3710): WARNING **: 16:39:22.170: Unable to create profile directory (Read-only file system) (30)
+
+** (inkscape:3710): WARNING **: 16:39:22.249: Failed to wrap object of type 'PangoFT2FontMap'. Hint: this error is commonly caused by failing to call a library init() function.
+** Message: 16:39:22.325: Cannot create profile directory /home/kiv/.config/inkscape.
+** Message: 16:39:22.330: Inkscape will run with default settings, and new settings will not be saved. 
+
+** (inkscape:3710): WARNING **: 16:39:22.765: Could not create directory '/home/kiv/.config/inkscape'
+
+** (inkscape:3710): WARNING **: 16:39:22.774: Could not create extension error log file '/home/kiv/.config/inkscape/extension-errors.log'
+
+** (inkscape:3710): WARNING **: 16:39:24.140: Failed to wrap object of type 'GtkRecentManager'. Hint: this error is commonly caused by failing to call a library init() function.
+
+Overfull \hbox (2.8752pt too wide) in paragraph at lines 139--146
+ []\T2A/cmr/bx/n/10.95 Характеристика.[] \T2A/cmr/m/n/10.95 Оба об-раз-ца да-ют
+ прак-ти-че-ски оди-на-ко-вый изо-троп-ный $\OML/cmm/m/it/10.95 g \OMS/cmsy/m/n
+/10.95 ^^Y \OT1/cmr/m/n/10.95 2\OML/cmm/m/it/10.95 :\OT1/cmr/m/n/10.95 0116$\T2
+A/cmr/m/n/10.95 --$\OT1/cmr/m/n/10.95 2\OML/cmm/m/it/10.95 :\OT1/cmr/m/n/10.95 
+0119$\T2A/cmr/m/n/10.95 ,
+(./svg-inkscape/fitdraw_PBIAn1_300719_s1_exp_slice_max_svg-tex.pdf_tex
+
+! LaTeX Error: Unicode character в€’ (U+2212)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.72 ...gin{tabular}[t]{r}в€’0.075\end{tabular}}}}
+                                                  %
+!  ==> Fatal error occurred, no output PDF file produced!
+Transcript written on .texbuild/fits_report.log.
+Latexmk: Getting log file '.texbuild/fits_report.log'
+Latexmk: Examining '.texbuild/fits_report.fls'
+Latexmk: Examining '.texbuild/fits_report.log'
+Latexmk: Missing input file 'fits_report.toc' message in .log file:
+  No file fits_report.toc.
+Latexmk: Using bibtex to make bibliography file(s).
+Latexmk: Summary of warnings from last run of *latex:
+  Latex failed to resolve 2 reference(s)
+  =====Latex reported missing or unavailable character(s).
+=====See log file for details.
+Latexmk: ====Undefined refs and citations with line #s in .tex file:
+  Reference `sec:repro' on page 1 undefined on input line 45
+  Reference `sec:lit' on page 1 undefined on input line 45
+  ! LaTeX Error: Unicode character в€’ (U+2212)
+Latexmk: Errors, so I did not complete making targets
+Collected error summary (may duplicate other messages):
+  pdflatex: Command for 'pdflatex' gave return code 1
+      Refer to '.texbuild/fits_report.log' and/or above output for details
+
+Latexmk: Sometimes, the -f option can be used to get latexmk
+  to try to force complete processing.
+  But normally, you will need to correct the file(s) that caused the
+  error, and then rerun latexmk.
+  In some cases, it is best to clean out generated files before rerunning
+  latexmk after you've corrected the files.

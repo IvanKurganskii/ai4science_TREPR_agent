@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "dimension": "1d",
+  "objective": "noise_k",
+  "backend": "mars.optimization / nevergrad Cobyla",
+  "mars_version": "0.0.5.post5",
+  "budget": 500,
+  "objective_calls": 500,
+  "time_limit_seconds": 300.0,
+  "model_simulations": 493,
+  "invalid_candidates": 0,
+  "distinct_feasible_points": 313,
+  "saved_k": 7833.072907112018,
+  "initial_k": 7833.072907112019,
+  "best_k": 7833.072751899274,
+  "normalization": "maxabs",
+  "normalization_reference": 0.011117129414952026,
+  "initial_scale": 8.498339517690543e-07,
+  "best_scale": 8.499343424861473e-07,
+  "spectrum_relative_error": 0.0,
+  "comparison": {
+    "improvement": 0.00015521274417551467,
+    "tolerance": 7.833072907112019,
+    "relative_improvement": 1.9815051642707126e-08,
+    "stable": true
+  },
+  "initial_parameters": {
+    "simulation.populations.p_x": 0.21531847905835547,
+    "simulation.populations.p_y": 0.32914834950473476,
+    "simulation.populations.p_z": 0.45553317143690975
+  },
+  "best_parameters": {
+    "simulation.populations.p_x": 0.21533245033819504,
+    "simulation.populations.p_y": 0.32914877628403877,
+    "simulation.populations.p_z": 0.45551877337776614
+  },
+  "inputs_sha256": {
+    "results/spectra/slices/PBIAn2_300719s1_exp2_slice_late.csv": "596e88b67b3ef0439c897ce9e95e7ed635727e649c15e5eeca0e6c8dfd8be250",
+    "results/spectra/processed/cleaned_0c6023cd9276480a997662bb9679031f.csv": "0351151acef6d09babaabf222910eb2c32059828befe932c7c0b3257d80122d9",
+    "results/fits/1d/PBIAn2_300719s1_exp2_slice_late_v1/cobyla_xyz/cobyla_best_spectrum.npz": "82cd1f68e1340e7606a2dcf7155e79596c61c17f6b8858da4bf0a28852f3911c",
+    "src/fit_utils/normalization.py": "463b5839ea3e4d599204347d6529bda212ce7d92a4a05e2845f96fcafa3854c2",
+    "results/fits/1d/PBIAn2_300719s1_exp2_slice_late_v1/problem_1d.json": "a5b3dce24100e0adc249ed3fc4936d566e37618612bd7cdedbfa26f0afa8b65f"
+  },
+  "warnings": [
+    "This is a bounded local check, not a proof of a global minimum",
+    "Shared free parameters require a joint check; this checker handles one dataset"
+  ],
+  "elapsed_seconds": 48.19067457600613
+}

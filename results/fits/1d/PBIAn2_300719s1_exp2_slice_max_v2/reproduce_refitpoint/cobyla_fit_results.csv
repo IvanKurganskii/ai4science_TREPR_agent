@@ -1,0 +1,17 @@
+parameter,value,unit
+g_iso,2.011959651060174,
+D,1092065684.1777425,Hz
+E,117809346.57952027,Hz
+ham_strain,0.0,Hz
+gauss,0.0023372056972991557,T
+lorentz,0.0,T
+pop_x,0.5491329815230276,
+pop_y,0.4508670184769724,
+pop_z,0.0,
+freq,9738438740.0,Hz
+temperature,79.963,K
+basis,xyz,
+harmonic,0,
+mesh,40,
+loss_mse,0.0032825088201843375,
+scale,9.02832863840277e-06,

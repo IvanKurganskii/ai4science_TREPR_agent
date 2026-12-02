@@ -1,0 +1,68 @@
+{
+  "status": "failed",
+  "dimension": "2d",
+  "objective": "noise_k",
+  "backend": "mars.optimization / nevergrad Cobyla",
+  "mars_version": "0.0.5.post5",
+  "budget": 500,
+  "objective_calls": 500,
+  "time_limit_seconds": 300.0,
+  "model_simulations": 495,
+  "invalid_candidates": 0,
+  "distinct_feasible_points": 493,
+  "saved_k": 3817.9884230491675,
+  "initial_k": 4302.849896772306,
+  "best_k": 4240.9949133113,
+  "normalization": "maxabs",
+  "normalization_reference": 0.24372726511233828,
+  "initial_scale": 6.212851449775472e-05,
+  "best_scale": 6.36819306277979e-05,
+  "spectrum_relative_error": 5.693982493677075e-17,
+  "comparison": {
+    "improvement": 61.85498346100667,
+    "tolerance": 4.303849896772307,
+    "relative_improvement": 0.014375352369927173,
+    "stable": false
+  },
+  "initial_parameters": {
+    "simulation.context.p_x": 0.6706206927450004,
+    "simulation.context.tau_intra": 2.459156595513851,
+    "simulation.context.tau_out_x": 3.3824267139178783,
+    "simulation.context.tau_out_y": 3.7457922144818157,
+    "simulation.context.tau_out_z": 2.7202556306991585,
+    "simulation.context.p_y": 0.32937930725499964
+  },
+  "best_parameters": {
+    "simulation.context.p_x": 0.6705964464488503,
+    "simulation.context.tau_intra": 2.4415863450696538,
+    "simulation.context.tau_out_x": 3.4171805876449337,
+    "simulation.context.tau_out_y": 3.5987902160154626,
+    "simulation.context.tau_out_z": 2.7893368661056597,
+    "simulation.context.p_y": 0.3294035535511497
+  },
+  "inputs_sha256": {
+    "results/spectra/processed/PBIAn2_300719s1_exp2_win20us.npz": "bfa14dc897e64367db33373df5f3c189c4dbdb3990b32015a7ffa193f622f058",
+    "results/fits/2d/PBIAn2_2d_v3_spectrum.npz": "84877c40a0ba9207db28c8967b9bf75748c4ec85ff17b12be0849037358d3979",
+    "src/fit_utils/normalization.py": "463b5839ea3e4d599204347d6529bda212ce7d92a4a05e2845f96fcafa3854c2",
+    "results/fits/2d/PBIAn2_2d_v3_params.json": "ffdfb9b16c7f65b22f046dd1c6476fb2ce264229e0873bbb1ca4467d61a9c805"
+  },
+  "warnings": [
+    "This is a bounded local check, not a proof of a global minimum",
+    "Shared free parameters require a joint check; this checker handles one dataset"
+  ],
+  "refinement_grid": {
+    "time_stride": 5,
+    "field_stride": 2,
+    "mesh": 15,
+    "simulation_shape": [
+      241,
+      301
+    ],
+    "comparison_shape": [
+      241,
+      301
+    ],
+    "residual_df_nominal": 72536
+  },
+  "elapsed_seconds": 101.24765797600048
+}

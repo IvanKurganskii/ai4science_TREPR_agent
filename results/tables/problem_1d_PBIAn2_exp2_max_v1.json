@@ -1,0 +1,87 @@
+{
+ "model": "high_j",
+ "dimension": "1d",
+ "objective": "noise_k",
+ "simulation": {
+  "hamiltonian": {
+   "g_iso": 2.012234742039683,
+   "D": 1095517034.8352742,
+   "E": 120779947.99534932,
+   "ham_strain": 0.0,
+   "gauss": 0.0004927612019703142,
+   "lorentz": 0.0
+  },
+  "settings": {
+   "harmonic": 0,
+   "mesh": 20
+  },
+  "populations": {
+   "pop_x": 0.5352043309763624,
+   "pop_y": 0.46479566902363756,
+   "pop_z": 0.0
+  },
+  "context": {
+   "freq": 9738438740.0,
+   "temperature": 79.963
+  }
+ },
+ "calibration": {
+  "scale": 1.0,
+  "offset": 0.0
+ },
+ "variables": [
+  {
+   "path": "simulation.hamiltonian.g_iso",
+   "bounds": [
+    2.0,
+    2.12
+   ]
+  },
+  {
+   "path": "simulation.hamiltonian.D",
+   "bounds": [
+    500000000.0,
+    3000000000.0
+   ]
+  },
+  {
+   "path": "simulation.hamiltonian.E",
+   "bounds": [
+    0.0,
+    400000000.0
+   ]
+  },
+  {
+   "path": "simulation.hamiltonian.gauss",
+   "bounds": [
+    1e-05,
+    0.0005
+   ]
+  },
+  {
+   "path": "simulation.populations.pop_x",
+   "bounds": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "path": "simulation.populations.pop_y",
+   "bounds": [
+    0.0,
+    1.0
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "target": "simulation.populations.pop_z",
+   "constant": 1.0,
+   "terms": {
+    "simulation.populations.pop_x": -1.0,
+    "simulation.populations.pop_y": -1.0
+   }
+  }
+ ],
+ "constraints": []
+}

@@ -3,6 +3,7 @@
 Only populations, triplet losses, intratriplet relaxation and the optional
 rise time may vary. See README_2D.md before fitting. This module never updates
 source data, the fit table, the diary or task status. CLI results are unchecked.
+--normalization maxabs|nnls|range matches the amplitude on the complete map.
 """
 
 import argparse
@@ -21,10 +22,12 @@ if __package__ in (None, ""):
     import sys
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
     from src.fit_utils.context_parameters import ContextFitConfig, POP_NAMES, TIME_NAMES, POPULATION_BASES, validate_population_basis, add_fit_arguments, config_from_args, number
+    from src.fit_utils.normalization import normalization_reference, normalize_spectrum
     from src.mars_cleaning.data import DatasetLoader, EPRDataset
     from src.mars_simulation.engine import SimulationEngine
 else:
     from .context_parameters import ContextFitConfig, POP_NAMES, TIME_NAMES, POPULATION_BASES, validate_population_basis, add_fit_arguments, config_from_args, number
+    from .normalization import normalization_reference, normalize_spectrum
     from ..mars_cleaning.data import DatasetLoader, EPRDataset
     from ..mars_simulation.engine import SimulationEngine
 
@@ -143,10 +146,10 @@ class ContextFitProblem:
     """One measured 2D map, fixed spin model, explicit time origin and loss.
 
     Experimental times and time_zero_s/fit_window_s use seconds. The complete
-    post-origin grid is simulated and maxabs-normalized before windowing. A
-    positive calibration scale is fixed once (default: experimental maxabs on
-    that full grid). The loss is MSE divided by scale**2, equivalent to the
-    existing noise-K objective with the same grid/window and no alignment.
+    post-origin grid is simulated and amplitude-matched before windowing.
+    The selected normalization is recalculated for every trial. The positive
+    experimental reference divisor is fixed once, and the loss is MSE divided
+    by that reference squared. The checker must use the same full-grid rule.
     """
 
     def __init__(self, fields_T, times_s, intensity, spin_model, config=None, *,
@@ -182,7 +185,8 @@ class ContextFitProblem:
         peak = float(np.max(np.abs(self.measured)))
         if peak == 0 or not np.any(self.measured[self.mask] != 0):
             raise ValueError("Experimental map/fit window must be nonzero")
-        self.scale = peak if scale is None else number(scale, "scale")
+        self.scale = (normalization_reference(self.measured, self.config.normalization)
+                      if scale is None else number(scale, "scale"))
         if self.scale <= 0 or not np.isfinite(self.measured/self.scale).all():
             raise ValueError("scale must be positive and yield finite scaled data")
         self.engine = SimulationEngine() if engine is None else engine
@@ -199,13 +203,19 @@ class ContextFitProblem:
         result = self.engine.simulate("high_j", "2d", spin_model=copy.deepcopy(self.spin_model),
             fields_T=self.fields_T, times_s=self.times_s,
             context={k: params[k] for k in POP_NAMES+TIME_NAMES[:-1]},
-            population_mode="raw", normalization="maxabs", rise_time_us=params["rise_time_us"],
+            population_mode="raw", normalization="none", rise_time_us=params["rise_time_us"],
             population_basis=self.config.population_basis)
         spectrum = np.asarray(result["spectrum"])
         if np.iscomplexobj(spectrum) or spectrum.shape != self.measured.shape or not np.isfinite(spectrum).all():
             raise RuntimeError("2D simulator returned a nonfinite, complex or incompatible map")
         if not np.any(spectrum[self.mask] != 0):
             return INVALID_LOSS, None
+        try:
+            aligned, self.amplitude_scale = normalize_spectrum(spectrum, self.measured, self.config.normalization,
+                                                              reference_scale=self.scale)
+        except ValueError:
+            return INVALID_LOSS, None
+        spectrum = aligned / self.scale
         residual = self.measured[self.mask]/self.scale-spectrum[self.mask]
         loss = float(np.mean(residual**2))
         if not math.isfinite(loss) or loss >= INVALID_LOSS:
@@ -335,10 +345,15 @@ def _parameter_path(name):
     return "simulation.rise_time_us" if name == "rise_time_us" else "simulation.context."+name
 
 
-def refinement_snapshot(problem, result):
+def refinement_snapshot(problem, result, *, calibration_scale=None):
     """JSON for check_refit_2d.py; no Hamiltonian/width variables are permitted."""
     cfg, values = result["config"], result["params"]
     cfg.check_point(values)
+    if calibration_scale is None:
+        _, spectrum = problem.evaluate(values)
+        if spectrum is None:
+            raise ValueError("Cannot export a snapshot for an invalid spectrum")
+        calibration_scale = problem.amplitude_scale
     variables = [{"path": _parameter_path(k), "bounds": cfg.parameters[k]["bounds"]}
                  for k in cfg.free_names]
     relations = []
@@ -346,11 +361,12 @@ def refinement_snapshot(problem, result):
         relations.append({"target": _parameter_path(cfg.population_pivot), "constant": 1.,
                           "terms": {_parameter_path(k): -1. for k in POP_NAMES if k != cfg.population_pivot}})
     return {"model": "high_j", "dimension": "2d", "objective": "noise_k",
+            "fit_normalization": cfg.normalization, "normalization_reference": problem.scale,
             "simulation": {"spin_model": copy.deepcopy(problem.spin_model),
                 "context": {k: values[k] for k in POP_NAMES+TIME_NAMES[:-1]},
-                "rise_time_us": values["rise_time_us"], "population_mode": "raw", "normalization": "maxabs",
+                "rise_time_us": values["rise_time_us"], "population_mode": "raw", "normalization": "none",
                 "population_basis": cfg.population_basis},
-            "calibration": {"scale": problem.scale, "offset": 0.},
+            "calibration": {"scale": calibration_scale, "offset": 0.},
             "variables": variables, "relations": relations,
             "constraints": ([{"path": _parameter_path(cfg.population_pivot),
                               "bounds": cfg.parameters[cfg.population_pivot]["bounds"]}]
@@ -372,22 +388,24 @@ def artifact_paths(output_dir, name):
 def save_results(problem, result, output_dir, name, *, source=None, fixed_model_sources=None):
     """Save new files only; never mark scientific acceptance or edit summary tables."""
     paths = artifact_paths(output_dir, name)
-    snapshot = refinement_snapshot(problem, result)
     loss, normalized = problem.evaluate(result["params"])
     if normalized is None or not math.isclose(loss, result["loss"], rel_tol=1e-9, abs_tol=1e-14):
         raise ValueError("Best parameters do not reproduce the reported loss")
+    snapshot = refinement_snapshot(problem, result, calibration_scale=problem.amplitude_scale)
     predicted = normalized*problem.scale
     if not np.isfinite(predicted).all() or not np.any(predicted != 0):
         raise ValueError("Exported 2D fit must be finite and nonzero")
     metadata = {"axis_order": ["time", "field"], "field_unit": "T", "time_unit": "s",
                 "time_zero_s": problem.time_zero_s, "fit_window_s": problem.fit_window_s,
-                "normalization": "maxabs", "scale": problem.scale, "population_mode": "raw",
+                "normalization": result["config"].normalization, "normalization_reference": problem.scale,
+                "scale": problem.scale, "population_mode": "raw",
                 "population_basis": problem.config.population_basis, "relaxation_basis": "eigen", "decay_basis": "xyz"}
     report = {"status": "optimized_unchecked", "name": name, "method": result["method"],
         "backend_cobyla": "MaRS Spectrum2DFitter / Nevergrad Cobyla",
         "loss_mse_scaled": loss, "initial_loss_mse_scaled": result["initial_loss"],
         "n_evaluations": result["n_evaluations"], "n_invalid": result["n_invalid"],
         "n_free_model": result["config"].n_free_model,
+        "n_parameters": result["config"].n_free_model + int(result["config"].normalization == "nnls"),
         "free_coordinates": list(result["config"].free_names),
         "dependent_population": result["config"].population_pivot,
         "best_parameters": result["params"], "fixed_spin_model": problem.spin_model,
@@ -488,6 +506,8 @@ def main(argv=None, *, default_method="two-stage"):
         window = ([v/1e9 for v in args.fit_window_ns] if args.fit_window_ns is not None
                   else previous.get("fit_window_s"))
         scale = args.scale if args.scale is not None else previous.get("scale")
+        if args.scale is None and previous and cfg.normalization != previous.get("normalization", "maxabs"):
+            scale = None
         problem = ContextFitProblem(data.fields_T, data.times_s, data.signal, snapshot, cfg,
                                     time_zero_s=origin, fit_window_s=window, scale=scale)
         if args.method == "tpe":

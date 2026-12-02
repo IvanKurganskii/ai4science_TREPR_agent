@@ -1,0 +1,62 @@
+{
+ "fit_normalization": "maxabs",
+ "model": "high_j",
+ "dimension": "1d",
+ "objective": "noise_k",
+ "simulation": {
+  "hamiltonian": {
+   "g": 2.011943616357732,
+   "D": 1093395128.230916,
+   "E": 117536251.76661108,
+   "gauss": 0.0012018756152549104,
+   "lorentz": 0.0,
+   "ham_strain": 0.0
+  },
+  "settings": {
+   "freq": 9738438740.0,
+   "temperature": 79.963,
+   "mesh": 40,
+   "harmonic": 0,
+   "dtype": "float64",
+   "device": "cpu"
+  },
+  "populations": {
+   "p_x": 0.21531847905835547,
+   "p_y": 0.32914834950473476,
+   "p_z": 0.45553317143690975
+  },
+  "population_basis": "xyz",
+  "population_mode": "raw",
+  "normalization": "none"
+ },
+ "calibration": {
+  "scale": 8.498339517690543e-07,
+  "offset": 0.0
+ },
+ "variables": [
+  {
+   "path": "simulation.populations.p_x",
+   "bounds": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "path": "simulation.populations.p_y",
+   "bounds": [
+    0.0,
+    1.0
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "target": "simulation.populations.p_z",
+   "constant": 1.0,
+   "terms": {
+    "simulation.populations.p_x": -1.0,
+    "simulation.populations.p_y": -1.0
+   }
+  }
+ ]
+}

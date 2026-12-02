@@ -1,0 +1,57 @@
+{
+  "dimension": "1d",
+  "shape": [
+    601
+  ],
+  "axis_order": [
+    "field"
+  ],
+  "mars_epr_version": "0.0.5.post5",
+  "numpy_version": "2.4.6",
+  "torch_version": "2.14.1+cu130",
+  "python_version": "3.11.16",
+  "population_mode": "raw",
+  "input_populations": {
+    "p_x": 0.0,
+    "p_y": 1.0,
+    "p_z": 0.0
+  },
+  "effective_populations": [
+    0.0,
+    1.0,
+    0.0
+  ],
+  "context": null,
+  "rise_time_us": null,
+  "normalization": "none",
+  "normalization_divisor": 1.0,
+  "threads": 2,
+  "relaxation_basis": null,
+  "decay_basis": null,
+  "population_basis": "xyz",
+  "backend": "MaRS StationarySpectra",
+  "created_utc": "2026-11-19T18:05:49.407523+00:00",
+  "spin_model": {
+    "model": "high_j",
+    "hamiltonian": {
+      "g": 2.011943616357732,
+      "D": 1093395128.230916,
+      "E": 117536251.76661108,
+      "gauss": 0.0012018756152549104,
+      "lorentz": 0.0
+    },
+    "settings": {
+      "freq": 9738438740.0,
+      "temperature": 79.963,
+      "mesh": 40,
+      "frame": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "device": "cpu",
+      "dtype": "float64",
+      "harmonic": 0
+    }
+  }
+}

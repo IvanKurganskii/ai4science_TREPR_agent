@@ -1,0 +1,1787 @@
+Rc files read:
+  /etc/LatexMk
+Latexmk: This is Latexmk, John Collins, 15 June 2025. Version 4.87.
+No existing .aux file, so I'll make a simple one, and require run of *latex.
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Category 'other':
+  Rerun of 'pdflatex' forced or previously required:
+    Reason or flag: 'Initial setup'
+
+------------
+Run number 1 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -shell-escape -interaction=nonstopmode -recorder --jobname="paper_v4" -output-directory=".build"  "paper.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex)
+ \write18 enabled.
+entering extended mode
+(./paper.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+(./ai4science_ysda2026.sty
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2aenc.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/t2aenc.dfu))
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmr.fd)
+kpathsea: Running mktextfm larm1000
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input larm1000
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf larm1000
+mf: /tmp/texfonts/source/lh/lh-t2a/larm1000.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/larm1000.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 10
+>> "input ecrm" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+Font metrics written on larm1000.tfm.
+Output written on larm1000.600gf (256 characters, 50012 bytes).
+Transcript written on larm1000.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm1000.tfm: successfully generated.
+)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+(/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/ru/babel-russian.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-english/english.ldf)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-russian/russianb.ldf))
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/times.sty) (./fancyhdr.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(./algorithm.sty
+Document Style `algorithm' - floating environment
+(/usr/share/texlive/texmf-dist/tex/latex/float/float.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty)) (./algorithmic.sty
+Document Style `algorithmic' - environment
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/eso-pic/eso-pic.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/forloop/forloop.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/svg/svg.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrbase.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlfile.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlfile-hook.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlogo.sty))))
+(/usr/share/texlive/texmf-dist/tex/latex/trimspaces/trimspaces.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/shellesc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/ifplatform/ifplatform.sty
+(/usr/share/texlive/texmf-dist/tex/generic/catchfile/catchfile.sty
+(/usr/share/texlive/texmf-dist/tex/generic/etexcmds/etexcmds.sty))
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifluatex.sty) (./paper_v4.w18)
+)) (/usr/share/texlive/texmf-dist/tex/latex/transparent/transparent.sty
+(/usr/share/texlive/texmf-dist/tex/latex/transparent/transparent-nometadata.sty
+(/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/pgf.revision.tex)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered
+.code.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.de
+f)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.
+tex))
+
+LaTeX Font Warning: Font shape `T2A/ptm/m/n' undefined
+(Font)              using `T2A/cmr/m/n' instead on input line 16.
+
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(.build/paper_v4.aux)
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-ptm.cfg) (|'inkscape' -V 
+
+** (process:285): WARNING **: 20:13:45.739: Unable to create profile directory (Read-only file system) (30)
+)
+kpathsea: Running mktextfm larm0900
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input larm0900
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf larm0900
+mf: /tmp/texfonts/source/lh/lh-t2a/larm0900.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/larm0900.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 9
+>> "input ecrm" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+Font metrics written on larm0900.tfm.
+Output written on larm0900.600gf (256 characters, 45224 bytes).
+Transcript written on larm0900.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm0900.tfm: successfully generated.
+
+kpathsea: Running mktextfm larm1440
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input larm1440
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf larm1440
+mf: /tmp/texfonts/source/lh/lh-t2a/larm1440.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/larm1440.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 14.4
+>> "input ecrm" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+(some charht values had to be adjusted by as much as 0.07544pt)
+Font metrics written on larm1440.tfm.
+Output written on larm1440.600gf (256 characters, 69804 bytes).
+Transcript written on larm1440.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm1440.tfm: successfully generated.
+
+kpathsea: Running mktextfm larm1440
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm1440.tfm already exists.
+
+kpathsea: Running mktextfm larm1000
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm1000.tfm already exists.
+
+
+LaTeX Font Warning: Font shape `T2A/ptm/b/n' undefined
+(Font)              using `T2A/ptm/m/n' instead on input line 37.
+
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+kpathsea: Running mktextfm larm0600
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input larm0600
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf larm0600
+mf: /tmp/texfonts/source/lh/lh-t2a/larm0600.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/larm0600.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 6
+>> "input ecrm" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+Font metrics written on larm0600.tfm.
+Output written on larm0600.600gf (256 characters, 31556 bytes).
+Transcript written on larm0600.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm0600.tfm: successfully generated.
+
+kpathsea: Running mktextfm larm1200
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input larm1200
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf larm1200
+mf: /tmp/texfonts/source/lh/lh-t2a/larm1200.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/larm1200.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 12
+>> "input ecrm" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+(some charht values had to be adjusted by as much as 0.07143pt)
+Font metrics written on larm1200.tfm.
+Output written on larm1200.600gf (256 characters, 59068 bytes).
+Transcript written on larm1200.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm1200.tfm: successfully generated.
+
+kpathsea: Running mktextfm larm1200
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm1200.tfm already exists.
+
+
+Package hyperref Warning: Ignoring empty anchor on input line 39.
+
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmtt.fd)
+kpathsea: Running mktextfm latt1000
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input latt1000
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf latt1000
+mf: /tmp/texfonts/source/lh/lh-t2a/latt1000.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/latt1000.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 10
+>> "input ectt" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ectt.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llmligtb.mf) ) ) )
+Font metrics written on latt1000.tfm.
+Output written on latt1000.600gf (256 characters, 42972 bytes).
+Transcript written on latt1000.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/latt1000.tfm: successfully generated.
+
+kpathsea: Running mktextfm larm0700
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input larm0700
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf larm0700
+mf: /tmp/texfonts/source/lh/lh-t2a/larm0700.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/larm0700.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 7
+>> "input ecrm" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+Font metrics written on larm0700.tfm.
+Output written on larm0700.600gf (256 characters, 36228 bytes).
+Transcript written on larm0700.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm0700.tfm: successfully generated.
+
+kpathsea: Running mktextfm larm0500
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input larm0500
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf larm0500
+mf: /tmp/texfonts/source/lh/lh-t2a/larm0500.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/larm0500.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 5
+>> "input ecrm" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ecrm.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llvligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llrligtb.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/laliker.mf) ) ) )
+Font metrics written on larm0500.tfm.
+Output written on larm0500.600gf (256 characters, 26580 bytes).
+Transcript written on larm0500.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm0500.tfm: successfully generated.
+
+kpathsea: Running mktextfm larm0900
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm0900.tfm already exists.
+
+kpathsea: Running mktextfm latt0900
+mktextfm: Running mf-nowin -progname=mf \mode:=ljfour; mag:=1; ; nonstopmode; input latt0900
+This is METAFONT, Version 2.71828182 (TeX Live 2025/Debian) (preloaded base=mf)
+
+kpathsea: Running mktexmf latt0900
+mf: /tmp/texfonts/source/lh/lh-t2a/latt0900.mf: successfully generated.
+
+(/tmp/texfonts/source/lh/lh-t2a/latt0900.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/fikparm.mf
+(/usr/share/texlive/texmf-dist/fonts/source/public/cm/cmbase.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrbeg.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lkligtbl.mf)
+>> 9
+>> "input ectt" (/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/ectt.mf
+) (/usr/share/texlive/texmf-dist/fonts/source/lh/lh-t2a/lacodes.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lcyrdefs.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/leroman.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lxpseudo.mf)
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrulett.mf [65]
+[66] [67] [68] [69] [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90])
+(/usr/share/texlive/texmf-dist/fonts/source/jknappen/ec/exrllett.mf [97]
+[98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110]
+[111] [112] [113] [114] [115] [116] [117] [118] [119] [120] [121] [122])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyru.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusu.mf [192] [193]
+[194] [195] [196] [197] [198] [199] [200] [201] [202] [203] [204] [205]
+[206] [207] [208] [209] [210] [211] [212] [213] [214] [215] [216] [217]
+[218] [219] [220] [221] [222] [223] [156])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2comu.mf [131] [130]
+[136] [135] [155] [143] [150] [128] [142] [144] [146] [153])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upu.mf [129] [132]
+[133] [134] [137] [138] [141] [145] [147] [148] [149] [152] [154])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lou.mf [140] [139]
+[151])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrl.mf
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrusl.mf [224] [225]
+[226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237]
+[238] [239] [240] [241] [242] [243] [244] [245] [246] [247] [248] [249]
+[250] [251] [252] [253] [254] [255] [188])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2coml.mf [163] [162]
+[167] [187] [175] [182] [160] [168] [174] [176] [178] [185])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2upl.mf [161] [164]
+[165] [166] [169] [170] [173] [177] [179] [180] [181] [184] [186])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgt2lol.mf [172] [171]
+[183])) (/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyrsym.mf
+[13] [14] [15] [22] [24] [23] [34] [157] [158] [159] [189] [190] [191])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgengsym.mf [16] [17]
+[21] [32] [33] [35] [36] [37] [39] [40] [41] [42] [43] [44] [45] [46] [47]
+[58] [59] [60] [62] [61] [64] [91] [92] [93] [94] [95] [96] [123] [124]
+[125] [126] [127])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgromp.mf [38] [63])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrdigit.mf [48] [49]
+[50] [51] [52] [53] [54] [55] [56] [57])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgrlig.mf [25] [26]
+[28] [27] [29] [30] [31])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/lgcyracc.mf [0] [1]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [19] [20] [18])
+(/usr/share/texlive/texmf-dist/fonts/source/lh/base/llmligtb.mf) ) ) )
+Font metrics written on latt0900.tfm.
+Output written on latt0900.600gf (256 characters, 38544 bytes).
+Transcript written on latt0900.log.
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/latt0900.tfm: successfully generated.
+
+
+Package natbib Warning: Citation `Forbes2013' on page 1 undefined on input line
+ 47.
+
+
+Package natbib Warning: Citation `Tait2023' on page 1 undefined on input line 4
+7.
+
+
+Package natbib Warning: Citation `Samsonenko2026' on page 1 undefined on input 
+line 67.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 63--69
+[]\T2A/ptm/b/n/10 (+20) Two experiments were processed:
+
+Underfull \hbox (badness 10000) in paragraph at lines 63--69
+\T2A/ptm/b/n/10 (+20) at selected delay times (\T2A/cmtt/m/n/10 spectra_sliced.
+py\T2A/ptm/b/n/10 (+20) ).
+
+LaTeX Font Warning: Font shape `T2A/ptm/m/it' undefined
+(Font)              using `T2A/ptm/m/n' instead on input line 99.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 152--159
+[]\T2A/ptm/b/n/10 (+20) All three slice fits passed the mandatory
+
+Underfull \hbox (badness 5954) in paragraph at lines 152--159
+\T2A/ptm/b/n/10 (+20) checks with exit code 0 and status \T2A/cmtt/m/n/10 passe
+d\T2A/ptm/b/n/10 (+20) :
+
+Underfull \hbox (badness 10000) in paragraph at lines 152--159
+\T2A/cmtt/m/n/10 check_fit_perturbation_1d.py \T2A/ptm/b/n/10 (+20) (control
+
+Underfull \hbox (badness 2772) in paragraph at lines 152--159
+\OML/cmm/m/it/10 D[] \OT1/cmr/m/n/10 = \OMS/cmsy/m/n/10 ^^@\OT1/cmr/m/n/10 2\OM
+L/cmm/m/it/10 D$\T2A/ptm/b/n/10 (+20) , $\OML/cmm/m/it/10 E[] \OT1/cmr/m/n/10 =
+ \OMS/cmsy/m/n/10 ^^@\OML/cmm/m/it/10 E$\T2A/ptm/b/n/10 (+20) ), \T2A/cmtt/m/n/
+10 check_refit_1d.py
+
+Underfull \vbox (badness 2573) has occurred while \output is active [1{/var/lib
+/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/dvips/cm-
+super/cm-super-t2a.enc}]
+kpathsea: Running mktextfm larm0900
+mktextfm: /tmp/texfonts/tfm/lh/lh-t2a/larm0900.tfm already exists.
+
+
+LaTeX Warning: Reference `tab:checks2d' on page 2 undefined on input line 168.
+
+
+LaTeX Warning: Reference `sec:repro' on page 2 undefined on input line 168.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 245--245
+[]\T2A/ptm/m/it/9 (+20) Figure 3. |PBIAn2, late slice (30.2 $\OML/cmm/m/it/9 ^^
+V$\T2A/ptm/m/it/9 (+20) s):
+
+Underfull \hbox (badness 10000) in paragraph at lines 245--245
+\T2A/ptm/m/it/9 (+20) experiment and model at fixed Hamiltonian
+
+Package natbib Warning: Citation `Hors1979' on page 2 undefined on input line 2
+51.
+
+[2 <./svg-inkscape/fitdraw_PBIAn1_300719_s1_exp_slice_max_svg-raw.pdf> <./svg-i
+nkscape/fitdraw_PBIAn2_300719s1_exp2_slice_max_svg-raw.pdf
+
+pdfTeX warning: pdflatex (file ./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_slic
+e_max_svg-raw.pdf): PDF inclusion: multiple pdfs with page group included in a 
+single page
+> <./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_slice_late_svg-raw.pdf
+
+pdfTeX warning: pdflatex (file ./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_slic
+e_late_svg-raw.pdf): PDF inclusion: multiple pdfs with page group included in a
+ single page
+>]
+Underfull \hbox (badness 1400) in paragraph at lines 311--311
+[]\T2A/ptm/b/n/9 (+20) Figure 5. |PBIAn2: six kinetics and six time slices;
+
+Package natbib Warning: Citation `rehmat2020' on page 3 undefined on input line
+ 318.
+
+
+Package natbib Warning: Citation `rehmat2021' on page 3 undefined on input line
+ 319.
+
+
+Package natbib Warning: Citation `chen2023' on page 3 undefined on input line 3
+19.
+
+
+Package natbib Warning: Citation `chen2025' on page 3 undefined on input line 3
+20.
+
+
+Package natbib Warning: Citation `dance2008' on page 3 undefined on input line 
+321.
+
+
+Underfull \hbox (badness 4403) in paragraph at lines 317--324
+[]\T2A/ptm/b/n/10 (+20) The comparison covers five studies of related
+
+Package natbib Warning: Citation `chen2025' on page 3 undefined on input line 3
+48.
+
+
+Package natbib Warning: Citation `rehmat2020' on page 3 undefined on input line
+ 348.
+
+
+Package natbib Warning: Citation `rehmat2021' on page 3 undefined on input line
+ 348.
+
+
+Package natbib Warning: Citation `chen2023' on page 3 undefined on input line 3
+48.
+
+
+Package natbib Warning: Citation `chen2025' on page 3 undefined on input line 3
+48.
+
+
+Package natbib Warning: Citation `dance2008' on page 3 undefined on input line 
+348.
+
+
+Package natbib Warning: Citation `chen2025' on page 3 undefined on input line 3
+52.
+
+
+Package natbib Warning: Citation `rehmat2020' on page 3 undefined on input line
+ 353.
+
+
+Package natbib Warning: Citation `rehmat2020' on page 3 undefined on input line
+ 360.
+
+[3 <./svg-inkscape/fitdraw_PBIAn1_300719_s1_exp_2d_svg-raw.pdf> <./svg-inkscape
+/fitdraw_PBIAn2_300719s1_exp2_svg-raw.pdf
+
+pdfTeX warning: pdflatex (file ./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_svg-
+raw.pdf): PDF inclusion: multiple pdfs with page group included in a single pag
+e
+>]
+
+Package natbib Warning: Citation `chen2025' on page 4 undefined on input line 3
+66.
+
+
+Package natbib Warning: Citation `rehmat2020' on page 4 undefined on input line
+ 377.
+
+
+Package natbib Warning: Citation `chen2025' on page 4 undefined on input line 3
+80.
+
+
+Package natbib Warning: Citation `dance2008' on page 4 undefined on input line 
+383.
+
+
+Package natbib Warning: Citation `chen2025' on page 4 undefined on input line 3
+93.
+
+
+Package natbib Warning: Citation `chen2023' on page 4 undefined on input line 3
+93.
+
+
+Package natbib Warning: Citation `rehmat2021' on page 4 undefined on input line
+ 393.
+
+
+Package natbib Warning: Citation `chen2025' on page 4 undefined on input line 3
+94.
+
+
+Package natbib Warning: Citation `chen2025' on page 4 undefined on input line 4
+03.
+
+
+Underfull \hbox (badness 3954) in paragraph at lines 401--407
+ \T2A/ptm/b/n/10 (+20) Linewidth. The widths differ by an order of
+
+Package natbib Warning: Citation `rehmat2021' on page 4 undefined on input line
+ 410.
+
+
+Package natbib Warning: Citation `chen2025' on page 4 undefined on input line 4
+10.
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [4]
+Underfull \hbox (badness 7759) in paragraph at lines 433--436
+[]\T2A/ptm/b/n/10 (+20) The control refinement does not confirm
+
+LaTeX Warning: Reference `tab:checks2d' on page 5 undefined on input line 445.
+
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1ptm.fd)
+Underfull \hbox (badness 4048) in paragraph at lines 489--491
+[]\T2A/ptm/b/n/10 (+20) Tables: \T2A/cmtt/m/n/10 results/tables/1d-fit_results.
+csv\T2A/ptm/b/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 491--493
+[]\T2A/ptm/b/n/10 (+20) Hamiltonian parameters:
+
+Underfull \hbox (badness 10000) in paragraph at lines 491--493
+\T2A/cmtt/m/n/10 cobyla_fit_results.csv \T2A/ptm/b/n/10 (+20) in
+
+Underfull \hbox (badness 10000) in paragraph at lines 493--496
+[]\T2A/ptm/b/n/10 (+20) Two-dimensional fits:
+
+Overfull \hbox (17.39311pt too wide) in paragraph at lines 493--496
+\T2A/cmtt/m/n/10 results/fits/2d/PBIAn{1,2}_2d_v1_report.json\T2A/ptm/b/n/10 (-
+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 496--499
+[]\T2A/ptm/b/n/10 (+20) Checks: \T2A/cmtt/m/n/10 *_perturbation_report.json\T2A
+/ptm/b/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 496--499
+\T2A/cmtt/m/n/10 *_refit_report.json\T2A/ptm/b/n/10 (+20) , \T2A/cmtt/m/n/10 *_
+draw_report.json\T2A/ptm/b/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 499--500
+[]\T2A/ptm/b/n/10 (+20) Grid-quality recalculation:
+No file paper_v4.bbl.
+
+Package natbib Warning: There were undefined citations.
+
+[5{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}]
+(.build/paper_v4.aux (/usr/share/texlive/texmf-dist/tex/latex/psnfss/ot1ptm.fd)
+)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `paper_v4.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/public/amsfonts/cmextra/cmex9.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmmi5.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfo
+nts/cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
+cmmi7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.p
+fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></us
+r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/share/
+texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/
+texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-di
+st/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/share/texlive/texmf-dist/fonts
+/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmsy7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfon
+ts/cm/cmsy9.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm0600.pfb></us
+r/share/texmf/fonts/type1/public/cm-super/sfrm0700.pfb></usr/share/texmf/fonts/
+type1/public/cm-super/sfrm0900.pfb></usr/share/texmf/fonts/type1/public/cm-supe
+r/sfrm1000.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1200.pfb></usr
+/share/texmf/fonts/type1/public/cm-super/sfrm1440.pfb></usr/share/texmf/fonts/t
+ype1/public/cm-super/sftt0900.pfb></usr/share/texmf/fonts/type1/public/cm-super
+/sftt1000.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb>
+Output written on .build/paper_v4.pdf (5 pages, 966031 bytes).
+Transcript written on .build/paper_v4.log.
+Latexmk: Getting log file '.build/paper_v4.log'
+Latexmk: Examining '.build/paper_v4.fls'
+Latexmk: Examining '.build/paper_v4.log'
+Latexmk: Missing bbl file '.build/paper_v4.bbl' in following:
+ No file paper_v4.bbl.
+Latexmk: References changed.
+Latexmk: References changed.
+Latexmk: Log file says output to '.build/paper_v4.pdf'
+Latexmk: Using bibtex to make bibliography file(s).
+  ===Source file '.build/paper_v4.bbl' for 'pdflatex'
+Create bibtex .build/paper_v4
+Latexmk: Found bibliography file(s):
+  ./paper.bib
+Latexmk: applying rule 'bibtex .build/paper_v4'...
+Rule 'bibtex .build/paper_v4':  Reasons for rerun
+Category 'other':
+  Rerun of 'bibtex .build/paper_v4' forced or previously required:
+    Reason or flag: 'Initial set up of rule'
+
+------------
+Run number 1 of rule 'bibtex .build/paper_v4'
+------------
+====== ENV{BIBINPUTS} changed to '/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper:.build:/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper/.build:'
+Latexmk: Change directory to '.build/'.
+To assist finding of files in document directory, I set
+  BIBINPUTS='/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper:.build:/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper/.build:'
+  BSTINPUTS='/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper:'.
+------------
+Running 'bibtex  "paper_v4.aux"'
+------------
+This is BibTeX, Version 0.99d (TeX Live 2025/Debian)
+The top-level auxiliary file: paper_v4.aux
+The style file: ai4science_ysda2026.bst
+Database file #1: paper.bib
+Latexmk: Change directory back to '/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper'
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  .build/paper_v4.aux
+  .build/paper_v4.bbl
+  .build/paper_v4.out
+
+------------
+Run number 2 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -shell-escape -interaction=nonstopmode -recorder --jobname="paper_v4" -output-directory=".build"  "paper.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex)
+ \write18 enabled.
+entering extended mode
+(./paper.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+(./ai4science_ysda2026.sty
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2aenc.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/t2aenc.dfu))
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmr.fd))
+(/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+(/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/ru/babel-russian.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-english/english.ldf)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-russian/russianb.ldf))
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/times.sty) (./fancyhdr.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(./algorithm.sty
+Document Style `algorithm' - floating environment
+(/usr/share/texlive/texmf-dist/tex/latex/float/float.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty)) (./algorithmic.sty
+Document Style `algorithmic' - environment
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/eso-pic/eso-pic.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/forloop/forloop.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/svg/svg.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrbase.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlfile.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlfile-hook.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlogo.sty))))
+(/usr/share/texlive/texmf-dist/tex/latex/trimspaces/trimspaces.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/shellesc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/ifplatform/ifplatform.sty
+(/usr/share/texlive/texmf-dist/tex/generic/catchfile/catchfile.sty
+(/usr/share/texlive/texmf-dist/tex/generic/etexcmds/etexcmds.sty))
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifluatex.sty) (./paper_v4.w18)
+)) (/usr/share/texlive/texmf-dist/tex/latex/transparent/transparent.sty
+(/usr/share/texlive/texmf-dist/tex/latex/transparent/transparent-nometadata.sty
+(/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/pgf.revision.tex)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered
+.code.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.de
+f)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.
+tex))
+
+LaTeX Font Warning: Font shape `T2A/ptm/m/n' undefined
+(Font)              using `T2A/cmr/m/n' instead on input line 16.
+
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(.build/paper_v4.aux)
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(.build/paper_v4.out) (.build/paper_v4.out)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-ptm.cfg)
+
+LaTeX Font Warning: Font shape `T2A/ptm/b/n' undefined
+(Font)              using `T2A/ptm/m/n' instead on input line 37.
+
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+
+Package hyperref Warning: Ignoring empty anchor on input line 39.
+
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmtt.fd)
+
+Package natbib Warning: Citation `Forbes2013' on page 1 undefined on input line
+ 47.
+
+
+Package natbib Warning: Citation `Tait2023' on page 1 undefined on input line 4
+7.
+
+
+Package natbib Warning: Citation `Samsonenko2026' on page 1 undefined on input 
+line 67.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 63--69
+[]\T2A/ptm/b/n/10 (+20) Two experiments were processed:
+
+Underfull \hbox (badness 10000) in paragraph at lines 63--69
+\T2A/ptm/b/n/10 (+20) at selected delay times (\T2A/cmtt/m/n/10 spectra_sliced.
+py\T2A/ptm/b/n/10 (+20) ).
+
+LaTeX Font Warning: Font shape `T2A/ptm/m/it' undefined
+(Font)              using `T2A/ptm/m/n' instead on input line 99.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 152--159
+[]\T2A/ptm/b/n/10 (+20) All three slice fits passed the mandatory
+
+Underfull \hbox (badness 5954) in paragraph at lines 152--159
+\T2A/ptm/b/n/10 (+20) checks with exit code 0 and status \T2A/cmtt/m/n/10 passe
+d\T2A/ptm/b/n/10 (+20) :
+
+Underfull \hbox (badness 10000) in paragraph at lines 152--159
+\T2A/cmtt/m/n/10 check_fit_perturbation_1d.py \T2A/ptm/b/n/10 (+20) (control
+
+Underfull \hbox (badness 2772) in paragraph at lines 152--159
+\OML/cmm/m/it/10 D[] \OT1/cmr/m/n/10 = \OMS/cmsy/m/n/10 ^^@\OT1/cmr/m/n/10 2\OM
+L/cmm/m/it/10 D$\T2A/ptm/b/n/10 (+20) , $\OML/cmm/m/it/10 E[] \OT1/cmr/m/n/10 =
+ \OMS/cmsy/m/n/10 ^^@\OML/cmm/m/it/10 E$\T2A/ptm/b/n/10 (+20) ), \T2A/cmtt/m/n/
+10 check_refit_1d.py
+
+Underfull \vbox (badness 2573) has occurred while \output is active [1{/var/lib
+/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/dvips/cm-
+super/cm-super-t2a.enc}]
+Underfull \hbox (badness 10000) in paragraph at lines 245--245
+[]\T2A/ptm/m/it/9 (+20) Figure 3. |PBIAn2, late slice (30.2 $\OML/cmm/m/it/9 ^^
+V$\T2A/ptm/m/it/9 (+20) s):
+
+Underfull \hbox (badness 10000) in paragraph at lines 245--245
+\T2A/ptm/m/it/9 (+20) experiment and model at fixed Hamiltonian
+
+Package natbib Warning: Citation `Hors1979' on page 2 undefined on input line 2
+51.
+
+[2 <./svg-inkscape/fitdraw_PBIAn1_300719_s1_exp_slice_max_svg-raw.pdf> <./svg-i
+nkscape/fitdraw_PBIAn2_300719s1_exp2_slice_max_svg-raw.pdf
+
+pdfTeX warning: pdflatex (file ./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_slic
+e_max_svg-raw.pdf): PDF inclusion: multiple pdfs with page group included in a 
+single page
+> <./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_slice_late_svg-raw.pdf
+
+pdfTeX warning: pdflatex (file ./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_slic
+e_late_svg-raw.pdf): PDF inclusion: multiple pdfs with page group included in a
+ single page
+>]
+Underfull \hbox (badness 1400) in paragraph at lines 311--311
+[]\T2A/ptm/b/n/9 (+20) Figure 5. |PBIAn2: six kinetics and six time slices;
+
+Package natbib Warning: Citation `rehmat2020' on page 3 undefined on input line
+ 318.
+
+
+Package natbib Warning: Citation `rehmat2021' on page 3 undefined on input line
+ 319.
+
+
+Package natbib Warning: Citation `chen2023' on page 3 undefined on input line 3
+19.
+
+
+Package natbib Warning: Citation `chen2025' on page 3 undefined on input line 3
+20.
+
+
+Package natbib Warning: Citation `dance2008' on page 3 undefined on input line 
+321.
+
+
+Underfull \hbox (badness 4403) in paragraph at lines 317--324
+[]\T2A/ptm/b/n/10 (+20) The comparison covers five studies of related
+
+Package natbib Warning: Citation `chen2025' on page 3 undefined on input line 3
+48.
+
+
+Package natbib Warning: Citation `rehmat2020' on page 3 undefined on input line
+ 348.
+
+
+Package natbib Warning: Citation `rehmat2021' on page 3 undefined on input line
+ 348.
+
+
+Package natbib Warning: Citation `chen2023' on page 3 undefined on input line 3
+48.
+
+
+Package natbib Warning: Citation `chen2025' on page 3 undefined on input line 3
+48.
+
+
+Package natbib Warning: Citation `dance2008' on page 3 undefined on input line 
+348.
+
+
+Package natbib Warning: Citation `chen2025' on page 3 undefined on input line 3
+52.
+
+
+Package natbib Warning: Citation `rehmat2020' on page 3 undefined on input line
+ 353.
+
+
+Package natbib Warning: Citation `rehmat2020' on page 3 undefined on input line
+ 360.
+
+[3 <./svg-inkscape/fitdraw_PBIAn1_300719_s1_exp_2d_svg-raw.pdf> <./svg-inkscape
+/fitdraw_PBIAn2_300719s1_exp2_svg-raw.pdf
+
+pdfTeX warning: pdflatex (file ./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_svg-
+raw.pdf): PDF inclusion: multiple pdfs with page group included in a single pag
+e
+>]
+
+Package natbib Warning: Citation `chen2025' on page 4 undefined on input line 3
+66.
+
+
+Package natbib Warning: Citation `rehmat2020' on page 4 undefined on input line
+ 377.
+
+
+Package natbib Warning: Citation `chen2025' on page 4 undefined on input line 3
+80.
+
+
+Package natbib Warning: Citation `dance2008' on page 4 undefined on input line 
+383.
+
+
+Package natbib Warning: Citation `chen2025' on page 4 undefined on input line 3
+93.
+
+
+Package natbib Warning: Citation `chen2023' on page 4 undefined on input line 3
+93.
+
+
+Package natbib Warning: Citation `rehmat2021' on page 4 undefined on input line
+ 393.
+
+
+Package natbib Warning: Citation `chen2025' on page 4 undefined on input line 3
+94.
+
+
+Package natbib Warning: Citation `chen2025' on page 4 undefined on input line 4
+03.
+
+
+Underfull \hbox (badness 3954) in paragraph at lines 401--407
+ \T2A/ptm/b/n/10 (+20) Linewidth. The widths differ by an order of
+
+Package natbib Warning: Citation `rehmat2021' on page 4 undefined on input line
+ 410.
+
+
+Package natbib Warning: Citation `chen2025' on page 4 undefined on input line 4
+10.
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active [4]
+Underfull \hbox (badness 7759) in paragraph at lines 433--436
+[]\T2A/ptm/b/n/10 (+20) The control refinement does not confirm
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1ptm.fd)
+Underfull \hbox (badness 4048) in paragraph at lines 489--491
+[]\T2A/ptm/b/n/10 (+20) Tables: \T2A/cmtt/m/n/10 results/tables/1d-fit_results.
+csv\T2A/ptm/b/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 491--493
+[]\T2A/ptm/b/n/10 (+20) Hamiltonian parameters:
+
+Underfull \hbox (badness 10000) in paragraph at lines 491--493
+\T2A/cmtt/m/n/10 cobyla_fit_results.csv \T2A/ptm/b/n/10 (+20) in
+
+Underfull \hbox (badness 10000) in paragraph at lines 493--496
+[]\T2A/ptm/b/n/10 (+20) Two-dimensional fits:
+
+Overfull \hbox (17.39311pt too wide) in paragraph at lines 493--496
+\T2A/cmtt/m/n/10 results/fits/2d/PBIAn{1,2}_2d_v1_report.json\T2A/ptm/b/n/10 (-
+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 496--499
+[]\T2A/ptm/b/n/10 (+20) Checks: \T2A/cmtt/m/n/10 *_perturbation_report.json\T2A
+/ptm/b/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 496--499
+\T2A/cmtt/m/n/10 *_refit_report.json\T2A/ptm/b/n/10 (+20) , \T2A/cmtt/m/n/10 *_
+draw_report.json\T2A/ptm/b/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 499--500
+[]\T2A/ptm/b/n/10 (+20) Grid-quality recalculation:
+(.build/paper_v4.bbl
+Underfull \hbox (badness 6725) in paragraph at lines 34--42
+\T2A/ptm/m/it/10 (+20) and spin-relaxation measurements by flash-
+
+Underfull \hbox (badness 10000) in paragraph at lines 34--42
+\T2A/ptm/m/it/10 (+20) photolysis electron paramagnetic resonance
+
+Underfull \hbox (badness 1237) in paragraph at lines 34--42
+\T2A/ptm/m/it/10 (+20) 36(1):129--134, 1979.  ISSN 0022-2364.  doi:
+[5{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}])
+
+Package natbib Warning: There were undefined citations.
+
+[6] (.build/paper_v4.aux
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ot1ptm.fd)
+
+Package natbib Warning: Citation(s) may have changed.
+(natbib)                Rerun to get citations correct.
+
+)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ )
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/public/amsfonts/cmextra/cmex9.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmmi5.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfo
+nts/cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
+cmmi7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.p
+fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></us
+r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/share/
+texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/
+texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-di
+st/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/share/texlive/texmf-dist/fonts
+/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmsy7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfon
+ts/cm/cmsy9.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm0600.pfb></us
+r/share/texmf/fonts/type1/public/cm-super/sfrm0700.pfb></usr/share/texmf/fonts/
+type1/public/cm-super/sfrm0900.pfb></usr/share/texmf/fonts/type1/public/cm-supe
+r/sfrm1000.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1200.pfb></usr
+/share/texmf/fonts/type1/public/cm-super/sfrm1440.pfb></usr/share/texmf/fonts/t
+ype1/public/cm-super/sftt0900.pfb></usr/share/texmf/fonts/type1/public/cm-super
+/sftt1000.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb>
+Output written on .build/paper_v4.pdf (6 pages, 972685 bytes).
+Transcript written on .build/paper_v4.log.
+Latexmk: Getting log file '.build/paper_v4.log'
+Latexmk: Examining '.build/paper_v4.fls'
+Latexmk: Examining '.build/paper_v4.log'
+Latexmk: Found input bbl file '.build/paper_v4.bbl'
+Latexmk: References changed.
+Latexmk: Log file says output to '.build/paper_v4.pdf'
+Latexmk: Using bibtex to make bibliography file(s).
+  ===Source file '.build/paper_v4.bbl' for 'pdflatex'
+Latexmk: Found bibliography file(s):
+  ./paper.bib
+Latexmk: applying rule 'bibtex .build/paper_v4'...
+Rule 'bibtex .build/paper_v4':  Reasons for rerun
+Changed files or newly in use/created:
+  .build/paper_v4.aux
+
+------------
+Run number 2 of rule 'bibtex .build/paper_v4'
+------------
+====== ENV{BIBINPUTS} changed to '/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper:.build:/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper/.build:'
+Latexmk: Change directory to '.build/'.
+To assist finding of files in document directory, I set
+  BIBINPUTS='/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper:.build:/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper/.build:'
+  BSTINPUTS='/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper:'.
+------------
+Running 'bibtex  "paper_v4.aux"'
+------------
+This is BibTeX, Version 0.99d (TeX Live 2025/Debian)
+The top-level auxiliary file: paper_v4.aux
+The style file: ai4science_ysda2026.bst
+Database file #1: paper.bib
+Latexmk: Change directory back to '/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/reports/paper'
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  .build/paper_v4.aux
+
+------------
+Run number 3 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -shell-escape -interaction=nonstopmode -recorder --jobname="paper_v4" -output-directory=".build"  "paper.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex)
+ \write18 enabled.
+entering extended mode
+(./paper.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+(./ai4science_ysda2026.sty
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2aenc.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/t2aenc.dfu))
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmr.fd))
+(/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+(/usr/share/texlive/texmf-dist/tex/generic/babel/txtbabel.def)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel/locale/ru/babel-russian.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-english/english.ldf)
+(/usr/share/texlive/texmf-dist/tex/generic/babel-russian/russianb.ldf))
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/times.sty) (./fancyhdr.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(./algorithm.sty
+Document Style `algorithm' - floating environment
+(/usr/share/texlive/texmf-dist/tex/latex/float/float.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty)) (./algorithmic.sty
+Document Style `algorithmic' - environment
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/eso-pic/eso-pic.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/forloop/forloop.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/svg/svg.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrbase.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlfile.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlfile-hook.sty
+(/usr/share/texlive/texmf-dist/tex/latex/koma-script/scrlogo.sty))))
+(/usr/share/texlive/texmf-dist/tex/latex/trimspaces/trimspaces.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/shellesc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/ifplatform/ifplatform.sty
+(/usr/share/texlive/texmf-dist/tex/generic/catchfile/catchfile.sty
+(/usr/share/texlive/texmf-dist/tex/generic/etexcmds/etexcmds.sty))
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifluatex.sty) (./paper_v4.w18)
+)) (/usr/share/texlive/texmf-dist/tex/latex/transparent/transparent.sty
+(/usr/share/texlive/texmf-dist/tex/latex/transparent/transparent-nometadata.sty
+(/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/pgf.revision.tex)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered
+.code.tex)) (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.de
+f)))
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.
+tex)
+(/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.
+tex))
+
+LaTeX Font Warning: Font shape `T2A/ptm/m/n' undefined
+(Font)              using `T2A/cmr/m/n' instead on input line 16.
+
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(.build/paper_v4.aux)
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(.build/paper_v4.out) (.build/paper_v4.out)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-ptm.cfg)
+
+LaTeX Font Warning: Font shape `T2A/ptm/b/n' undefined
+(Font)              using `T2A/ptm/m/n' instead on input line 37.
+
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+
+Package hyperref Warning: Ignoring empty anchor on input line 39.
+
+(/usr/share/texlive/texmf-dist/tex/latex/cyrillic/t2acmtt.fd)
+Underfull \hbox (badness 10000) in paragraph at lines 63--69
+[]\T2A/ptm/b/n/10 (+20) Two experiments were processed:
+
+Underfull \hbox (badness 10000) in paragraph at lines 63--69
+\T2A/ptm/b/n/10 (+20) at selected delay times (\T2A/cmtt/m/n/10 spectra_sliced.
+py\T2A/ptm/b/n/10 (+20) ).
+
+LaTeX Font Warning: Font shape `T2A/ptm/m/it' undefined
+(Font)              using `T2A/ptm/m/n' instead on input line 99.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 152--159
+[]\T2A/ptm/b/n/10 (+20) All three slice fits passed the mandatory
+
+Underfull \hbox (badness 5954) in paragraph at lines 152--159
+\T2A/ptm/b/n/10 (+20) checks with exit code 0 and status \T2A/cmtt/m/n/10 passe
+d\T2A/ptm/b/n/10 (+20) :
+
+Underfull \hbox (badness 10000) in paragraph at lines 152--159
+\T2A/cmtt/m/n/10 check_fit_perturbation_1d.py \T2A/ptm/b/n/10 (+20) (control
+
+Underfull \hbox (badness 2772) in paragraph at lines 152--159
+\OML/cmm/m/it/10 D[] \OT1/cmr/m/n/10 = \OMS/cmsy/m/n/10 ^^@\OT1/cmr/m/n/10 2\OM
+L/cmm/m/it/10 D$\T2A/ptm/b/n/10 (+20) , $\OML/cmm/m/it/10 E[] \OT1/cmr/m/n/10 =
+ \OMS/cmsy/m/n/10 ^^@\OML/cmm/m/it/10 E$\T2A/ptm/b/n/10 (+20) ), \T2A/cmtt/m/n/
+10 check_refit_1d.py
+
+Underfull \vbox (badness 2573) has occurred while \output is active [1{/var/lib
+/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/dvips/cm-
+super/cm-super-t2a.enc}]
+Underfull \hbox (badness 10000) in paragraph at lines 245--245
+[]\T2A/ptm/m/it/9 (+20) Figure 3. |PBIAn2, late slice (30.2 $\OML/cmm/m/it/9 ^^
+V$\T2A/ptm/m/it/9 (+20) s):
+
+Underfull \hbox (badness 10000) in paragraph at lines 245--245
+\T2A/ptm/m/it/9 (+20) experiment and model at fixed Hamiltonian
+[2 <./svg-inkscape/fitdraw_PBIAn1_300719_s1_exp_slice_max_svg-raw.pdf> <./svg-i
+nkscape/fitdraw_PBIAn2_300719s1_exp2_slice_max_svg-raw.pdf
+
+pdfTeX warning: pdflatex (file ./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_slic
+e_max_svg-raw.pdf): PDF inclusion: multiple pdfs with page group included in a 
+single page
+> <./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_slice_late_svg-raw.pdf
+
+pdfTeX warning: pdflatex (file ./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_slic
+e_late_svg-raw.pdf): PDF inclusion: multiple pdfs with page group included in a
+ single page
+>]
+Underfull \hbox (badness 1400) in paragraph at lines 311--311
+[]\T2A/ptm/b/n/9 (+20) Figure 5. |PBIAn2: six kinetics and six time slices;
+
+Underfull \hbox (badness 4403) in paragraph at lines 317--324
+[]\T2A/ptm/b/n/10 (+20) The comparison covers five studies of related
+[3 <./svg-inkscape/fitdraw_PBIAn1_300719_s1_exp_2d_svg-raw.pdf> <./svg-inkscape
+/fitdraw_PBIAn2_300719s1_exp2_svg-raw.pdf
+
+pdfTeX warning: pdflatex (file ./svg-inkscape/fitdraw_PBIAn2_300719s1_exp2_svg-
+raw.pdf): PDF inclusion: multiple pdfs with page group included in a single pag
+e
+>]
+Underfull \hbox (badness 3954) in paragraph at lines 401--407
+ \T2A/ptm/b/n/10 (+20) Linewidth. The widths differ by an order of
+
+Underfull \vbox (badness 10000) has occurred while \output is active [4]
+Underfull \hbox (badness 7759) in paragraph at lines 433--436
+[]\T2A/ptm/b/n/10 (+20) The control refinement does not confirm
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1ptm.fd)
+Underfull \hbox (badness 4048) in paragraph at lines 489--491
+[]\T2A/ptm/b/n/10 (+20) Tables: \T2A/cmtt/m/n/10 results/tables/1d-fit_results.
+csv\T2A/ptm/b/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 491--493
+[]\T2A/ptm/b/n/10 (+20) Hamiltonian parameters:
+
+Underfull \hbox (badness 10000) in paragraph at lines 491--493
+\T2A/cmtt/m/n/10 cobyla_fit_results.csv \T2A/ptm/b/n/10 (+20) in
+
+Underfull \hbox (badness 10000) in paragraph at lines 493--496
+[]\T2A/ptm/b/n/10 (+20) Two-dimensional fits:
+
+Overfull \hbox (17.39311pt too wide) in paragraph at lines 493--496
+\T2A/cmtt/m/n/10 results/fits/2d/PBIAn{1,2}_2d_v1_report.json\T2A/ptm/b/n/10 (-
+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 496--499
+[]\T2A/ptm/b/n/10 (+20) Checks: \T2A/cmtt/m/n/10 *_perturbation_report.json\T2A
+/ptm/b/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 496--499
+\T2A/cmtt/m/n/10 *_refit_report.json\T2A/ptm/b/n/10 (+20) , \T2A/cmtt/m/n/10 *_
+draw_report.json\T2A/ptm/b/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 499--500
+[]\T2A/ptm/b/n/10 (+20) Grid-quality recalculation:
+(.build/paper_v4.bbl
+Underfull \hbox (badness 6725) in paragraph at lines 34--42
+\T2A/ptm/m/it/10 (+20) and spin-relaxation measurements by flash-
+
+Underfull \hbox (badness 10000) in paragraph at lines 34--42
+\T2A/ptm/m/it/10 (+20) photolysis electron paramagnetic resonance
+
+Underfull \hbox (badness 1237) in paragraph at lines 34--42
+\T2A/ptm/m/it/10 (+20) 36(1):129--134, 1979.  ISSN 0022-2364.  doi:
+[5{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}]) [6]
+(.build/paper_v4.aux (/usr/share/texlive/texmf-dist/tex/latex/psnfss/ot1ptm.fd)
+)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ )
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/public/amsfonts/cmextra/cmex9.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmmi5.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfo
+nts/cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
+cmmi7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.p
+fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></us
+r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/share/
+texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/
+texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-di
+st/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/share/texlive/texmf-dist/fonts
+/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmsy7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfon
+ts/cm/cmsy9.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm0600.pfb></us
+r/share/texmf/fonts/type1/public/cm-super/sfrm0700.pfb></usr/share/texmf/fonts/
+type1/public/cm-super/sfrm0900.pfb></usr/share/texmf/fonts/type1/public/cm-supe
+r/sfrm1000.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1200.pfb></usr
+/share/texmf/fonts/type1/public/cm-super/sfrm1440.pfb></usr/share/texmf/fonts/t
+ype1/public/cm-super/sftt0900.pfb></usr/share/texmf/fonts/type1/public/cm-super
+/sftt1000.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb>
+Output written on .build/paper_v4.pdf (6 pages, 974152 bytes).
+Transcript written on .build/paper_v4.log.
+Latexmk: Getting log file '.build/paper_v4.log'
+Latexmk: Examining '.build/paper_v4.fls'
+Latexmk: Examining '.build/paper_v4.log'
+Latexmk: Found input bbl file '.build/paper_v4.bbl'
+Latexmk: Log file says output to '.build/paper_v4.pdf'
+Latexmk: Using bibtex to make bibliography file(s).
+  ===Source file '.build/paper_v4.bbl' for 'pdflatex'
+Latexmk: Found bibliography file(s):
+  ./paper.bib
+Latexmk: All targets (.build/paper_v4.pdf) are up-to-date
+

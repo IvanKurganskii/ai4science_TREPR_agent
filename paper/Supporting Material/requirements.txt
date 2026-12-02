@@ -1,0 +1,14 @@
+numpy==2.4.6
+torch==2.14.1
+scipy==1.17.1
+nevergrad==1.0.12
+optuna==4.9.0
+optuna-integration[botorch]==4.9.0
+optuna-dashboard==0.21.0
+tqdm==4.70.1
+numdifftools==0.11.2
+hdbscan==0.8.44
+PyYAML==6.0.3
+PyWavelets==1.9.0
+matplotlib==3.11.2
+threadpoolctl==3.7.0

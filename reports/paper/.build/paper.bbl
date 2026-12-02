@@ -1,0 +1,77 @@
+\begin{thebibliography}{10}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Chen et~al.(2023)]{chen2023}
+Chen, K. et~al.
+\newblock Bodipy--perylenebisimide dyads: charge transfer and triplet
+  sensitisation.
+\newblock \emph{Journal of Physical Chemistry}, 2023.
+
+\bibitem[Chen et~al.(2025)]{chen2025}
+Chen, K. et~al.
+\newblock S-pbi as heavy-atom-free triplet photosensitisers.
+\newblock \emph{Chemical Science}, 2025.
+
+\bibitem[Dance et~al.(2008)]{dance2008}
+Dance, Z. E.~X. et~al.
+\newblock Intersystem crossing mediated by photoinduced intramolecular charge
+  transfer: julolidine--anthracene.
+\newblock \emph{Journal of the American Chemical Society}, 2008.
+
+\bibitem[Forbes et~al.(2013)Forbes, Jarocha, Sim, and Tarasov]{Forbes2013}
+Forbes, M. D.~E., Jarocha, L.~E., Sim, S., and Tarasov, V.~F.
+\newblock Time-resolved electron paramagnetic resonance spectroscopy: History,
+  technique, and application to supramolecular and macromolecular chemistry.
+\newblock In \emph{Advances in Physical Organic Chemistry}, volume~47.
+  Elsevier, 2013.
+\newblock \doi{10.1016/B978-0-12-407754-6.00001-6}.
+
+\bibitem[Hors \& McLauchlan(1979)Hors and McLauchlan]{Hors1979}
+Hors, P.~J. and McLauchlan, K.~A.
+\newblock Chemically induced dynamic electron polarization ({CIDEP}) and
+  spin-relaxation measurements by flash-photolysis electron paramagnetic
+  resonance methods.
+\newblock \emph{Journal of Magnetic Resonance (1969)}, 36\penalty0
+  (1):\penalty0 129--134, 1979.
+\newblock ISSN 0022-2364.
+\newblock \doi{10.1016/0022-2364(79)90222-1}.
+
+\bibitem[Rehmat et~al.(2020)]{rehmat2020}
+Rehmat, N. et~al.
+\newblock Carbazole--perylenebisimide electron donor/acceptor dyads showing
+  efficient spin--orbit charge transfer intersystem crossing.
+\newblock \emph{Journal of Materials Chemistry C}, 2020.
+
+\bibitem[Rehmat et~al.(2021)]{rehmat2021}
+Rehmat, N. et~al.
+\newblock Perylenebisimide--anthracene dyads: triplet state formation and trepr
+  study.
+\newblock \emph{Physical Chemistry Chemical Physics}, 2021.
+
+\bibitem[Samsonenko et~al.(2026)]{Samsonenko2026}
+Samsonenko, A. et~al.
+\newblock {MaRs}: A universal python library for steady-state and time-resolved
+  {EPR} simulations.
+\newblock \emph{ChemRxiv}, 2026.
+
+\bibitem[Strzelczyk et~al.(2024)Strzelczyk, Ciuti, Carella, Bortolus, Franco,
+  Zoleo, Ruzzi, Toffoletti, Di~Valentin, Carbonera, and Barbon]{Strzelczyk2024}
+Strzelczyk, R., Ciuti, S., Carella, A., Bortolus, M., Franco, L., Zoleo, A.,
+  Ruzzi, M., Toffoletti, A., Di~Valentin, M., Carbonera, D., and Barbon, A.
+\newblock Analysis and simulation of {EPR} spectra of photoexcited triplet
+  states.
+\newblock \emph{Applied Magnetic Resonance}, 55:\penalty0 1515--1537, 2024.
+\newblock \doi{10.1007/s00723-023-01603-1}.
+
+\bibitem[Tait et~al.(2023)Tait, Krzyaniak, and Stoll]{Tait2023}
+Tait, C.~E., Krzyaniak, M.~D., and Stoll, S.
+\newblock Computational tools for the simulation and analysis of spin-polarized
+  {EPR} spectra.
+\newblock \emph{Journal of Magnetic Resonance}, 349:\penalty0 107410, 2023.
+\newblock \doi{10.1016/j.jmr.2023.107410}.
+
+\end{thebibliography}

@@ -1,0 +1,17 @@
+{
+  "name": "clean_epr_2d",
+  "arguments": {
+    "source": {"path": "data/raw_spectra/PBIAn2_300719s1_exp2_smallStep.csv", "time_unit": "ns"},
+    "baseline": {
+      "field_bounds_T": [0.285, 0.395],
+      "time_bounds_s": [0.000005, null],
+      "poly_order": 1,
+      "baseline_mode": "scaled_reference"
+    },
+    "denoising": {"method": "svd", "svd_rank": 3},
+    "output": {
+      "name": "cleaned", "formats": ["npz", "csv"], "time_unit": "ns",
+      "save_plot": false, "include_data": false
+    }
+  }
+}

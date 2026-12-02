@@ -1,0 +1,5 @@
+{
+  "status": "invalid",
+  "error": "Input must be an existing file inside the project: results/tables/problem_1d_PBIAn2_300719s1_exp2_max_v1.json",
+  "elapsed_seconds": 0.6379589179996401
+}

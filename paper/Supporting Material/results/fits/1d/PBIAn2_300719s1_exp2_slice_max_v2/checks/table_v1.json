@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "dimension": "1d",
+  "table": "results/tables/1d-fit_results.csv",
+  "spectrum_id": "PBIAn2_300719s1_exp2_slice_max",
+  "fit_id": "PBIAn2_300719s1_exp2_slice_max_v2",
+  "errors": [],
+  "population_atol": 1e-06,
+  "table_sha256": "da62d5ec6755326d8a7f8cde77bb0a5f88b7025eeda2089f2b1d43a442ca8161",
+  "matching_rows": 1,
+  "row_line": 3,
+  "parameters": {
+    "population_basis": "xyz",
+    "D_MHz": 1093.395128230916,
+    "E_MHz": 117.53625176661109,
+    "px": 0.5512693393974627,
+    "py": 0.4487306606025373,
+    "pz": 0.0,
+    "lw_Gs": 12.018756152549104,
+    "g": 2.011943616357732,
+    "E_over_D": 0.10749659362099188,
+    "population_sum": 1.0
+  }
+}

@@ -1,0 +1,83 @@
+                             Supplementary Information
+Spin Hamiltonian and Triplet Kinetics of Perylenebisimide Donor–Acceptor Dyads from
+                                Time-Resolved EPR
+
+                                          I. V. Kurganskii
+            Institute of Chemical Kinetics and Combustion, SB RAS, Novosibirsk, Russia
+
+
+
+1    Fit procedure
+Both stages used the same engine (MaRS [2], high_j model, S = 1) and the same normalisation.
+The objective was the ℓ1 norm of the residual after scaling the model to the experiment by the
+maximum absolute value (maxabs), which fixes the amplitude without adding a free parameter.
+    Slice fits (1D) were started from a coarse grid over D and E/D and refined by TPE, then
+by COBYLA. Two-dimensional fits inherited the spin Hamiltonian, linewidths and simulation
+settings from the corresponding slice fit and varied only the populations, the sublevel loss times,
+the intra-triplet relaxation time and the rise time. The Hamiltonian parameters, linewidths and
+calculation conditions were held fixed. The varied parameters and their bounds are listed in
+Table S1.
+
+Table S1: Varied parameters and their bounds in the two-dimensional fits. D, E, g and the
+linewidth were fixed at the values obtained from the corresponding slice fit.
+                 Parameter         Lower bound          Upper bound     Status
+                 px , py           0                    1               free
+                 τintra            0.1                  100000          free, µs
+                 τout,x,y,z        0.1                  100000          free, µs
+                 rise time         0.01                 1.0             free, µs
+                 D, E, g, width    —                    —               fixed from 1D
+
+
+
+2    Fit conditions and quality
+
+Table S2: Slice fit conditions and quality. nfree is the number of free parameters, mesh the
+field-grid step.
+             Slice                        version   nfree    mesh      loss (MSE)     E/D
+             PBIAn1 max (2390 ns)         _v5            6       25   1.0329 · 10−2   0.10
+             PBIAn2 max (5100 ns)         _v2            5       40   1.7021 · 10−3   0.11
+             PBIAn2 late (30.2 µs)        _v1            2       40   1.3904 · 10−2   0.11
+
+
+
+3    g factor
+The isotropic g = 2.0116 (PBIAn1) and 2.0119 (PBIAn2) exceed the literature values for PBI
+monoanions (2.0036–2.0086 [1]) by 0.003–0.008. The comparison is not direct: the literature g
+
+                                                    1
+Table S3: Two-dimensional fit conditions. Times in µs, window along the experimental axis;
+scale is the maxabs divisor.
+                                       PBIAn1_2d_v1       PBIAn2_2d_v1
+                 Spectrum             PBIAn1_..._exp_2d      PBIAn2_..._exp2
+                 time_zero, µs                        2.15             4.9625
+                 Fit window, µs              2.15–19.995          4.9625–20.0
+                 nfree                                   7                   7
+                 scale                          0.093759             0.243727
+                 loss (MSE/scale2 )         3.4750 · 10−3        1.7047 · 10−4
+                 Population basis                      xyz                 xyz
+                 Relaxation basis                   eigen                eigen
+
+
+values refer to doublet anion radicals rather than to a triplet and were obtained in CW mode.
+Moreover, g is isotropic in our model and its anisotropy was not varied, so the powder-line centre
+may shift. The systematic excess of g should be kept in mind but is not a contradiction.
+
+
+4    Linewidth
+The widths differ by an order of magnitude: 1.00 G (PBIAn1) and 12.02 G (PBIAn2). For
+PBI monoanions the literature reports widths of 0.051–0.138 mT, that is 0.5–1.4 G [1]. PBIAn1
+falls into this scale, while PBIAn2 is an order of magnitude broader, which indicates unresolved
+structure or sample inhomogeneity and explains the higher R2 for PBIAn2.
+
+
+References
+[1] Chen, K. et al. S-pbi as heavy-atom-free triplet photosensitisers. Chemical Science, 2025.
+
+[2] Samsonenko, A., Kurganskii, I., Maryasov, A., Veber, S., and Fedin, M. MaRs: A universal
+    python library for steady-state and time-resolved EPR simulations. ChemRxiv, 2026.
+
+
+
+
+                                                2
+

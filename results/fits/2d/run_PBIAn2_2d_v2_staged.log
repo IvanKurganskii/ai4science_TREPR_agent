@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/src/agent_utils/fit_2d_threads.py", line 162, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/src/agent_utils/fit_2d_threads.py", line 96, in main
+    data = DatasetLoader().load(source)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/src/mars_cleaning/data.py", line 182, in load
+    raise ValueError("Unit override contradicts the explicit axis key; fields_T/times_s are SI and field_G is gauss")
+ValueError: Unit override contradicts the explicit axis key; fields_T/times_s are SI and field_G is gauss

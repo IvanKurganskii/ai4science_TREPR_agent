@@ -1,0 +1,91 @@
+{
+  "status": "optimized_unchecked",
+  "name": "PBIAn1_2d_v2",
+  "method": "staged",
+  "backend_cobyla": "MaRS Spectrum2DFitter / Nevergrad Cobyla",
+  "loss_mse_scaled": 0.0044678686470049425,
+  "initial_loss_mse_scaled": 0.004558958945720459,
+  "n_evaluations": 100,
+  "n_invalid": 0,
+  "n_free_model": 5,
+  "n_parameters": 5,
+  "free_coordinates": [
+    "p_x",
+    "tau_intra",
+    "tau_out_x",
+    "tau_out_y",
+    "tau_out_z"
+  ],
+  "dependent_population": "p_y",
+  "best_parameters": {
+    "p_x": 0.11525112695022827,
+    "p_y": 0.8847488730497717,
+    "p_z": 0.0,
+    "tau_intra": 6501.713840095411,
+    "tau_out_x": 2588.4415139820185,
+    "tau_out_y": 0.37523955414526283,
+    "tau_out_z": 0.18557699812597392,
+    "rise_time_us": 0.5
+  },
+  "fixed_spin_model": {
+    "model": "high_j",
+    "hamiltonian": {
+      "g": 2.0115840096205155,
+      "D": 1234026904.273211,
+      "E": 124403225.18953268,
+      "gauss": 0.0001001356238937756,
+      "lorentz": 0.0,
+      "ham_strain": 0.0
+    },
+    "settings": {
+      "freq": 9707944540.0,
+      "temperature": 80.031,
+      "mesh": 25,
+      "frame": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "device": "auto",
+      "dtype": "float64",
+      "harmonic": 0
+    }
+  },
+  "source": {
+    "path": "/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/results/spectra/processed/cleaned_bb0b395ba3b74a2f96e8f84892d8d28c.csv",
+    "sha256": "46f085ef7e2c33a158c9ad0a8077973b9970ecc8b388d50420ff0a3763aaaff2",
+    "loader": {
+      "path": "/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/results/spectra/processed/cleaned_bb0b395ba3b74a2f96e8f84892d8d28c.csv",
+      "field_unit": "G",
+      "time_unit": "ns"
+    }
+  },
+  "fixed_model_sources": [
+    {
+      "path": "/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/results/fits/1d/PBIAn1_300719_s1_exp_slice_max_v5/cobyla_xyz/cobyla_fit_results.csv",
+      "sha256": "56506351a6cdd8dcd964726b99459474b983305cafeba50a03e7552bb66ec337"
+    }
+  ],
+  "axis_order": [
+    "time",
+    "field"
+  ],
+  "field_unit": "T",
+  "time_unit": "s",
+  "time_zero_s": 2.15e-06,
+  "fit_window_s": [
+    2.15e-06,
+    1.9995e-05
+  ],
+  "normalization": "maxabs",
+  "normalization_reference": 0.09375875130221342,
+  "scale": 0.09375875130221342,
+  "population_mode": "raw",
+  "population_basis": "xyz",
+  "relaxation_basis": "eigen",
+  "decay_basis": "xyz",
+  "parameters": "PBIAn1_2d_v2_params.json",
+  "fit_config": "PBIAn1_2d_v2_fit_config.json",
+  "spectrum": "PBIAn1_2d_v2_spectrum.npz",
+  "report": "PBIAn1_2d_v2_report.json"
+}

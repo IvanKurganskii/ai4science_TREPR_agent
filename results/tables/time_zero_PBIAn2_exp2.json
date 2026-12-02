@@ -1,0 +1,29 @@
+{
+  "npz": "results/spectra/processed/cleaned_0c6023cd9276480a997662bb9679031f.npz",
+  "shape": [
+    4000,
+    601
+  ],
+  "time_ns": [
+    0.0,
+    49987.5
+  ],
+  "time_step_ns": [
+    12.499999999992724,
+    12.500000000007276
+  ],
+  "field_T": [
+    0.28,
+    0.4
+  ],
+  "nonfinite": 0,
+  "noise_window_ns": [
+    0.0,
+    500.0
+  ],
+  "noise_mean_abs": 0.00019163119587423588,
+  "noise_std_abs": 6.610989420624253e-05,
+  "threshold": 0.0005221806669054485,
+  "onset_ns": 4962.5,
+  "onset_index": 397
+}

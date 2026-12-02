@@ -1,0 +1,66 @@
+[I 2026-11-20 01:09:41,968] A new study created in memory with name: no-name-c91c2590-f37f-4b2d-8587-3dbadbc2429a
+/mnt/c/Users/kurga/OneDrive/Документы/YSDA/AI4Science/my_project/src/fit_utils/tpe_search.py:245: DeprecationWarning: 'MultiOrientedSample' is deprecated and will be removed in a future version. Please use 'SolidSample' instead.
+  sample = spin_model.MultiOrientedSample(
+[I 2026-11-20 01:09:42,373] Trial 0 finished with value: 0.49356127838400793 and parameters: {'pop_x': 0.3745401188473625, 'pop_y': 0.5946336570972584}. Best is trial 0 with value: 0.49356127838400793.
+[I 2026-11-20 01:09:42,414] Trial 1 finished with value: 0.281939569838993 and parameters: {'pop_x': 0.7319939418114051, 'pop_y': 0.16044410055080702}. Best is trial 1 with value: 0.281939569838993.
+[I 2026-11-20 01:09:42,464] Trial 2 finished with value: 0.039783338275207754 and parameters: {'pop_x': 0.15601864044243652, 'pop_y': 0.1316564673568783}. Best is trial 2 with value: 0.039783338275207754.
+[I 2026-11-20 01:09:42,518] Trial 3 finished with value: 0.29683350059000146 and parameters: {'pop_x': 0.05808361216819946, 'pop_y': 0.815865506454398}. Best is trial 2 with value: 0.039783338275207754.
+[I 2026-11-20 01:09:42,569] Trial 4 finished with value: 0.3235203351356582 and parameters: {'pop_x': 0.6011150117432088, 'pop_y': 0.28243952187913146}. Best is trial 2 with value: 0.039783338275207754.
+[I 2026-11-20 01:09:42,629] Trial 5 finished with value: 0.3137857264975113 and parameters: {'pop_x': 0.020584494295802447, 'pop_y': 0.9499447483427231}. Best is trial 2 with value: 0.039783338275207754.
+[I 2026-11-20 01:09:42,683] Trial 6 finished with value: 0.25623166888632765 and parameters: {'pop_x': 0.8324426408004217, 'pop_y': 0.03557898064003892}. Best is trial 2 with value: 0.039783338275207754.
+[I 2026-11-20 01:09:42,730] Trial 7 finished with value: 0.041953007746656196 and parameters: {'pop_x': 0.18182496720710062, 'pop_y': 0.15005699086369886}. Best is trial 2 with value: 0.039783338275207754.
+[I 2026-11-20 01:09:42,784] Trial 8 finished with value: 0.21397791119676374 and parameters: {'pop_x': 0.3042422429595377, 'pop_y': 0.3651033578650025}. Best is trial 2 with value: 0.039783338275207754.
+[I 2026-11-20 01:09:42,829] Trial 9 finished with value: 0.09995830089965739 and parameters: {'pop_x': 0.43194501864211576, 'pop_y': 0.16543416380607134}. Best is trial 2 with value: 0.039783338275207754.
+[I 2026-11-20 01:09:42,902] Trial 10 finished with value: 0.26497649592127986 and parameters: {'pop_x': 0.9516741169919208, 'pop_y': 0.00028981916190086443}. Best is trial 2 with value: 0.039783338275207754.
+[I 2026-11-20 01:09:42,958] Trial 11 finished with value: 0.018971358021650994 and parameters: {'pop_x': 0.1893722324064462, 'pop_y': 0.3678260130635108}. Best is trial 11 with value: 0.018971358021650994.
+[I 2026-11-20 01:09:43,007] Trial 12 finished with value: 0.12146396573811924 and parameters: {'pop_x': 0.23731103846572432, 'pop_y': 0.41316192576748917}. Best is trial 11 with value: 0.018971358021650994.
+[I 2026-11-20 01:09:43,056] Trial 13 finished with value: 0.20655005881360747 and parameters: {'pop_x': 0.13819196556477736, 'pop_y': 0.5378401978758169}. Best is trial 11 with value: 0.018971358021650994.
+[I 2026-11-20 01:09:43,113] Trial 14 finished with value: 0.25512898019786767 and parameters: {'pop_x': 0.4946443014220542, 'pop_y': 0.23586557604068376}. Best is trial 11 with value: 0.018971358021650994.
+[I 2026-11-20 01:09:43,166] Trial 15 finished with value: 0.32259102177834154 and parameters: {'pop_x': 0.2807609542397041, 'pop_y': 0.4440973659559269}. Best is trial 11 with value: 0.018971358021650994.
+[I 2026-11-20 01:09:43,217] Trial 16 finished with value: 0.20445958237393408 and parameters: {'pop_x': 0.11581607649249344, 'pop_y': 0.5586015425391323}. Best is trial 11 with value: 0.018971358021650994.
+[I 2026-11-20 01:09:43,267] Trial 17 finished with value: 0.22328013517526363 and parameters: {'pop_x': 0.5884506935480004, 'pop_y': 0.09879923579301414}. Best is trial 11 with value: 0.018971358021650994.
+[I 2026-11-20 01:09:43,317] Trial 18 finished with value: 0.2129973516100075 and parameters: {'pop_x': 0.009989007200184447, 'pop_y': 0.6845732817609635}. Best is trial 11 with value: 0.018971358021650994.
+[I 2026-11-20 01:09:43,373] Trial 19 finished with value: 0.06632577843007931 and parameters: {'pop_x': 0.3518799945461041, 'pop_y': 0.2604048940001551}. Best is trial 11 with value: 0.018971358021650994.
+[I 2026-11-20 01:09:43,418] Trial 20 finished with value: 0.013945386328079925 and parameters: {'pop_x': 0.21507069892664468, 'pop_y': 0.3322367933141456}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:43,463] Trial 21 finished with value: 0.014296366369707282 and parameters: {'pop_x': 0.19822941194746985, 'pop_y': 0.33979631456798887}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:43,506] Trial 22 finished with value: 0.01685457662976832 and parameters: {'pop_x': 0.27493864051361716, 'pop_y': 0.3438840466743258}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:43,550] Trial 23 finished with value: 0.35028578503061947 and parameters: {'pop_x': 0.45599669246188584, 'pop_y': 0.3296097525284113}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:43,607] Trial 24 finished with value: 0.317632939154046 and parameters: {'pop_x': 0.25494901919994284, 'pop_y': 0.4923712062963513}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:43,656] Trial 25 finished with value: 0.0778168666954306 and parameters: {'pop_x': 0.37730924613447503, 'pop_y': 0.22604692542441285}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:43,712] Trial 26 finished with value: 0.030153611740125937 and parameters: {'pop_x': 0.08584920204420565, 'pop_y': 0.43525432662287117}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:43,771] Trial 27 finished with value: 0.014349870239926003 and parameters: {'pop_x': 0.22770618907427856, 'pop_y': 0.31889648773792223}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:43,838] Trial 28 finished with value: 0.3265361877493739 and parameters: {'pop_x': 0.5460502071617207, 'pop_y': 0.2966727993652257}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:43,895] Trial 29 finished with value: 0.06395890580687309 and parameters: {'pop_x': 0.3593159737432665, 'pop_y': 0.2074794990206939}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:43,969] Trial 30 finished with value: 0.3217663740223548 and parameters: {'pop_x': 0.20040006176379288, 'pop_y': 0.6116226266846247}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:44,046] Trial 31 finished with value: 0.03833468027636111 and parameters: {'pop_x': 0.30610599014713524, 'pop_y': 0.34662452355962636}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:44,115] Trial 32 finished with value: 0.014625521051810208 and parameters: {'pop_x': 0.2282076379213635, 'pop_y': 0.31595025959094614}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:44,192] Trial 33 finished with value: 0.04229557932394495 and parameters: {'pop_x': 0.12426485116077354, 'pop_y': 0.4417010330503708}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:44,288] Trial 34 finished with value: 0.05531821876995794 and parameters: {'pop_x': 0.2289438575453556, 'pop_y': 0.395849309372596}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:44,357] Trial 35 finished with value: 0.014518941977993806 and parameters: {'pop_x': 0.0826700382605845, 'pop_y': 0.29449472557056583}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:44,423] Trial 36 finished with value: 0.05497455626702244 and parameters: {'pop_x': 0.08363136990773899, 'pop_y': 0.48240656399000903}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:44,478] Trial 37 finished with value: 0.02827741231992248 and parameters: {'pop_x': 0.02804717321456464, 'pop_y': 0.10137280353855338}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:44,530] Trial 38 finished with value: 0.0314451903314433 and parameters: {'pop_x': 0.16794956775998435, 'pop_y': 0.1902489784662417}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:44,591] Trial 39 finished with value: 0.31844843873590095 and parameters: {'pop_x': 0.721469991365448, 'pop_y': 0.2480818430130141}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:44,655] Trial 40 finished with value: 0.2244475580202857 and parameters: {'pop_x': 0.05859087803401036, 'pop_y': 0.6508104126955644}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:44,704] Trial 41 finished with value: 0.01554590556898743 and parameters: {'pop_x': 0.20525529042392937, 'pop_y': 0.3030721230729472}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:44,755] Trial 42 finished with value: 0.058308429854337804 and parameters: {'pop_x': 0.3255131952046083, 'pop_y': 0.28043888906030134}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:44,815] Trial 43 finished with value: 0.018875911078417722 and parameters: {'pop_x': 0.12424860116597242, 'pop_y': 0.38295118573622544}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:44,869] Trial 44 finished with value: 0.30590795313855357 and parameters: {'pop_x': 0.39903149202612287, 'pop_y': 0.31410441190217436}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:44,926] Trial 45 finished with value: 0.01685401978813041 and parameters: {'pop_x': 0.1558714694017227, 'pop_y': 0.2778041249680702}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:44,981] Trial 46 finished with value: 0.05582588773847461 and parameters: {'pop_x': 0.24098157890193092, 'pop_y': 0.17735355508959344}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:45,025] Trial 47 finished with value: 0.0613165379916508 and parameters: {'pop_x': 0.088855356610337, 'pop_y': 0.487182224626842}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:45,076] Trial 48 finished with value: 0.01718010715947932 and parameters: {'pop_x': 0.1775037488452753, 'pop_y': 0.3631243758174291}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:45,132] Trial 49 finished with value: 0.22565757659297794 and parameters: {'pop_x': 0.26719618846240223, 'pop_y': 0.41026001069993034}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:45,193] Trial 50 finished with value: 0.028477539396141498 and parameters: {'pop_x': 0.3228960373689301, 'pop_y': 0.3374349887423949}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:45,252] Trial 51 finished with value: 0.015134889260008551 and parameters: {'pop_x': 0.1909146155096808, 'pop_y': 0.3037388016425907}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:45,299] Trial 52 finished with value: 0.026194133639159116 and parameters: {'pop_x': 0.1994965122141098, 'pop_y': 0.24117826765253877}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:45,344] Trial 53 finished with value: 0.036866368547809454 and parameters: {'pop_x': 0.13949165028062296, 'pop_y': 0.1314702649413459}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:45,396] Trial 54 finished with value: 0.016959072505359385 and parameters: {'pop_x': 0.042825063230861785, 'pop_y': 0.386831635170376}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:45,444] Trial 55 finished with value: 0.014717954921037987 and parameters: {'pop_x': 0.21931880715384824, 'pop_y': 0.31349194208282705}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:45,493] Trial 56 finished with value: 0.2711299803527485 and parameters: {'pop_x': 0.9962253844052456, 'pop_y': 0.002131640184225961}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:45,540] Trial 57 finished with value: 0.050930351848071986 and parameters: {'pop_x': 0.28970870195465354, 'pop_y': 0.26722735621781313}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:45,584] Trial 58 finished with value: 0.3332069561446644 and parameters: {'pop_x': 0.4224238504212038, 'pop_y': 0.32150572117813725}. Best is trial 20 with value: 0.013945386328079925.
+[I 2026-11-20 01:09:45,636] Trial 59 finished with value: 0.021210119914188117 and parameters: {'pop_x': 0.09814115271028301, 'pop_y': 0.21424507813280527}. Best is trial 20 with value: 0.013945386328079925.
+Loaded 601 points; running 60 TPE trials (2 free model coordinates)
+Parameters saved to results/fits/1d/PBIAn2_300719s1_exp2_slice_late_v1/tpe/tpe_best_params.csv
+Best spectrum saved to results/fits/1d/PBIAn2_300719s1_exp2_slice_late_v1/tpe/tpe_best_spectrum.npz

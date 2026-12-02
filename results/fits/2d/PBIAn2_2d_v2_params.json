@@ -1,0 +1,106 @@
+{
+  "model": "high_j",
+  "dimension": "2d",
+  "objective": "noise_k",
+  "fit_normalization": "maxabs",
+  "normalization_reference": 0.24372726511233828,
+  "simulation": {
+    "spin_model": {
+      "model": "high_j",
+      "hamiltonian": {
+        "g": 2.011943616357732,
+        "D": 1093395128.230916,
+        "E": 117536251.76661108,
+        "gauss": 0.0012018756152549104,
+        "lorentz": 0.0,
+        "ham_strain": 0.0
+      },
+      "settings": {
+        "freq": 9738438740.0,
+        "temperature": 79.963,
+        "mesh": 40,
+        "frame": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "device": "auto",
+        "dtype": "float64",
+        "harmonic": 0
+      }
+    },
+    "context": {
+      "p_x": 0.06274374353413134,
+      "p_y": 0.9372562564658686,
+      "p_z": 0.0,
+      "tau_intra": 333.3966731491776,
+      "tau_out_x": 9.852832324927226,
+      "tau_out_y": 0.7163427448529135,
+      "tau_out_z": 0.10001924503762538
+    },
+    "rise_time_us": 0.5,
+    "population_mode": "raw",
+    "normalization": "none",
+    "population_basis": "xyz"
+  },
+  "calibration": {
+    "scale": 1.6616918030638543e-05,
+    "offset": 0.0
+  },
+  "variables": [
+    {
+      "path": "simulation.context.p_x",
+      "bounds": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "path": "simulation.context.tau_intra",
+      "bounds": [
+        0.1,
+        10000.0
+      ]
+    },
+    {
+      "path": "simulation.context.tau_out_x",
+      "bounds": [
+        0.1,
+        10000.0
+      ]
+    },
+    {
+      "path": "simulation.context.tau_out_y",
+      "bounds": [
+        0.1,
+        10000.0
+      ]
+    },
+    {
+      "path": "simulation.context.tau_out_z",
+      "bounds": [
+        0.1,
+        10000.0
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "target": "simulation.context.p_y",
+      "constant": 1.0,
+      "terms": {
+        "simulation.context.p_x": -1.0,
+        "simulation.context.p_z": -1.0
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "path": "simulation.context.p_y",
+      "bounds": [
+        0.0,
+        1.0
+      ]
+    }
+  ]
+}

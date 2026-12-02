@@ -1,0 +1,4 @@
+The control refit in the stationarity check did not yield passed for either 2D fit: PBIAn1 is inconclusive and PBIAn2 is failed (Table 4). For PBIAn2, the authors properly show that this is an artifact of the coarsened checker grid (
+ vs. 
+) and quantitatively justify the rank inversion via mesh_quality_2d.py. For PBIAn1, there is no analogous quantitative check: inconclusive remains inconclusive without an analysis of the cause. By the authors' own criterion, this is a blocking check. What to do: run the same procedure with mesh_quality_2d.py for PBIAn1 as for PBIAn2, and report 
+ on both grids.

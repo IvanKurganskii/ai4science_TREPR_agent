@@ -1,0 +1,5 @@
+{
+  "status": "invalid",
+  "error": "Unknown hamiltonian fields: ['g_iso']",
+  "elapsed_seconds": 4.0187897569994675
+}
